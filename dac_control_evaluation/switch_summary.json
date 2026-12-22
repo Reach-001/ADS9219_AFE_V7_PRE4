@@ -1,0 +1,20 @@
+{
+  "1nF": {
+    "max_1pct_settle_us": 10.690000000000001,
+    "max_0p1pct_settle_us": 14.290000000000001,
+    "nominal_1pct_settle_us": 5.949999999999996,
+    "nominal_0p1pct_settle_us": 7.869999999999997,
+    "safe_cases": 8,
+    "total_cases": 8,
+    "unsettled_cases": 0
+  },
+  "101nF": {
+    "max_1pct_settle_us": 62.56999999999999,
+    "max_0p1pct_settle_us": 86.16,
+    "nominal_1pct_settle_us": 61.669999999999995,
+    "nominal_0p1pct_settle_us": 85.06,
+    "safe_cases": 8,
+    "total_cases": 8,
+    "unsettled_cases": 0
+  }
+}

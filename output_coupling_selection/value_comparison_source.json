@@ -1,0 +1,15 @@
+{
+  "deck": "27_OUTPUT_COUPLING_VALUES_AC.cir",
+  "deck_sha256": "34a88029bbab4e404f5da32d0f601ca091350e5a068f11dbd28c75a399890bbe",
+  "capacitance_values_uf": [
+    68,
+    47,
+    22,
+    10,
+    100,
+    4.7,
+    1
+  ],
+  "same_series_resistance_ohm": 1e-06,
+  "main_schematic_modified": false
+}

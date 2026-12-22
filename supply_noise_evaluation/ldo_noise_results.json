@@ -1,0 +1,11 @@
+{
+  "positive": {
+    "rail_vrms_100hz_1_2mhz": 1.780723883532321e-05,
+    "adc_vrms_estimate": 9.369408084857239e-05
+  },
+  "negative": {
+    "rail_vrms_100hz_1_2mhz": 2.7445630038421058e-05,
+    "adc_vrms_estimate": 2.8500375603467174e-05
+  },
+  "independent_noise_approx_snr_db": 20.357042698990607
+}

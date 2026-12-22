@@ -1,0 +1,58 @@
+{
+  "checked_date": "2026-10-22",
+  "designators": [
+    "Cout",
+    "Cref"
+  ],
+  "quantity_total": 2,
+  "candidates": [
+    {
+      "lcsc_code": "C413504",
+      "manufacturer": "PANASONIC(松下)",
+      "model": "EEEFK1V680XP",
+      "capacitance_uf": 68,
+      "tolerance_pct": 20,
+      "voltage_v": 35,
+      "type": "有极性低阻抗贴片铝电解",
+      "body_mm": "直径6.3 × 高7.7",
+      "displayed_stock": 10,
+      "product_url": "https://item.szlcsc.com/405632.html",
+      "stock_url": "https://item.szlcsc.com/product/jpg_405632.html",
+      "manufacturer_url": "https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFK1V680XP"
+    },
+    {
+      "lcsc_code": "C1960686",
+      "manufacturer": "KEMET(基美)",
+      "model": "T491C686K020AT",
+      "capacitance_uf": 68,
+      "tolerance_pct": 10,
+      "voltage_v": 20,
+      "type": "有极性MnO2钽电容",
+      "body_mm": "Case C / 6032-28，6.0 × 3.2 × 2.8最大",
+      "displayed_stock": 117,
+      "product_url": "https://item.szlcsc.com/2052221.html",
+      "stock_url": "https://item.szlcsc.com/product/jpg_2052221.html",
+      "manufacturer_url": "https://content.kemet.com/datasheets/KEM_T2005_T491.pdf"
+    }
+  ],
+  "stock_note": "查询时立创中国站公开页面显示数量，不是库存锁定",
+  "dc_op_v": {
+    "sk_out": -0.24567467731623488,
+    "gain_out": 2.4595867984769084,
+    "inv_out": 0.24582433409130702,
+    "ref_in": 2.45960853808639
+  },
+  "polarity": {
+    "Cout": {
+      "positive": "gain_out / THS4551侧",
+      "negative": "sk_out / U7输出侧",
+      "forward_dc_v": 2.7052614757931432
+    },
+    "Cref": {
+      "positive": "ref_in / THS4551侧",
+      "negative": "inv_out / U8输出侧",
+      "forward_dc_v": 2.213784203995083
+    }
+  },
+  "main_files_modified": false
+}

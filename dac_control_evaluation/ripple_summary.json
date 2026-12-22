@@ -1,0 +1,20 @@
+[
+  {
+    "case": 0,
+    "cap_f": 1e-09,
+    "injected_rms_v": 1.5e-05,
+    "gpos_ripple_rms_v": 1.4969925198952697e-05,
+    "lower_sideband_dbc": -90.94701742274482,
+    "upper_sideband_dbc": -90.94368194250939,
+    "carrier_adc_vpp": 1.596029911567125
+  },
+  {
+    "case": 1,
+    "cap_f": 1.01e-07,
+    "injected_rms_v": 1.5e-05,
+    "gpos_ripple_rms_v": 2.3234568701349822e-06,
+    "lower_sideband_dbc": -107.13306120202638,
+    "upper_sideband_dbc": -107.12615048739758,
+    "carrier_adc_vpp": 1.5960299122320187
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "passive_positions": 26,
+  "assembly_counts": {
+    "FIT": 19,
+    "DNP": 7
+  },
+  "checks": [
+    "all 16 pins and EPAD covered",
+    "unique passive designators",
+    "five original V7 RC connections preserved after zero-ohm contraction",
+    "default GNEG to AGND",
+    "default supply and output zero-ohm connections",
+    "XML parsed and all three panels visually inspected"
+  ],
+  "limitations": [
+    "no EDA ERC",
+    "new control filter and optional supply LC not simulated as complete chain",
+    "no selected DAC or buffer implementation"
+  ]
+}

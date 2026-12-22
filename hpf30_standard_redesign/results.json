@@ -1,0 +1,134 @@
+[
+  {
+    "option": 0,
+    "resistors_ohm": [
+      1040,
+      1230,
+      432,
+      2940
+    ],
+    "overall_lower_cutoff_hz": 29999.041307482526,
+    "hpf_only_cutoff_hz": 29922.38149928993,
+    "gain_1p2MHz": 0.08000088411429332,
+    "max_passband_gain_delta_db_vs_BOM": 9.643274665532871e-16,
+    "max_passband_phase_delta_deg_vs_BOM": 2.5023978706489e-15,
+    "section_f0_hz": [
+      29940.08633500347,
+      30047.38869542288
+    ],
+    "section_Q": [
+      0.5437582890614882,
+      1.3043729868748772
+    ]
+  },
+  {
+    "option": 1,
+    "resistors_ohm": [
+      1050,
+      1240,
+      432,
+      2940
+    ],
+    "overall_lower_cutoff_hz": 29879.430246328197,
+    "hpf_only_cutoff_hz": 29803.91857750183,
+    "gain_1p2MHz": 0.08000172699479818,
+    "max_passband_gain_delta_db_vs_BOM": 0.0008728204688705475,
+    "max_passband_phase_delta_deg_vs_BOM": 0.08440998799367415,
+    "section_f0_hz": [
+      29676.78030020957,
+      30047.38869542288
+    ],
+    "section_Q": [
+      0.5433581647846062,
+      1.3043729868748772
+    ]
+  },
+  {
+    "option": 2,
+    "resistors_ohm": [
+      1050,
+      1210,
+      422,
+      3010
+    ],
+    "overall_lower_cutoff_hz": 29893.604683309004,
+    "hpf_only_cutoff_hz": 29818.467439418997,
+    "gain_1p2MHz": 0.07999724349006167,
+    "max_passband_gain_delta_db_vs_BOM": 0.0032351591408191637,
+    "max_passband_phase_delta_deg_vs_BOM": 0.06761987806748226,
+    "section_f0_hz": [
+      30042.421774371436,
+      30045.732781355022
+    ],
+    "section_Q": [
+      0.5367450401216932,
+      1.3353558909332885
+    ]
+  },
+  {
+    "option": 3,
+    "resistors_ohm": [
+      1050,
+      1210,
+      432,
+      2940
+    ],
+    "overall_lower_cutoff_hz": 30249.01222001267,
+    "hpf_only_cutoff_hz": 30169.289798553124,
+    "gain_1p2MHz": 0.0799988208025029,
+    "max_passband_gain_delta_db_vs_BOM": 0.004167621146360032,
+    "max_passband_phase_delta_deg_vs_BOM": 0.16997483684467374,
+    "section_f0_hz": [
+      30042.421774371436,
+      30047.38869542288
+    ],
+    "section_Q": [
+      0.5367450401216932,
+      1.3043729868748772
+    ]
+  },
+  {
+    "option": 4,
+    "resistors_ohm": [
+      1000,
+      1270,
+      453,
+      2800
+    ],
+    "overall_lower_cutoff_hz": 30254.00628783133,
+    "hpf_only_cutoff_hz": 30174.53670902973,
+    "gain_1p2MHz": 0.08000779798526995,
+    "max_passband_gain_delta_db_vs_BOM": 0.007302874953244441,
+    "max_passband_phase_delta_deg_vs_BOM": 0.10229726887599702,
+    "section_f0_hz": [
+      30048.33505496691,
+      30067.281043643125
+    ],
+    "section_Q": [
+      0.5634713834792322,
+      1.2430824040000958
+    ]
+  },
+  {
+    "option": 5,
+    "resistors_ohm": [
+      1050,
+      1240,
+      432,
+      2870
+    ],
+    "overall_lower_cutoff_hz": 30243.97383625982,
+    "hpf_only_cutoff_hz": 30166.92524007858,
+    "gain_1p2MHz": 0.0800022317554761,
+    "max_passband_gain_delta_db_vs_BOM": 0.0017220644078269139,
+    "max_passband_phase_delta_deg_vs_BOM": 0.02408946897529199,
+    "section_f0_hz": [
+      29676.78030020957,
+      30411.612765673668
+    ],
+    "section_Q": [
+      0.5433581647846062,
+      1.2887511899624495
+    ]
+  }
+]

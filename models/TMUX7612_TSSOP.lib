@@ -1,0 +1,8 @@
+* TSSOP-16 pin wrapper for this qualified two-channel application only.
+* Exact package order, 1 through 16; this is NOT a TI vendor macro model.
+* REQUIRE: S1=GND; S3/D3/S4/D4=GND; SEL3/SEL4=0. Checked by the schematic verifier.
+* VDD/VSS are shown on the drawing; the underlying model assumes ideal +/-15 V.
+* Unused paths and supply/logic current are not simulated. NC is internally unused.
+.subckt TMUX7612_TSSOP SEL1 D1 S1 VSS GND S4 D4 SEL4 SEL3 D3 S3 NC VDD S2 D2 SEL2
+XACTIVE S2 D2 D1 SEL2 SEL1 GND TMUX7612_PAIR
+.ends TMUX7612_TSSOP

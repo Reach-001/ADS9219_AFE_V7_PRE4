@@ -1,0 +1,65 @@
+[
+  {
+    "case": 0,
+    "cap_uf": 68,
+    "series_r_ohm": 0,
+    "coupling_lower_cutoff_hz": 23.40737952564002,
+    "gain_1p2MHz_change_pct": 0.0,
+    "max_gain_change_pct_300k_1p2M": 1.1102230246251565e-14,
+    "max_phase_change_deg_300k_1p2M": 2.4832799028196547e-15
+  },
+  {
+    "case": 1,
+    "cap_uf": 68,
+    "series_r_ohm": 0.34,
+    "coupling_lower_cutoff_hz": 23.32801773354642,
+    "gain_1p2MHz_change_pct": -0.31487061234750646,
+    "max_gain_change_pct_300k_1p2M": 0.33767426833919423,
+    "max_phase_change_deg_300k_1p2M": 0.042109796754245914
+  },
+  {
+    "case": 2,
+    "cap_uf": 68,
+    "series_r_ohm": 0.5,
+    "coupling_lower_cutoff_hz": 23.290920919496386,
+    "gain_1p2MHz_change_pct": -0.46237895416038066,
+    "max_gain_change_pct_300k_1p2M": 0.4957934580796741,
+    "max_phase_change_deg_300k_1p2M": 0.061834554312606954
+  },
+  {
+    "case": 3,
+    "cap_uf": 54.4,
+    "series_r_ohm": 0.34,
+    "coupling_lower_cutoff_hz": 29.160017665808876,
+    "gain_1p2MHz_change_pct": -0.3147655587214415,
+    "max_gain_change_pct_300k_1p2M": 0.3375756932229246,
+    "max_phase_change_deg_300k_1p2M": 0.04236938690636801
+  },
+  {
+    "case": 4,
+    "cap_uf": 81.6,
+    "series_r_ohm": 0.34,
+    "coupling_lower_cutoff_hz": 19.440069365443836,
+    "gain_1p2MHz_change_pct": -0.3149406491106288,
+    "max_gain_change_pct_300k_1p2M": 0.3377400055932567,
+    "max_phase_change_deg_300k_1p2M": 0.041936736913347844
+  },
+  {
+    "case": 5,
+    "cap_uf": 61.2,
+    "series_r_ohm": 0.5,
+    "coupling_lower_cutoff_hz": 25.878781540018103,
+    "gain_1p2MHz_change_pct": -0.4623324703777354,
+    "max_gain_change_pct_300k_1p2M": 0.49574985060251153,
+    "max_phase_change_deg_300k_1p2M": 0.061949766039015794
+  },
+  {
+    "case": 6,
+    "cap_uf": 74.8,
+    "series_r_ohm": 0.5,
+    "coupling_lower_cutoff_hz": 21.173543470787553,
+    "gain_1p2MHz_change_pct": -0.46241698658312513,
+    "max_gain_change_pct_300k_1p2M": 0.4958291424269623,
+    "max_phase_change_deg_300k_1p2M": 0.06174029023440812
+  }
+]

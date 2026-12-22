@@ -1,0 +1,19 @@
+{
+  "checked_date": "2026-10-22",
+  "channel": "立创商城中国站 szlcsc.com",
+  "reference_designator": "CskA2",
+  "manufacturer": "FH(风华)",
+  "part_number": "0603CG4R7C500NT",
+  "lcsc_code": "C1669",
+  "package_eia": "0603",
+  "capacitance_pf": 4.7,
+  "tolerance_pf": 0.25,
+  "voltage_v": 50,
+  "dielectric": "C0G",
+  "displayed_stock": 229200,
+  "stock_scope": "查询时立创商品图片页公开显示的现货库存，非库存锁定",
+  "product_url": "https://item.szlcsc.com/2021.html",
+  "stock_evidence_url": "https://item.szlcsc.com/product/jpg_2021.html",
+  "nominal_circuit_change": false,
+  "main_bom_modified": false
+}

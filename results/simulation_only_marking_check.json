@@ -1,0 +1,15 @@
+{
+  "schematic": "ADS9219_AFE_V7_前置4倍_完整连线版.asc",
+  "before_sha256": "f6313a8ecc7a14b3ef430aea0c9512f6343b8fd230ba0560b13798a7abcc8cfa",
+  "after_sha256": "f9c8b8dcb904e60373ce7bc2e527a9c3d01f7e47651536e1c0324131bb4c55fc",
+  "active_circuit_records_unchanged": true,
+  "electrical_values_unchanged": true,
+  "BOM_rows_audited": 71,
+  "simulation_only_refs_absent_from_BOM": true,
+  "external_filter_and_compensation_parts_retained": true,
+  "backup": "reference/before_sim_only_marks_20261021_153428.asc.bak",
+  "procurement_csv_and_xlsx_modified": false,
+  "grouped_BOM_rows_audited": 40,
+  "annotation_lines": 8,
+  "annotation_fits_blank_region": true
+}

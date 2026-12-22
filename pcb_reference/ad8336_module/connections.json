@@ -1,0 +1,66 @@
+{
+  "U6": {
+    "1": "gain_device_out",
+    "2": "AGND",
+    "3": "AGND",
+    "4": "pre_in",
+    "5": "pre_fb",
+    "6": "NC",
+    "7": "NC",
+    "8": "pre_out",
+    "9": "vga_in",
+    "10": "-5VA",
+    "11": "gpos",
+    "12": "AGND",
+    "13": "+5VA",
+    "14": "NC",
+    "15": "NC",
+    "16": "NC",
+    "EPAD": "AGND"
+  },
+  "Cinter": [
+    "gain_buf_out",
+    "pre_in",
+    "33u, nonpolar"
+  ],
+  "Rinter_bias": [
+    "pre_in",
+    "AGND",
+    "10k"
+  ],
+  "Rpre_fb": [
+    "pre_out",
+    "pre_fb",
+    "300"
+  ],
+  "Rpre_g": [
+    "pre_fb",
+    "AGND",
+    "100"
+  ],
+  "Cpre_vga": [
+    "pre_out",
+    "vga_in",
+    "33u, nonpolar"
+  ],
+  "Cdec_P": [
+    "+5VA",
+    "AGND",
+    "100n"
+  ],
+  "Cbulk_P": [
+    "+5VA",
+    "AGND",
+    "10u, ceramic"
+  ],
+  "Cdec_N": [
+    "-5VA",
+    "AGND",
+    "100n"
+  ],
+  "Cbulk_N": [
+    "-5VA",
+    "AGND",
+    "10u, ceramic"
+  ]
+}

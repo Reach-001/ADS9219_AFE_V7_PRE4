@@ -1,0 +1,16 @@
+{
+  "1nF": {
+    "cases": 8,
+    "safe": 8,
+    "max_1pct_settle_us": 10.690000000000001,
+    "max_0p1pct_settle_us": 14.290000000000001,
+    "max_abs_adc_diff_v": 0.8642824570498351
+  },
+  "101nF": {
+    "cases": 8,
+    "safe": 8,
+    "max_1pct_settle_us": 61.319999999999986,
+    "max_0p1pct_settle_us": 84.15,
+    "max_abs_adc_diff_v": 0.8642824369129256
+  }
+}

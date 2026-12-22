@@ -1,0 +1,72 @@
+[
+  {
+    "cap_uf": 68,
+    "coupling_lower_cutoff_hz": 23.407506490460378,
+    "whole_chain_lower_cutoff_hpf0_hz": 72.4765650690066,
+    "gain_1p2M_change_pct": 0.0,
+    "max_gain_change_pct_300k_1p2M": 1.1102230246251565e-14,
+    "max_phase_change_deg_300k_1p2M": 2.4832799028196547e-15,
+    "gain_change_pct_at_10k": 0.0,
+    "phase_change_deg_at_10k": -2.4774736498590633e-18
+  },
+  {
+    "cap_uf": 47,
+    "coupling_lower_cutoff_hz": 33.866196148252456,
+    "whole_chain_lower_cutoff_hpf0_hz": 78.70347839533967,
+    "gain_1p2M_change_pct": 0.0001895389691694371,
+    "max_gain_change_pct_300k_1p2M": 0.00018948689080033887,
+    "max_phase_change_deg_300k_1p2M": 0.001986293431157849,
+    "gain_change_pct_at_10k": -0.00012208897117734396,
+    "phase_change_deg_at_10k": 0.05992318944789403
+  },
+  {
+    "cap_uf": 22,
+    "coupling_lower_cutoff_hz": 72.35102669848813,
+    "whole_chain_lower_cutoff_hpf0_hz": 106.94086473594999,
+    "gain_1p2M_change_pct": 0.0008869264992597449,
+    "max_gain_change_pct_300k_1p2M": 0.0008866822875042146,
+    "max_phase_change_deg_300k_1p2M": 0.009295226810232792,
+    "gain_change_pct_at_10k": -0.001513063519676416,
+    "phase_change_deg_at_10k": 0.280416952766309
+  },
+  {
+    "cap_uf": 10,
+    "coupling_lower_cutoff_hz": 159.1740418490744,
+    "whole_chain_lower_cutoff_hpf0_hz": 181.28675459009307,
+    "gain_1p2M_change_pct": 0.002459941716160055,
+    "max_gain_change_pct_300k_1p2M": 0.0024592620126995257,
+    "max_phase_change_deg_300k_1p2M": 0.02578453050162155,
+    "gain_change_pct_at_10k": -0.010089102710911511,
+    "phase_change_deg_at_10k": 0.7778063209501537
+  },
+  {
+    "cap_uf": 100,
+    "coupling_lower_cutoff_hz": 15.917058600283864,
+    "whole_chain_lower_cutoff_hpf0_hz": 68.8678668679598,
+    "gain_1p2M_change_pct": -0.00013574957507377384,
+    "max_gain_change_pct_300k_1p2M": 0.000135712318372061,
+    "max_phase_change_deg_300k_1p2M": 0.001422560546599538,
+    "gain_change_pct_at_10k": 2.021727703031279e-05,
+    "phase_change_deg_at_10k": -0.042916484894737435
+  },
+  {
+    "cap_uf": 4.7,
+    "coupling_lower_cutoff_hz": 338.6755757433208,
+    "whole_chain_lower_cutoff_hpf0_hz": 350.5989405628121,
+    "gain_1p2M_change_pct": 0.005710681903235075,
+    "max_gain_change_pct_300k_1p2M": 0.005709092553818351,
+    "max_phase_change_deg_300k_1p2M": 0.05987564783854197,
+    "gain_change_pct_at_10k": -0.05168331939321717,
+    "phase_change_deg_at_10k": 1.8056234245422256
+  },
+  {
+    "cap_uf": 1,
+    "coupling_lower_cutoff_hz": 1591.7274882429938,
+    "whole_chain_lower_cutoff_hpf0_hz": 1594.462562645115,
+    "gain_1p2M_change_pct": 0.02835659098669023,
+    "max_gain_change_pct_300k_1p2M": 0.02834829929725391,
+    "max_phase_change_deg_300k_1p2M": 0.2979257606778783,
+    "gain_change_pct_at_10k": -1.2172798221150702,
+    "phase_change_deg_at_10k": 8.912148683567771
+  }
+]

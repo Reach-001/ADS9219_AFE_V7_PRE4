@@ -1,0 +1,35 @@
+{
+  "v(p7)": {
+    "mean_v": 7.327331026225819,
+    "peak_to_peak_v": 0.0031456947326660156,
+    "mean_first_half_v": 7.327326905155404,
+    "mean_last_half_v": 7.32733514726456
+  },
+  "v(n7)": {
+    "mean_v": -7.002658154284658,
+    "peak_to_peak_v": 0.0042171478271484375,
+    "mean_first_half_v": -7.0027204633183295,
+    "mean_last_half_v": -7.002595845729867
+  },
+  "v(vp5)": {
+    "mean_v": 4.999705591671497,
+    "peak_to_peak_v": 7.772445678710938e-05,
+    "mean_first_half_v": 4.9996862768413175,
+    "mean_last_half_v": 4.999724906353231
+  },
+  "v(vn5)": {
+    "mean_v": -4.997883341497086,
+    "peak_to_peak_v": 0.0004024505615234375,
+    "mean_first_half_v": -4.997782910049631,
+    "mean_last_half_v": -4.997983772172668
+  },
+  "analysis": {
+    "end_s": 0.005,
+    "window_s": 0.0002,
+    "fs_hz": 50000000.0,
+    "adc_ripple_estimate_vrms": 1.7406965299277173e-05,
+    "baseline_output_vrms": 0.013572071164909777,
+    "estimated_snr_db": 20.35726167451402,
+    "assumptions": "Linear model, 10k high-pass, R0/G0, static current loads; ideal 1.2MHz digital passband; deterministic transient ripple only; no alias >10MHz; no LDO stochastic noise."
+  }
+}

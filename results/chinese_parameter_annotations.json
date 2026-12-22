@@ -1,0 +1,57 @@
+{
+  "source": "ADS9219_AFE_V7_前置4倍_完整连线版.asc",
+  "backup": "reference/before_chinese_tables_latest_20261020_123251.asc.bak",
+  "original_sha256": "11c10d5c61d63ec42125307739d1d1a6eaec04b16e84d9eb0ce7e41e42eaa073",
+  "annotated_sha256": "e7e5b064bfdc208448af04785c680b1b2f9bd22e8b1b7fb22102a28bd462c358",
+  "original_bytes_preserved": false,
+  "added_comment_rows": 146,
+  "added_graphic_lines": 43,
+  "electrical_content_unchanged": true,
+  "simulation_directives_unchanged": true,
+  "note": "Values transcribed from original V7 calibration; user circuit changes were preserved and not revalidated.",
+  "encoding": "UTF-16LE",
+  "original_content_preserved": true,
+  "compact_tables": [
+    {
+      "x": 5400,
+      "y": 7280,
+      "width": 1391,
+      "height": 896,
+      "widths": [
+        224,
+        253,
+        218,
+        201,
+        280,
+        215
+      ]
+    },
+    {
+      "x": 8300,
+      "y": 7040,
+      "width": 1161,
+      "height": 360,
+      "widths": [
+        253,
+        332,
+        576
+      ]
+    },
+    {
+      "x": 8300,
+      "y": 7560,
+      "width": 1127,
+      "height": 320,
+      "widths": [
+        253,
+        256,
+        327,
+        291
+      ]
+    }
+  ],
+  "native_netlist_identical_before_after": true,
+  "native_netlist_lines": 146,
+  "native_save_active_records_unchanged": true,
+  "native_save_note": "Latest LTspice serialization reorders comments and aligns annotation coordinates; active circuit records and directives match the previously validated drawing. Current transient rerun passed."
+}

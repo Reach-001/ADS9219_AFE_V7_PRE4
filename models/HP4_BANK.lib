@@ -1,0 +1,15 @@
+* Two unity-gain Sallen-Key high-pass sections, low-Q first.
+* Equal capacitors: w0=1/sqrt(R1*R2*C1*C2), Q=sqrt(R2/R1)/2.
+* Nominal section Q targets: 0.5411961 and 1.3065630.
+.subckt HP4_BANK IN OUT VP VN GND params: R11=3128.3 R12=3665.4 R21=1296.1 R22=8847 CH=4.7n
+C1 IN a {CH*S_C1}
+C2 a b {CH*S_C2}
+R1 a m {R11*S_R1}
+R2 b GND {R12*S_R2}
+X1 b m m VP VN OPA810
+C3 m c {CH*S_C3}
+C4 c d {CH*S_C4}
+R3 c OUT {R21*S_R3}
+R4 d GND {R22*S_R4}
+X2 d OUT OUT VP VN OPA810
+.ends HP4_BANK

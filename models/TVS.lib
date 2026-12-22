@@ -1,0 +1,6 @@
+* Generic bidirectional TVS placeholder for schematic verification.
+.subckt TVS A K
+D1 A mid DTVS
+D2 K mid DTVS
+.model DTVS D(Is=1e-12 Rs=1 BV=24 IBV=1m Cjo=0.5p)
+.ends TVS

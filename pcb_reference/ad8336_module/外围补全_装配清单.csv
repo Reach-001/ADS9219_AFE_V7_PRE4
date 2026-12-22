@@ -1,0 +1,27 @@
+位号,节点1,节点2,数值,默认装配,备注
+R_IN,gain_buf_out,inter_left,0,FIT,
+R_TERM_IN,gain_buf_out,AGND,49.9,DNP,50-ohm test termination only
+Cinter,inter_left,pre_in,33u,FIT,nonpolar; ESR/leakage and effective capacitance require part selection
+Rinter_bias,pre_in,AGND,10k,FIT,
+R_OUT,pre_vga_out,gain_device_out,0,FIT,replace only after output-load stability evaluation
+Cpre_vga,pre_out,vga_link,33u,FIT,nonpolar
+R_VGA,vga_link,vga_in,0,FIT,
+Rpre_g,pre_fb,AGND,100,FIT,0.1%
+Rpre_fb,pre_out,pre_fb,300,FIT,0.1%
+C_BW,pre_out,pre_fb,TBD,DNP,original evaluation board C1; no default value
+R_TERM_PRE,pre_out,AGND,49.9,DNP,monitor PRAO with high-impedance probe by default
+R_PWR_P,+5VA_IN,+5VA_LOCAL,0,FIT,default fitted; do not fit together with parallel inductor
+L_PWR_P,+5VA_IN,+5VA_LOCAL,120n,DNP,alternative to R_PWR; part rating and LC damping must be validated
+C_IN_P,+5VA_IN,AGND,10u,FIT,nonpolar ceramic; verify effective capacitance
+C_HF_P,+5VA_LOCAL,AGND,100n,FIT,nonpolar ceramic; verify effective capacitance
+C_LOCAL_P,+5VA_LOCAL,AGND,10u,FIT,nonpolar ceramic; verify effective capacitance
+R_PWR_N,-5VA_IN,-5VA_LOCAL,0,FIT,default fitted; do not fit together with parallel inductor
+L_PWR_N,-5VA_IN,-5VA_LOCAL,120n,DNP,alternative to R_PWR; part rating and LC damping must be validated
+C_IN_N,-5VA_IN,AGND,10u,FIT,nonpolar ceramic; verify effective capacitance
+C_HF_N,-5VA_LOCAL,AGND,100n,FIT,nonpolar ceramic; verify effective capacitance
+C_LOCAL_N,-5VA_LOCAL,AGND,10u,FIT,nonpolar ceramic; verify effective capacitance
+R_GAIN,GAIN_DRV,GPOS_CTRL,100,FIT,"0.1%; new control filter, recalibrate pin voltage if needed"
+C_GAIN,GPOS_CTRL,AGND,1n,FIT,"C0G, 5%"
+C_GAIN_SLOW,GPOS_CTRL,AGND,100n,DNP,"optional slow filter, changes gain-switching settling"
+R_GNEG,GNEG_CTRL,AGND,0,FIT,
+C_GNEG,GNEG_CTRL,AGND,1n,DNP,redundant when R_GNEG=0; alternative bias configuration only

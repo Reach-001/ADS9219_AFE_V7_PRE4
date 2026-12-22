@@ -1,0 +1,17 @@
+* User-selected Nexperia PESD24VF1BL, bidirectional, DFN1006-2/SOD882.
+* ENGINEERING OFF-STATE APPROXIMATION, NOT A VENDOR SPICE MODEL.
+* Source: https://assets.nexperia.com/documents/data-sheet/PESD24VF1BL.pdf
+* v.2, 2023-04-14: Cd(0 V,1 MHz)=0.23/0.30/0.45 pF min/typ/max;
+* IR(24 V)=1 nA typical,30 nA max; VRWM=24 V.
+* VBR(10 mA)=24.5/28/31.5 V; VCL(1 A,8/20 us)<=17 V.
+* Those nonlinear protection points are NOT reproduced by this model.
+* Use only to assess signal loading and a conservative shot-noise sensitivity.
+* Constant capacitance; linear leakage extrapolated from the 24-V data point.
+* Shot-noise density is held at sqrt(2*q*IR24) at every bias as a bound.
+* No avalanche, snapback, latch/holding behavior, temperature or ESD heating.
+.subckt PESD24VF1BL_OFF K1 K2 params: CD=.3p IR24=1n
+CDEV K1 K2 {CD}
+RLEAK K1 K2 {24/IR24}
+RSHOT N 0 1k
+GSHOT K1 K2 N 0 {sqrt(2*1.602176634e-19*IR24/(4*1.380649e-23*300.15*1000))}
+.ends PESD24VF1BL_OFF

@@ -1,0 +1,17 @@
+* Nexperia BAV199 official model retrieved via web tool
+* https://assets.nexperia.com/documents/spice-model/BAV199.txt
+* Package pinning does not match Spice model pinning.
+* Model describes a single junction. The package contains two series junctions.
+.MODEL BAV199 D
++ IS=805.84E-18
++ N=1.0246
++ RS=50.000E-3
++ IKF=362.16E-6
++ CJO=1.9002E-12
++ M=.35193
++ VJ=1.2722
++ ISR=298.95E-15
++ BV=113.30
++ IBV=10
++ TT=1.0230E-6
+

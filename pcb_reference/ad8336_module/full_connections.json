@@ -1,0 +1,231 @@
+{
+  "U6": {
+    "1": "pre_vga_out",
+    "2": "AGND",
+    "3": "AGND",
+    "4": "pre_in",
+    "5": "pre_fb",
+    "6": "NC",
+    "7": "NC",
+    "8": "pre_out",
+    "9": "vga_in",
+    "10": "-5VA_LOCAL",
+    "11": "GPOS_CTRL",
+    "12": "GNEG_CTRL",
+    "13": "+5VA_LOCAL",
+    "14": "NC",
+    "15": "NC",
+    "16": "NC",
+    "EPAD": "AGND"
+  },
+  "components": [
+    {
+      "ref": "R_IN",
+      "node1": "gain_buf_out",
+      "node2": "inter_left",
+      "value": "0",
+      "assembly": "FIT",
+      "note": ""
+    },
+    {
+      "ref": "R_TERM_IN",
+      "node1": "gain_buf_out",
+      "node2": "AGND",
+      "value": "49.9",
+      "assembly": "DNP",
+      "note": "50-ohm test termination only"
+    },
+    {
+      "ref": "Cinter",
+      "node1": "inter_left",
+      "node2": "pre_in",
+      "value": "33u",
+      "assembly": "FIT",
+      "note": "nonpolar; ESR/leakage and effective capacitance require part selection"
+    },
+    {
+      "ref": "Rinter_bias",
+      "node1": "pre_in",
+      "node2": "AGND",
+      "value": "10k",
+      "assembly": "FIT",
+      "note": ""
+    },
+    {
+      "ref": "R_OUT",
+      "node1": "pre_vga_out",
+      "node2": "gain_device_out",
+      "value": "0",
+      "assembly": "FIT",
+      "note": "replace only after output-load stability evaluation"
+    },
+    {
+      "ref": "Cpre_vga",
+      "node1": "pre_out",
+      "node2": "vga_link",
+      "value": "33u",
+      "assembly": "FIT",
+      "note": "nonpolar"
+    },
+    {
+      "ref": "R_VGA",
+      "node1": "vga_link",
+      "node2": "vga_in",
+      "value": "0",
+      "assembly": "FIT",
+      "note": ""
+    },
+    {
+      "ref": "Rpre_g",
+      "node1": "pre_fb",
+      "node2": "AGND",
+      "value": "100",
+      "assembly": "FIT",
+      "note": "0.1%"
+    },
+    {
+      "ref": "Rpre_fb",
+      "node1": "pre_out",
+      "node2": "pre_fb",
+      "value": "300",
+      "assembly": "FIT",
+      "note": "0.1%"
+    },
+    {
+      "ref": "C_BW",
+      "node1": "pre_out",
+      "node2": "pre_fb",
+      "value": "TBD",
+      "assembly": "DNP",
+      "note": "original evaluation board C1; no default value"
+    },
+    {
+      "ref": "R_TERM_PRE",
+      "node1": "pre_out",
+      "node2": "AGND",
+      "value": "49.9",
+      "assembly": "DNP",
+      "note": "monitor PRAO with high-impedance probe by default"
+    },
+    {
+      "ref": "R_PWR_P",
+      "node1": "+5VA_IN",
+      "node2": "+5VA_LOCAL",
+      "value": "0",
+      "assembly": "FIT",
+      "note": "default fitted; do not fit together with parallel inductor"
+    },
+    {
+      "ref": "L_PWR_P",
+      "node1": "+5VA_IN",
+      "node2": "+5VA_LOCAL",
+      "value": "120n",
+      "assembly": "DNP",
+      "note": "alternative to R_PWR; part rating and LC damping must be validated"
+    },
+    {
+      "ref": "C_IN_P",
+      "node1": "+5VA_IN",
+      "node2": "AGND",
+      "value": "10u",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "C_HF_P",
+      "node1": "+5VA_LOCAL",
+      "node2": "AGND",
+      "value": "100n",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "C_LOCAL_P",
+      "node1": "+5VA_LOCAL",
+      "node2": "AGND",
+      "value": "10u",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "R_PWR_N",
+      "node1": "-5VA_IN",
+      "node2": "-5VA_LOCAL",
+      "value": "0",
+      "assembly": "FIT",
+      "note": "default fitted; do not fit together with parallel inductor"
+    },
+    {
+      "ref": "L_PWR_N",
+      "node1": "-5VA_IN",
+      "node2": "-5VA_LOCAL",
+      "value": "120n",
+      "assembly": "DNP",
+      "note": "alternative to R_PWR; part rating and LC damping must be validated"
+    },
+    {
+      "ref": "C_IN_N",
+      "node1": "-5VA_IN",
+      "node2": "AGND",
+      "value": "10u",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "C_HF_N",
+      "node1": "-5VA_LOCAL",
+      "node2": "AGND",
+      "value": "100n",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "C_LOCAL_N",
+      "node1": "-5VA_LOCAL",
+      "node2": "AGND",
+      "value": "10u",
+      "assembly": "FIT",
+      "note": "nonpolar ceramic; verify effective capacitance"
+    },
+    {
+      "ref": "R_GAIN",
+      "node1": "GAIN_DRV",
+      "node2": "GPOS_CTRL",
+      "value": "100",
+      "assembly": "FIT",
+      "note": "0.1%; new control filter, recalibrate pin voltage if needed"
+    },
+    {
+      "ref": "C_GAIN",
+      "node1": "GPOS_CTRL",
+      "node2": "AGND",
+      "value": "1n",
+      "assembly": "FIT",
+      "note": "C0G, 5%"
+    },
+    {
+      "ref": "C_GAIN_SLOW",
+      "node1": "GPOS_CTRL",
+      "node2": "AGND",
+      "value": "100n",
+      "assembly": "DNP",
+      "note": "optional slow filter, changes gain-switching settling"
+    },
+    {
+      "ref": "R_GNEG",
+      "node1": "GNEG_CTRL",
+      "node2": "AGND",
+      "value": "0",
+      "assembly": "FIT",
+      "note": ""
+    },
+    {
+      "ref": "C_GNEG",
+      "node1": "GNEG_CTRL",
+      "node2": "AGND",
+      "value": "1n",
+      "assembly": "DNP",
+      "note": "redundant when R_GNEG=0; alternative bias configuration only"
+    }
+  ]
+}

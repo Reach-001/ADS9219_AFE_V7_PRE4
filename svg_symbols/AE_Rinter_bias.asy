@@ -1,0 +1,13 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -16 0 16 112
+WINDOW 0 -32 32 Right 2
+WINDOW 3 -32 64 Right 2
+SYMATTR Prefix R
+SYMATTR Value 10k
+PIN 0 0 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN 0 112 NONE 0
+PINATTR PinName B
+PINATTR SpiceOrder 2

@@ -1,0 +1,66 @@
+{
+  "rpull_nom_ohm": 4700,
+  "cases": [
+    {
+      "cap_f": 1e-09,
+      "reset_r_ohm": 500,
+      "vneg_pull_v": -4.75,
+      "rpull_ohm": 4747,
+      "v_final": -0.323638916015625,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    },
+    {
+      "cap_f": 1e-09,
+      "reset_r_ohm": 1000,
+      "vneg_pull_v": -5,
+      "rpull_ohm": 4700,
+      "v_final": -0.317413330078125,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    },
+    {
+      "cap_f": 1e-09,
+      "reset_r_ohm": 1500,
+      "vneg_pull_v": -5.25,
+      "rpull_ohm": 4653,
+      "v_final": -0.311004638671875,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    },
+    {
+      "cap_f": 1.01e-07,
+      "reset_r_ohm": 500,
+      "vneg_pull_v": -4.75,
+      "rpull_ohm": 4747,
+      "v_final": -0.323638916015625,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    },
+    {
+      "cap_f": 1.01e-07,
+      "reset_r_ohm": 1000,
+      "vneg_pull_v": -5,
+      "rpull_ohm": 4700,
+      "v_final": -0.317413330078125,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    },
+    {
+      "cap_f": 1.01e-07,
+      "reset_r_ohm": 1500,
+      "vneg_pull_v": -5.25,
+      "rpull_ohm": 4653,
+      "v_final": -0.311004638671875,
+      "source_mute": 0,
+      "ts_s": 4e-05,
+      "vin_vpp": 20
+    }
+  ],
+  "assumptions": "Reset clamp 500/1000/1500 ohm is an assumed stress sweep, not a vendor tolerance specification. -5V pull rail +/-5% and 4.7k +/-1% are circuit assumptions. All IC supply rails remain ideal +/-5V."
+}

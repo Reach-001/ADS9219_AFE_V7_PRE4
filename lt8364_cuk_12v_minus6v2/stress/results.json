@@ -1,0 +1,116 @@
+{
+  "low_input_300mA": {
+    "steady_mean_v": -6.200804961585423,
+    "steady_min_v": -6.206442832946777,
+    "steady_max_v": -6.197601795196533,
+    "steady_pp_v": 0.00884103775024414,
+    "all_vneg_min_v": -6.506343841552734,
+    "all_vneg_max_v": 0.37954309582710266,
+    "sw_max_v": 17.760297775268555,
+    "x_min_v": -17.296316146850586,
+    "l1_peak_abs_a": 1.8144432306289673,
+    "l2_peak_abs_a": 1.9923979043960571,
+    "diode_peak_a": 3.7616660594940186,
+    "input_peak_a": 3.475055456161499,
+    "netlist_sha256": "6437175a609998e0d073a75319bc2716327a567e835fb45fec624b03da438289"
+  },
+  "high_input_300mA": {
+    "steady_mean_v": -6.200874673759277,
+    "steady_min_v": -6.206640243530273,
+    "steady_max_v": -6.197725296020508,
+    "steady_pp_v": 0.008914947509765625,
+    "all_vneg_min_v": -6.480182647705078,
+    "all_vneg_max_v": 0.3782554268836975,
+    "sw_max_v": 20.145496368408203,
+    "x_min_v": -19.657346725463867,
+    "l1_peak_abs_a": 1.786964774131775,
+    "l2_peak_abs_a": 2.0296316146850586,
+    "diode_peak_a": 3.7680695056915283,
+    "input_peak_a": 4.263648509979248,
+    "netlist_sha256": "f9d5398afd609de071535b3f74e22d8cb87c8218c312149c027d414213285e98"
+  },
+  "derated_high_temp": {
+    "steady_mean_v": -6.200641241282469,
+    "steady_min_v": -6.205874443054199,
+    "steady_max_v": -6.197047710418701,
+    "steady_pp_v": 0.008826732635498047,
+    "all_vneg_min_v": -6.356112003326416,
+    "all_vneg_max_v": 0.33994609117507935,
+    "sw_max_v": 17.559226989746094,
+    "x_min_v": -17.1295166015625,
+    "l1_peak_abs_a": 1.6209720373153687,
+    "l2_peak_abs_a": 1.7688124179840088,
+    "diode_peak_a": 3.3458220958709717,
+    "input_peak_a": 2.9842255115509033,
+    "netlist_sha256": "c0ba7955f88a20e0fe0485b96e47c6ed9be3d68ca1e9d48a8cc6065a43ac22d4"
+  },
+  "startup_resistive": {
+    "steady_mean_v": -6.200773652999354,
+    "steady_min_v": -6.206301689147949,
+    "steady_max_v": -6.197643756866455,
+    "steady_pp_v": 0.00865793228149414,
+    "all_vneg_min_v": -6.366338729858398,
+    "all_vneg_max_v": 0.22872979938983917,
+    "sw_max_v": 17.629304885864258,
+    "x_min_v": -17.149877548217773,
+    "l1_peak_abs_a": 1.6984418630599976,
+    "l2_peak_abs_a": 1.8555922508239746,
+    "diode_peak_a": 3.508796215057373,
+    "input_peak_a": 3.4752585887908936,
+    "netlist_sha256": "afc7b079f4a76f6a031f317de59cf3baa819f02c74be2fca8744137a3dd5cb4c"
+  },
+  "load_step": {
+    "steady_mean_v": -6.200677769657393,
+    "steady_min_v": -6.203584671020508,
+    "steady_max_v": -6.200084686279297,
+    "steady_pp_v": 0.0034999847412109375,
+    "all_vneg_min_v": -6.651597499847412,
+    "all_vneg_max_v": 0.40326809883117676,
+    "sw_max_v": 19.071735382080078,
+    "x_min_v": -18.646814346313477,
+    "l1_peak_abs_a": 1.398271918296814,
+    "l2_peak_abs_a": 1.5195448398590088,
+    "diode_peak_a": 2.870894432067871,
+    "input_peak_a": 3.9040563106536865,
+    "netlist_sha256": "81a1b95a6a36a3f716856c26de3a34de8af747df93adbb714ea34fec6624d9ad",
+    "load_up": {
+      "min_v": -6.259481430053711,
+      "max_v": -5.757795810699463,
+      "last_outside_1pct_us": 316.41602767996284,
+      "within_1pct_at_end": true
+    },
+    "load_down": {
+      "min_v": -6.651597499847412,
+      "max_v": -5.930335521697998,
+      "last_outside_1pct_us": 923.4501391178679,
+      "within_1pct_at_end": true
+    }
+  },
+  "overload_1A_pulse": {
+    "steady_mean_v": -6.2006513736687605,
+    "steady_min_v": -6.205214977264404,
+    "steady_max_v": -6.198888301849365,
+    "steady_pp_v": 0.0063266754150390625,
+    "all_vneg_min_v": -6.873071193695068,
+    "all_vneg_max_v": 0.4233234226703644,
+    "sw_max_v": 19.307981491088867,
+    "x_min_v": -18.86846923828125,
+    "l1_peak_abs_a": 1.6018391847610474,
+    "l2_peak_abs_a": 1.9632792472839355,
+    "diode_peak_a": 3.3211658000946045,
+    "input_peak_a": 3.912781000137329,
+    "netlist_sha256": "4c15676faf8a2c78830a41e5fa4dc4612612c3cefd0708f896ef71123c199ca2",
+    "load_up": {
+      "min_v": -6.227468013763428,
+      "max_v": -5.434077739715576,
+      "last_outside_1pct_us": 242.9631004324021,
+      "within_1pct_at_end": true
+    },
+    "load_down": {
+      "min_v": -6.873071193695068,
+      "max_v": -6.061039447784424,
+      "last_outside_1pct_us": 894.0291508930148,
+      "within_1pct_at_end": true
+    }
+  }
+}

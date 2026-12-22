@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2300" viewBox="0 0 2000 2300" role="img" aria-labelledby="title desc">
+<title id="title">V7 AD8336 首版PCB外围补全参考图</title><desc id="desc">包含4倍前置、级间隔直、0欧调试位、供电去耦与选装电感、GPOS滤波、测试终端和C1预留，明确默认装配状态。</desc>
+<rect width="2000" height="2300" fill="white"/><g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="2000" height="135" fill="#edf5f8"/>
+<text x="65" y="57" font-size="36" text-anchor="start" fill="#172b4d" font-weight="700">V7 · AD8336 首版 PCB 外围补全参考</text>
+<text x="65" y="102" font-size="22" text-anchor="start" fill="#172b4d" font-weight="400">前置 4 倍 + VGA  |  ±5 V 供电  |  LFCSP-16  |  引脚位置按阅读排列，不代表封装方向</text>
+<text x="1935" y="55" font-size="22" text-anchor="end" fill="#172b4d" font-weight="600">蓝黑：默认安装</text>
+<text x="1935" y="101" font-size="21" text-anchor="end" fill="#a36d36" font-weight="400">棕色 DNP：预留焊盘，默认不装</text>
+<rect x="820" y="330" width="400" height="500" rx="12" fill="#f3f8fc" stroke="#224657" stroke-width="3"/>
+<text x="1020" y="390" font-size="31" text-anchor="middle" fill="#172b4d" font-weight="700">U6  AD8336</text>
+<text x="1020" y="540" font-size="26" text-anchor="middle" fill="#48758a" font-weight="400">片内前置 → VGA</text>
+<text x="1020" y="577" font-size="25" text-anchor="middle" fill="#172b4d" font-weight="600">前置增益 = 4 V/V</text>
+<polyline points="700,480 820,480" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="795" y="468" font-size="21" text-anchor="end" fill="#172b4d" font-weight="400">4</text>
+<text x="845" y="490" font-size="25" text-anchor="start" fill="#172b4d" font-weight="600">INPP</text>
+<polyline points="680,650 820,650" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="795" y="638" font-size="21" text-anchor="end" fill="#172b4d" font-weight="400">5</text>
+<text x="845" y="660" font-size="25" text-anchor="start" fill="#172b4d" font-weight="600">INPN</text>
+<polyline points="1220,420 1430,420" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1245" y="405" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">1</text>
+<text x="1195" y="430" font-size="25" text-anchor="end" fill="#172b4d" font-weight="600">VOUT</text>
+<polyline points="1220,560 1770,560" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1245" y="545" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">9</text>
+<text x="1195" y="570" font-size="25" text-anchor="end" fill="#172b4d" font-weight="600">VGAI</text>
+<polyline points="1220,650 1390,650" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1245" y="635" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">8</text>
+<text x="1195" y="660" font-size="25" text-anchor="end" fill="#172b4d" font-weight="600">PRAO</text>
+<polyline points="920,330 920,220" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="920" cy="220" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="920" y="188" font-size="23" text-anchor="middle" fill="#172b4d" font-weight="600">+5VA_LOCAL</text>
+<text x="907" y="315" font-size="21" text-anchor="end" fill="#172b4d" font-weight="400">13</text>
+<text x="920" y="430" font-size="22" text-anchor="middle" fill="#172b4d" font-weight="400">VPOS</text>
+<polyline points="1080,330 1080,220 1740,220" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1740" cy="220" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1095" y="312" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">11</text>
+<text x="1080" y="461" font-size="22" text-anchor="middle" fill="#172b4d" font-weight="400">GPOS</text>
+<text x="1460" y="184" font-size="26" text-anchor="middle" fill="#172b4d" font-weight="600">GPOS_CTRL</text>
+<text x="1460" y="264" font-size="22" text-anchor="middle" fill="#526779" font-weight="400">接下方控制滤波输出，同名网络相连</text>
+<circle cx="95" cy="480" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<polyline points="95,480 146.5,480" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="218.5,480 270,480" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="146.5" y="468" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="182.5" y="453" font-size="21" text-anchor="middle" fill="#224657" font-weight="400">R_IN</text>
+<text x="182.5" y="520" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">0 Ω</text>
+<polyline points="270,480 380.0,480" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="400.0,480 510,480" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="380.0,454 380.0,506" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="400.0,454 400.0,506" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="390.0" y="437" font-size="22" text-anchor="middle" fill="#224657" font-weight="400">Cinter</text>
+<text x="390.0" y="534" font-size="23" text-anchor="middle" fill="#224657" font-weight="600">33 µF · 无极性</text>
+<polyline points="510,480 700,480" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="580" cy="480" r="5" fill="#224657"/>
+<text x="95" y="389" font-size="24" text-anchor="start" fill="#172b4d" font-weight="600">来自 U5 输出</text>
+<text x="95" y="421" font-size="21" text-anchor="start" fill="#526779" font-weight="400">gain_buf_out</text>
+<text x="685" y="440" font-size="22" text-anchor="middle" fill="#526779" font-weight="400">pre_in</text>
+<polyline points="580,480 580,557.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="580,613.0 580,690" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="569" y="557.0" width="22" height="56" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="554" y="582.0" font-size="20" text-anchor="end" fill="#224657" font-weight="400">Rinter_bias</text>
+<text x="554" y="613.0" font-size="21" text-anchor="end" fill="#224657" font-weight="600">10 kΩ</text>
+<polyline points="580,690 580,702" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="564,702 596,702" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="570,710 590,710" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="576,718 584,718" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="130" cy="480" r="5" fill="#224657"/>
+<polyline points="130,480 130,557.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="130,613.0 130,690" fill="none" stroke="#a36d36" stroke-width="3"/>
+<rect x="119" y="557.0" width="22" height="56" fill="white" stroke="#a36d36" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="156" y="582.0" font-size="20" text-anchor="start" fill="#a36d36" font-weight="400">R_TERM_IN</text>
+<text x="156" y="613.0" font-size="21" text-anchor="start" fill="#a36d36" font-weight="600">49.9 Ω · DNP</text>
+<polyline points="130,690 130,702" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="114,702 146,702" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="120,710 140,710" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="126,718 134,718" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="150" y="749" font-size="20" text-anchor="start" fill="#a36d36" font-weight="400">仅 50 Ω 仪器测试时选装</text>
+<polyline points="1430,420 1519.0,420" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1591.0,420 1680,420" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="1519.0" y="408" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1555.0" y="393" font-size="21" text-anchor="middle" fill="#224657" font-weight="400">R_OUT</text>
+<text x="1555.0" y="460" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">0 Ω</text>
+<polyline points="1680,420 1890,420" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1890" cy="420" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1890" y="397" font-size="20" text-anchor="middle" fill="#257f86" font-weight="400">TP_OUT</text>
+<text x="1545" y="350" font-size="23" text-anchor="middle" fill="#526779" font-weight="400">gain_device_out</text>
+<text x="1620" y="500" font-size="23" text-anchor="middle" fill="#172b4d" font-weight="600">接 U7 / OPA810 低通输入</text>
+<polyline points="1770,560 1770,577.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1770,633.0 1770,650" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="1759" y="577.0" width="22" height="56" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1796" y="602.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">R_VGA</text>
+<text x="1796" y="633.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">0 Ω</text>
+<polyline points="1390,650 1530.0,650" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1550.0,650 1690,650" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1530.0,624 1530.0,676" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1550.0,624 1550.0,676" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1540.0" y="607" font-size="22" text-anchor="middle" fill="#224657" font-weight="400">Cpre_vga</text>
+<text x="1540.0" y="704" font-size="23" text-anchor="middle" fill="#224657" font-weight="600">33 µF · 无极性</text>
+<polyline points="1690,650 1770,650" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1535" y="760" font-size="21" text-anchor="middle" fill="#526779" font-weight="400">保留 V7 的 PRAO → 电容 → VGAI 隔直结构</text>
+<text x="850" y="798" font-size="19" text-anchor="middle" fill="#172b4d" font-weight="400">EPAD</text>
+<text x="859" y="853" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">EP</text>
+<polyline points="850,830 850,920" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="850,920 850,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="834,932 866,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="840,940 860,940" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="846,948 854,948" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="930" y="798" font-size="19" text-anchor="middle" fill="#172b4d" font-weight="400">VNEG</text>
+<text x="939" y="853" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">10</text>
+<polyline points="930,830 930,920" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="930" cy="920" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="930" y="966" font-size="20" text-anchor="middle" fill="#172b4d" font-weight="600">−5VA_LOCAL</text>
+<text x="1010" y="798" font-size="19" text-anchor="middle" fill="#172b4d" font-weight="400">VCOM</text>
+<text x="1019" y="853" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">3</text>
+<polyline points="1010,830 1010,920" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1010,920 1010,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="994,932 1026,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1000,940 1020,940" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1006,948 1014,948" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1090" y="798" font-size="19" text-anchor="middle" fill="#172b4d" font-weight="400">PWRA</text>
+<text x="1099" y="853" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">2</text>
+<polyline points="1090,830 1090,920" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1090,920 1090,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1074,932 1106,932" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1080,940 1100,940" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1086,948 1094,948" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1170" y="798" font-size="19" text-anchor="middle" fill="#172b4d" font-weight="400">GNEG</text>
+<text x="1179" y="853" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">12</text>
+<polyline points="1170,830 1170,890" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1170" cy="890" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1170" y="925" font-size="18" text-anchor="middle" fill="#172b4d" font-weight="600">GNEG_CTRL</text>
+<polyline points="1220,686 1253,686" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,680 1267,692" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,692 1267,680" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1200" y="692" font-size="17" text-anchor="end" fill="#172b4d" font-weight="400">6 NC</text>
+<polyline points="1220,706 1253,706" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,700 1267,712" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,712 1267,700" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1200" y="712" font-size="17" text-anchor="end" fill="#172b4d" font-weight="400">7 NC</text>
+<polyline points="1220,726 1253,726" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,720 1267,732" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,732 1267,720" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1200" y="732" font-size="17" text-anchor="end" fill="#172b4d" font-weight="400">14 NC</text>
+<polyline points="1220,746 1253,746" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,740 1267,752" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,752 1267,740" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1200" y="752" font-size="17" text-anchor="end" fill="#172b4d" font-weight="400">15 NC</text>
+<polyline points="1220,766 1253,766" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,760 1267,772" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1255,772 1267,760" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1200" y="772" font-size="17" text-anchor="end" fill="#172b4d" font-weight="400">16 NC</text>
+<circle cx="680" cy="650" r="5" fill="#224657"/>
+<polyline points="680,650 680,729.5" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="680,785.5 680,865" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="669" y="729.5" width="22" height="56" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="654" y="754.5" font-size="20" text-anchor="end" fill="#224657" font-weight="400">Rpre_g</text>
+<text x="654" y="785.5" font-size="21" text-anchor="end" fill="#224657" font-weight="600">100 Ω · 0.1%</text>
+<polyline points="680,865 680,877" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="664,877 696,877" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="670,885 690,885" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="676,893 684,893" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="740" cy="650" r="5" fill="#224657"/>
+<polyline points="740,650 740,1000 840,1000" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="840,1000 944.0,1000" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1016.0,1000 1120,1000" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="944.0" y="988" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1140" y="985" font-size="21" text-anchor="start" fill="#224657" font-weight="400">Rpre_fb</text>
+<text x="980.0" y="1040" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">300 Ω · 0.1%</text>
+<polyline points="1120,1000 1320,1000 1320,650" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1320" cy="650" r="5" fill="#224657"/>
+<polyline points="840,1000 840,1110" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1120,1000 1120,1110" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="840" cy="1000" r="5" fill="#224657"/>
+<circle cx="1120" cy="1000" r="5" fill="#224657"/>
+<polyline points="840,1110 970.0,1110" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="990.0,1110 1120,1110" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="970.0,1084 970.0,1136" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="990.0,1084 990.0,1136" fill="none" stroke="#a36d36" stroke-width="3"/>
+<text x="980.0" y="1067" font-size="22" text-anchor="middle" fill="#a36d36" font-weight="400">C_BW（原图 C1）</text>
+<text x="980.0" y="1164" font-size="23" text-anchor="middle" fill="#a36d36" font-weight="600">DNP · 容值待频响实测</text>
+<text x="1020" y="1210" font-size="24" text-anchor="middle" fill="#172b4d" font-weight="600">前置增益：1 + 300 / 100 = 4；C_BW 默认开路</text>
+<polyline points="1320,820 1770,820" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1320" cy="820" r="5" fill="#224657"/>
+<circle cx="1460" cy="820" r="5" fill="#224657"/>
+<circle cx="1460" cy="820" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1460" y="797" font-size="20" text-anchor="middle" fill="#257f86" font-weight="400">TP_PRE</text>
+<polyline points="1770,820 1770,892.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1770,948.0 1770,1020" fill="none" stroke="#a36d36" stroke-width="3"/>
+<rect x="1759" y="892.0" width="22" height="56" fill="white" stroke="#a36d36" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="1744" y="917.0" font-size="20" text-anchor="end" fill="#a36d36" font-weight="400">R_TERM_PRE</text>
+<text x="1744" y="948.0" font-size="21" text-anchor="end" fill="#a36d36" font-weight="600">49.9 Ω · DNP</text>
+<polyline points="1770,1020 1770,1032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1754,1032 1786,1032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1760,1040 1780,1040" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1766,1048 1774,1048" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1500" y="1100" font-size="21" text-anchor="middle" fill="#172b4d" font-weight="600">NC 6 / 7 / 14 / 15 / 16 悬空</text>
+<text x="1500" y="1140" font-size="21" text-anchor="middle" fill="#172b4d" font-weight="400">EPAD 接 AGND，布置散热过孔</text>
+<text x="1500" y="1180" font-size="20" text-anchor="middle" fill="#526779" font-weight="400">图内地符号均为 AGND</text>
+<rect x="65" y="1270" width="895" height="385" rx="12" fill="#f8fafb" stroke="#d6e3e9" stroke-width="2"/>
+<text x="90" y="1313" font-size="26" text-anchor="start" fill="#172b4d" font-weight="700">正电源隔离 / 滤波 / 去耦</text>
+<circle cx="115" cy="1430" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<polyline points="115,1430 345,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="115" y="1403" font-size="20" text-anchor="start" fill="#172b4d" font-weight="400">+5VA_IN</text>
+<polyline points="345,1430 439.0,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="511.0,1430 605,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="439.0" y="1418" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="475.0" y="1403" font-size="21" text-anchor="middle" fill="#224657" font-weight="400">R_PWR_P</text>
+<text x="475.0" y="1470" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">0 Ω · 默认</text>
+<polyline points="605,1430 890,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="890" cy="1430" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="890" y="1402" font-size="20" text-anchor="end" fill="#172b4d" font-weight="400">+5VA_LOCAL</text>
+<polyline points="345,1430 345,1360 430,1360" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="520,1360 605,1360 605,1430" fill="none" stroke="#a36d36" stroke-width="3"/>
+<path d="M 430 1360 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 " fill="none" stroke="#a36d36" stroke-width="3"/>
+<text x="620" y="1352" font-size="19" text-anchor="start" fill="#a36d36" font-weight="400">L_PWR_P 120 nH · DNP</text>
+<circle cx="345" cy="1430" r="5" fill="#224657"/>
+<circle cx="605" cy="1430" r="5" fill="#224657"/>
+<circle cx="215" cy="1430" r="5" fill="#224657"/>
+<polyline points="215,1430 215,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="215,1499.0 215,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="192,1481.0 238,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="192,1499.0 238,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="249" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_IN_P</text>
+<text x="249" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">10 µF</text>
+<polyline points="215,1550 215,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="199,1562 231,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="205,1570 225,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="211,1578 219,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="625" cy="1430" r="5" fill="#224657"/>
+<polyline points="625,1430 625,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="625,1499.0 625,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="602,1481.0 648,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="602,1499.0 648,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="659" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_HF_P</text>
+<text x="659" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">100 nF</text>
+<polyline points="625,1550 625,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="609,1562 641,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="615,1570 635,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="621,1578 629,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="795" cy="1430" r="5" fill="#224657"/>
+<polyline points="795,1430 795,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="795,1499.0 795,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="772,1481.0 818,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="772,1499.0 818,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="829" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_LOCAL_P</text>
+<text x="829" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">10 µF</text>
+<polyline points="795,1550 795,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="779,1562 811,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="785,1570 805,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="791,1578 799,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="90" y="1612" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">R_PWR 与 L_PWR 二选一；默认装 0 Ω，电感选装后需验证 LC 响应。</text>
+<text x="90" y="1641" font-size="19" text-anchor="start" fill="#526779" font-weight="400">电容均为无极性陶瓷；100 nF 靠近 13 / 10 脚，10 µF 核对有效容值。</text>
+<rect x="1040" y="1270" width="895" height="385" rx="12" fill="#f8fafb" stroke="#d6e3e9" stroke-width="2"/>
+<text x="1065" y="1313" font-size="26" text-anchor="start" fill="#172b4d" font-weight="700">负电源隔离 / 滤波 / 去耦</text>
+<circle cx="1090" cy="1430" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<polyline points="1090,1430 1320,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1090" y="1403" font-size="20" text-anchor="start" fill="#172b4d" font-weight="400">−5VA_IN</text>
+<polyline points="1320,1430 1414.0,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1486.0,1430 1580,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="1414.0" y="1418" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1450.0" y="1403" font-size="21" text-anchor="middle" fill="#224657" font-weight="400">R_PWR_N</text>
+<text x="1450.0" y="1470" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">0 Ω · 默认</text>
+<polyline points="1580,1430 1865,1430" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1865" cy="1430" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1865" y="1402" font-size="20" text-anchor="end" fill="#172b4d" font-weight="400">−5VA_LOCAL</text>
+<polyline points="1320,1430 1320,1360 1405,1360" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1495,1360 1580,1360 1580,1430" fill="none" stroke="#a36d36" stroke-width="3"/>
+<path d="M 1405 1360 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 a 11.25 16 0 0 1 22.5 0 " fill="none" stroke="#a36d36" stroke-width="3"/>
+<text x="1595" y="1352" font-size="19" text-anchor="start" fill="#a36d36" font-weight="400">L_PWR_N 120 nH · DNP</text>
+<circle cx="1320" cy="1430" r="5" fill="#224657"/>
+<circle cx="1580" cy="1430" r="5" fill="#224657"/>
+<circle cx="1190" cy="1430" r="5" fill="#224657"/>
+<polyline points="1190,1430 1190,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1190,1499.0 1190,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1167,1481.0 1213,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1167,1499.0 1213,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1224" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_IN_N</text>
+<text x="1224" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">10 µF</text>
+<polyline points="1190,1550 1190,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1174,1562 1206,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1180,1570 1200,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1186,1578 1194,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1600" cy="1430" r="5" fill="#224657"/>
+<polyline points="1600,1430 1600,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1600,1499.0 1600,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1577,1481.0 1623,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1577,1499.0 1623,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1634" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_HF_N</text>
+<text x="1634" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">100 nF</text>
+<polyline points="1600,1550 1600,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1584,1562 1616,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1590,1570 1610,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1596,1578 1604,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1770" cy="1430" r="5" fill="#224657"/>
+<polyline points="1770,1430 1770,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1770,1499.0 1770,1550" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1747,1481.0 1793,1481.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1747,1499.0 1793,1499.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1804" y="1487.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_LOCAL_N</text>
+<text x="1804" y="1517.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">10 µF</text>
+<polyline points="1770,1550 1770,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1754,1562 1786,1562" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1760,1570 1780,1570" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1766,1578 1774,1578" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="1065" y="1612" font-size="19" text-anchor="start" fill="#172b4d" font-weight="400">R_PWR 与 L_PWR 二选一；默认装 0 Ω，电感选装后需验证 LC 响应。</text>
+<text x="1065" y="1641" font-size="19" text-anchor="start" fill="#526779" font-weight="400">电容均为无极性陶瓷；100 nF 靠近 13 / 10 脚，10 µF 核对有效容值。</text>
+<rect x="65" y="1695" width="1870" height="440" rx="12" fill="#f8fafb" stroke="#d6e3e9" stroke-width="2"/>
+<text x="90" y="1738" font-size="26" text-anchor="start" fill="#172b4d" font-weight="700">增益控制滤波与参考地  /  上方同名网络相连</text>
+<circle cx="125" cy="1900" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<polyline points="125,1900 350,1900" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="350,1900 449.0,1900" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="521.0,1900 620,1900" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="449.0" y="1888" width="72" height="24" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="485.0" y="1873" font-size="21" text-anchor="middle" fill="#224657" font-weight="400">R_GAIN</text>
+<text x="485.0" y="1940" font-size="22" text-anchor="middle" fill="#224657" font-weight="600">100 Ω · 0.1%</text>
+<polyline points="620,1900 1315,1900" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1315" cy="1900" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="125" y="1815" font-size="23" text-anchor="start" fill="#172b4d" font-weight="600">来自外部 DAC + 电平转换 / 缓冲</text>
+<text x="125" y="1850" font-size="21" text-anchor="start" fill="#526779" font-weight="400">GAIN_DRV：低阻抗双极性电压源</text>
+<text x="1315" y="1865" font-size="22" text-anchor="end" fill="#172b4d" font-weight="600">GPOS_CTRL → U6.11</text>
+<circle cx="760" cy="1900" r="5" fill="#224657"/>
+<polyline points="760,1900 760,1951.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="760,1969.0 760,2020" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="737,1951.0 783,1951.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="737,1969.0 783,1969.0" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="794" y="1957.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">C_GAIN</text>
+<text x="794" y="1987.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">1 nF · C0G</text>
+<polyline points="760,2020 760,2032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="744,2032 776,2032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="750,2040 770,2040" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="756,2048 764,2048" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1080" cy="1900" r="5" fill="#224657"/>
+<polyline points="1080,1900 1080,1951.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1080,1969.0 1080,2020" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1057,1951.0 1103,1951.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1057,1969.0 1103,1969.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<text x="1114" y="1957.0" font-size="20" text-anchor="start" fill="#a36d36" font-weight="400">C_GAIN_SLOW</text>
+<text x="1114" y="1987.0" font-size="21" text-anchor="start" fill="#a36d36" font-weight="600">100 nF · DNP</text>
+<polyline points="1080,2020 1080,2032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1064,2032 1096,2032" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1070,2040 1090,2040" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1076,2048 1084,2048" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1530" cy="1835" r="7" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1530" y="1802" font-size="22" text-anchor="middle" fill="#172b4d" font-weight="600">GNEG_CTRL → U6.12</text>
+<polyline points="1530,1835 1530,1897.0" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1530,1953.0 1530,2015" fill="none" stroke="#224657" stroke-width="3"/>
+<rect x="1519" y="1897.0" width="22" height="56" fill="white" stroke="#224657" stroke-width="3"/>
+<text x="1556" y="1922.0" font-size="20" text-anchor="start" fill="#224657" font-weight="400">R_GNEG</text>
+<text x="1556" y="1953.0" font-size="21" text-anchor="start" fill="#224657" font-weight="600">0 Ω</text>
+<polyline points="1530,2015 1530,2027" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1514,2027 1546,2027" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1520,2035 1540,2035" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1526,2043 1534,2043" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1530,1835 1760,1835" fill="none" stroke="#224657" stroke-width="3"/>
+<circle cx="1530" cy="1835" r="5" fill="#224657"/>
+<polyline points="1760,1835 1760,1916.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1760,1934.0 1760,2015" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1737,1916.0 1783,1916.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<polyline points="1737,1934.0 1783,1934.0" fill="none" stroke="#a36d36" stroke-width="3"/>
+<text x="1794" y="1922.0" font-size="20" text-anchor="start" fill="#a36d36" font-weight="400">C_GNEG</text>
+<text x="1794" y="1952.0" font-size="21" text-anchor="start" fill="#a36d36" font-weight="600">1 nF · DNP</text>
+<polyline points="1760,2015 1760,2027" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1744,2027 1776,2027" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1750,2035 1770,2035" fill="none" stroke="#224657" stroke-width="3"/>
+<polyline points="1756,2043 1764,2043" fill="none" stroke="#224657" stroke-width="3"/>
+<text x="95" y="2090" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">默认 R_GAIN / C_GAIN：τ ≈ 0.1 µs；外接低阻抗理想源时，7τ ≈ 0.7 µs（不含芯片、DAC 与缓冲器响应）。</text>
+<text x="95" y="2120" font-size="21" text-anchor="start" fill="#526779" font-weight="400">若选装 C_GAIN_SLOW，τ ≈ 10.1 µs，7τ ≈ 71 µs；切档后需留出实际测得的稳定时间。</text>
+<line x1="65" y1="2170" x2="1935" y2="2170" stroke="#d6e3e9" stroke-width="2"/>
+<text x="65" y="2205" font-size="21" text-anchor="start" fill="#172b4d" font-weight="400">控制范围：GPOS − GNEG ≈ −0.417 ～ +0.574 V；GAIN_DRV 需覆盖此范围及偏置误差，不能直接接单极性 DAC 输出。</text>
+<text x="65" y="2242" font-size="21" text-anchor="start" fill="#526779" font-weight="400">状态：完成模块外围与调试预留；DAC / 缓冲器型号、电源发生器另页设计。新增滤波和实际器件尚未完成整链仿真 / 实测验证。</text>
+<text x="65" y="2278" font-size="20" text-anchor="start" fill="#526779" font-weight="400">依据：本地 AD8336 Rev.G 第 7、22、24–25 页及 V7 连接。图中位号为绘制参考，整板统一编号后执行 EDA ERC。</text>
+</g></svg>

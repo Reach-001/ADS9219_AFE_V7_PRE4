@@ -1,0 +1,14 @@
+* ADS9219 passive analog input equivalent, datasheet Rev C, Figure 7-1.
+* NOT a TI ADC macro-model. No digital conversion, noise, distortion,
+* sampling kickback, common-mode shutdown or supply current is modeled.
+* ESD clamps are omitted: validate recommended operating limits separately.
+.subckt ADS9219_INPUT P N AVDD GND params: CIN_SCALE=1
+RP P IP 0.6
+RN N IN 0.6
+RCP IP CP 2
+RCN IN CN 2
+CP CP GND {22p*CIN_SCALE}
+CN CN GND {22p*CIN_SCALE}
+IBP IP GND 0.1n
+IBN IN GND 0.1n
+.ends ADS9219_INPUT

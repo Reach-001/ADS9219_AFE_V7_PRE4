@@ -1,0 +1,61 @@
+{
+  "17_STATIC_DAC.run": {
+    "steps": 260,
+    "elapsed_s": 116.14262670790777,
+    "input_sha256": "ae9275ed0f8871e6f0ab0130014e48fc0b0fc9373e8dd99a28d94bd846ebe5e6"
+  },
+  "18_GAIN_SWITCH.run": {
+    "steps": 16,
+    "elapsed_s": 35.0136948749423,
+    "input_sha256": "187675c6bb274ac7aa2729c28d09cf94af0d835ec95dd725ad34b0f0178e3ee6"
+  },
+  "19_DAC_RESET.run": {
+    "steps": 4,
+    "elapsed_s": 18.997617374639958,
+    "input_sha256": "eba695ab71fbc53a0c3eb8c0c80158b7ebc7be757997dc385b3074b515a3fce5"
+  },
+  "20_CONTROL_RIPPLE.run": {
+    "steps": 2,
+    "elapsed_s": 7.303391832858324,
+    "input_sha256": "74cd3616c34800d28f9be362fbd613ad0589eb97c9db3329235fccf13c434b3b"
+  },
+  "21_BIAS_STATIC.run": {
+    "steps": 52,
+    "elapsed_s": 24.91845158301294,
+    "input_sha256": "7568fe16c514b9d04e9d546238c9a3b9173f7ca59c28d25e7927f7f00370d058"
+  },
+  "22_BIAS_RESET.run": {
+    "steps": 6,
+    "elapsed_s": 18.97236799960956,
+    "input_sha256": "d3aad0d5eee2bd90cc1491d741d010195cd85590a8ef6195da6efd77c883e1a2"
+  },
+  "23_BIAS_PHASE_STRESS.run": {
+    "steps": 12,
+    "elapsed_s": 61.000807291828096,
+    "input_sha256": "946467dd5b954520b22406d07d724997f7e14c5c351aae8536951afb3442fd9f"
+  },
+  "24_GAIN_SWITCH_BIAS.run": {
+    "steps": 16,
+    "elapsed_s": 35.60411887476221,
+    "input_sha256": "34297fe9147c0d210f54072b824551e3d5aad9656bf90ee69cbc0750224324d1"
+  },
+  "reference_pdf_sha256": "fa7d48d80133ef5287c74676e25ee43368314cc503872844d912911c344f224e",
+  "total_sweep_cases": 368,
+  "main_asc_unchanged": true,
+  "gain_control_unchanged": true,
+  "evaluation_sources_sha256": {
+    "analyze.py": "b26215bb3284be232f91d7050a033bcdf2b61919e2eefaba44ba757f14e49b51",
+    "analyze_bias.py": "ecb97577fb1347540c32f8a69f56f561ba8d59f339e19cf43d5cfb9819bea5ce",
+    "analyze_bias_phase.py": "49b4a686db2c5ce2d606e3002e8a08ca4f6e83acba2863170b8f7e99188dcdd9",
+    "analyze_bias_switch.py": "da67e8aed2ed105bc14090f2a22fb92f76428a7abcba1ba1319f90a39c9ac240",
+    "build.py": "76f9a71bd1741d5b9c5327b4fbffb16fa9405ed3505dcc9759ee98b4bc2cb420",
+    "build_bias_candidate.py": "dfe1d46464c1f40d702b1b289cab219b7479cb4caf1e7a9cefa5542a23294ba0",
+    "build_bias_stress.py": "9f4edeb0b836c8d2c6eddc0d8a017df89705b26eb86c8c7cb269ce186c7b8f9f",
+    "build_bias_switch.py": "3ea94d309cd7ed749b6ea825a53a72027a5f6f0dccb74ef250b68021705f6f71",
+    "crosscheck.py": "bff686ec3af20083ef7b92adc62138a0182cccfea3d46053827cb0573ece92c3",
+    "finalize_report.py": "1fd0991cb5267123ad2e43307934fdd47ebcd74c88463686ff86c3793fa7eb73",
+    "plot.py": "304530d769722201eee51efc47c0d857c87fafc922c5eb74463db0d724ab5762",
+    "plot_bias.py": "b442d334c40d5ea1b685e7feb6fc08be6c2352d0ee867b36a4f66f9c77cfdde3"
+  },
+  "native_snapshot_sha256": "31374893557d73d94275f337ad375045a7620416effaeb2fc5420bbabc9905dc"
+}

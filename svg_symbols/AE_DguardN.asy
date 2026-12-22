@@ -1,0 +1,18 @@
+Version 4
+SymbolType CELL
+LINE Normal 0 112 0 80
+LINE Normal 0 48 0 0
+LINE Normal -16 80 16 80
+LINE Normal 16 80 0 48
+LINE Normal 0 48 -16 80
+LINE Normal -16 48 32 48
+WINDOW 0 48 32 Left 2
+WINDOW 3 48 64 Left 2
+SYMATTR Prefix X
+SYMATTR Value BAT54
+PIN 0 112 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN 0 0 NONE 0
+PINATTR PinName K
+PINATTR SpiceOrder 2

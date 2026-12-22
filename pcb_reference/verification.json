@@ -1,0 +1,152 @@
+{
+  "source": "ADS9219_AFE_V7_前置4倍_完整连线版.asc",
+  "source_sha256": "f9c8b8dcb904e60373ce7bc2e527a9c3d01f7e47651536e1c0324131bb4c55fc",
+  "bom_source": "V7_BOM_RC.xlsx",
+  "bom_source_sha256": "e96c39b3c8c5afbe02a260dc6b969739c9150bbaf6e1ea1f7fec83dfbccb2f27",
+  "bom_sheet": "阻容BOM",
+  "display_value_column": "采购值",
+  "purchase_value_changes": [
+    {
+      "ref": "R_HP10_1",
+      "design_value": "3128.3 Ω",
+      "purchase_value": "3120 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_2",
+      "design_value": "3665.4 Ω",
+      "purchase_value": "3650 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_3",
+      "design_value": "1296.1 Ω",
+      "purchase_value": "1300 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_4",
+      "design_value": "8847 Ω",
+      "purchase_value": "8870 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_1",
+      "design_value": "1042.6 Ω",
+      "purchase_value": "1040 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_2",
+      "design_value": "1221.8 Ω",
+      "purchase_value": "1230 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_4",
+      "design_value": "2949.53 Ω",
+      "purchase_value": "2940 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_1",
+      "design_value": "625.65 Ω",
+      "purchase_value": "626 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_2",
+      "design_value": "733.05 Ω",
+      "purchase_value": "732 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_3",
+      "design_value": "259.22 Ω",
+      "purchase_value": "258 Ω",
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_4",
+      "design_value": "1769.4 Ω",
+      "purchase_value": "1760 Ω",
+      "tolerance": "±0.1%"
+    }
+  ],
+  "native_device_count": 108,
+  "native_graph_device_count": 107,
+  "all_symbol_pins_match_native_netlist": true,
+  "excluded_simulation_instances": [
+    "Rsrc",
+    "Vae",
+    "Vcm",
+    "Vgpos",
+    "Vhpf_a0",
+    "Vhpf_a1",
+    "Vhpf_en",
+    "Vminus15",
+    "Vminus5",
+    "Vmux_a0",
+    "Vmux_a1",
+    "Vmux_en",
+    "Vplus15",
+    "Vplus5"
+  ],
+  "retained_symbol_instances": 93,
+  "multi_panel_instances_once": true,
+  "hardware_resistor_count": 41,
+  "hardware_capacitor_count_after_split": 30,
+  "adc_pin_polarity_verified_locally": true,
+  "physical_pin_maps_verified_against_local_datasheets": true,
+  "scope": "Analog signal chain and common-mode reference only. Package pin numbers use stated example packages; ADC digital/power peripherals need completion.",
+  "local_datasheet_directory": "/Users/reach/Project/LTspice/数据手册",
+  "local_datasheets": [
+    {
+      "name": "AD8336.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/AD8336.pdf",
+      "sha256": "622d119dfa67edb65aa6afeefcbbed2172e45f7f4c18bc2645764ff1b790b307"
+    },
+    {
+      "name": "ADG1204.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/ADG1204.pdf",
+      "sha256": "7c0c9c305e6fb7894030a38213e6bd4886f3bc40a55796f736d85bfd8e91453d"
+    },
+    {
+      "name": "BAT54,215.PDF",
+      "path": "/Users/reach/Project/LTspice/数据手册/BAT54,215.PDF",
+      "sha256": "40b7447c4bbe3a9153d07a28620275322e1b4a7375c89de312d1f4b8c7325847"
+    },
+    {
+      "name": "opa810.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/opa810.pdf",
+      "sha256": "74c61ac238989c94c1cf0d70da41bff6e167a590f86e06bae7cdd734d8fd26fa"
+    },
+    {
+      "name": "THS4551.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/THS4551.pdf",
+      "sha256": "ee0fb24b601564720314990b57044c38904ddcd01961b5adda61658fa887d871"
+    },
+    {
+      "name": "BAV199.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/BAV199.pdf",
+      "sha256": "ab2f26d003e3c1d8f7e4e7ac674ae055849970bf7b392a7d5d31eca443aab9e2"
+    },
+    {
+      "name": "PESD24VF1BL.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/PESD24VF1BL.pdf",
+      "sha256": "c20ce38404f4b617e8b2c36eb552158bbdf6a167044e32537f72f35c0b472e14"
+    },
+    {
+      "name": "ADS9219.pdf",
+      "path": "/Users/reach/Project/LTspice/数据手册/ADS9219.pdf",
+      "sha256": "517fd16f584c1aad7cc7487f9be887ec35a874095def6a8719792c9f325c0b0f"
+    }
+  ],
+  "references": {
+    "OPA810": "https://www.ti.com/lit/ds/symlink/opa810.pdf",
+    "ADG1204": "https://www.analog.com/media/en/technical-documentation/data-sheets/adg1204.pdf",
+    "AD8336": "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8336.pdf",
+    "THS4551": "https://www.ti.com/lit/ds/symlink/ths4551.pdf",
+    "ADS9219": "https://www.ti.com/lit/ds/symlink/ads9219.pdf"
+  }
+}

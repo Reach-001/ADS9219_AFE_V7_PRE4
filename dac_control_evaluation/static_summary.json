@@ -1,0 +1,37 @@
+{
+  "states": {
+    "ideal_control": {
+      "max_abs_gain_change_pct": 0.0,
+      "min_adc_vpp": 1.5982129066367512,
+      "max_adc_vpp": 1.5995689100045638,
+      "within_1pct_vs_ideal": 52
+    },
+    "rounded_code_and_1uA": {
+      "max_abs_gain_change_pct": 0.1592268824795795,
+      "min_adc_vpp": 1.5956681220501272,
+      "max_adc_vpp": 1.5992550132741403,
+      "within_1pct_vs_ideal": 52
+    },
+    "TUE_minus_9mV": {
+      "max_abs_gain_change_pct": 10.170552457649473,
+      "min_adc_vpp": 1.435665824582336,
+      "max_adc_vpp": 1.5606361422077855,
+      "within_1pct_vs_ideal": 0
+    },
+    "TUE_plus_9mV": {
+      "max_abs_gain_change_pct": 9.852780925130089,
+      "min_adc_vpp": 1.6376423962993276,
+      "max_adc_vpp": 1.7556867487267607,
+      "within_1pct_vs_ideal": 0
+    },
+    "known_offset_compensation_demo": {
+      "max_abs_gain_change_pct": 0.03636220591844985,
+      "min_adc_vpp": 1.5977905446988885,
+      "max_adc_vpp": 1.5996593294610608,
+      "within_1pct_vs_ideal": 52
+    }
+  },
+  "code_min": 28218,
+  "code_max": 39028,
+  "lsb_v": 9.1552734375e-05
+}

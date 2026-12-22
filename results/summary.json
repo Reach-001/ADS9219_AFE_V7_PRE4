@@ -1,0 +1,22 @@
+{
+  "ac_total": 52,
+  "ac_amplitude_pass": 52,
+  "ac_band_pass": 52,
+  "ac_amplitude_max_error_pct": 8.430627836952809e-05,
+  "ac_band_error_pct": [
+    -0.04347100986633601,
+    0.46106657816205043
+  ],
+  "sine_total": 52,
+  "sine_pass": 52,
+  "max_sine_peak_v": 0.8644929799301191,
+  "edge_total": 52,
+  "edge_pass": 52,
+  "max_edge_peak_v": 2.245210742021552,
+  "overload_windows": 104,
+  "overload_recovered": 104,
+  "overload_within_adc_range": 104,
+  "overload_preamp_swing_pass": 104,
+  "max_overload_preamp_peak_v": 1.8685655531092527,
+  "max_recovered_settle_us": 2170.7026183367543
+}

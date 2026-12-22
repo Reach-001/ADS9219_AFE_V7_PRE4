@@ -1,0 +1,257 @@
+﻿位号,型号,功能引脚,实际脚号,网络,封装依据,说明
+XTVS,PESD24VF1BL,K1,1,AE_IN,SOD882 / DFN1006-2,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+XTVS,PESD24VF1BL,K2,2,AGND,SOD882 / DFN1006-2,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlim1,49.9,A,按最终封装核对,AE_IN,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlim1,49.9,B,按最终封装核对,rlim_mid,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlim2,49.9,A,按最终封装核对,rlim_mid,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlim2,49.9,B,按最终封装核对,protected,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Ccouple,220n,A,按最终封装核对,protected,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Ccouple,220n,B,按最终封装核对,n_ac,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rbias,{BIAS_R},A,按最终封装核对,n_ac,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rbias,{BIAS_R},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,GND,13,AGND,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,VDD,12,+15VA,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,EN,2,RANGE_EN,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,A0,1,RANGE_A0,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,A1,14,RANGE_A1,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,D,6,mux_out,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,S1,4,tap1,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,S2,5,tap2,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,S3,11,tap3,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,S4,10,tap4,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U2,ADG1204,VSS,3,−15VA,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad1,200,A,按最终封装核对,n_ac,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad1,200,B,按最终封装核对,tap1,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad2,9.09k,A,按最终封装核对,tap1,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad2,9.09k,B,按最终封装核对,tap2,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad3,499,A,按最终封装核对,tap2,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad3,499,B,按最终封装核对,tap3,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad4,165,A,按最终封装核对,tap3,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad4,165,B,按最终封装核对,tap4,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad5,165,A,按最终封装核对,tap4,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rlad5,165,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rwire_mux,330,A,按最终封装核对,mux_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rwire_mux,330,B,按最终封装核对,opa810_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+DguardP,BAT54,A,1,opa810_in,SOT23，2脚NC,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+DguardP,BAT54,K,3,+5VA,SOT23，2脚NC,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+DguardN,BAT54,A,1,−5VA,SOT23，2脚NC,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+DguardN,BAT54,K,3,opa810_in,SOT23，2脚NC,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U3,OPA810,IN+,3,opa810_in,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U3,OPA810,IN-,4,hpf_feed,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U3,OPA810,OUT,1,hpf_feed,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U3,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U3,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,GND,13,AGND,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,VDD,12,+15VA,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,EN,2,HPF_EN,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,A0,1,HPF_A0,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,A1,14,HPF_A1,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,D,6,hpf,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,S1,4,hpf_feed,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,S2,5,hpf10,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,S3,11,hpf30,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,S4,10,hpf50,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U4,ADG1204,VSS,3,−15VA,TSSOP-14（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rbleed,1Meg,A,按最终封装核对,hpf,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rbleed,1Meg,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rprotect,100,A,按最终封装核对,hpf,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rprotect,100,B,按最终封装核对,gbuf_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dp1,BAV199,A,1,gbuf_in,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dp1,BAV199,K,3,dpmid,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dp2,BAV199,A,3,dpmid,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dp2,BAV199,K,2,AGND,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dn2,BAV199,A,3,dnmid,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dn2,BAV199,K,2,gbuf_in,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dn1,BAV199,A,1,AGND,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Dn1,BAV199,K,3,dnmid,SOT23（双串联二极管）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U5,OPA810,IN+,3,gbuf_in,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U5,OPA810,IN-,4,gain_buf_out,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U5,OPA810,OUT,1,gain_buf_out,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U5,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U5,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cinter,33µ,A,按最终封装核对,gain_buf_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cinter,33µ,B,按最终封装核对,pre_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinter_bias,10k,A,按最终封装核对,pre_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinter_bias,10k,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,VOUT,1,gain_device_out,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,PWRA,2,AGND,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,VCOM,3,AGND,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,INPP,4,pre_in,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,INPN,5,pre_fb,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,PRAO,8,pre_out,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,VGAI,9,vga_in,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,VNEG,10,−5VA,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,GPOS,11,VGAIN_GPOS,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,GNEG,12,AGND,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U6,AD8336,VPOS,13,+5VA,LFCSP-16,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RskA,499,A,按最终封装核对,gain_device_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RskA,499,B,按最终封装核对,sk_x,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CskA,124.7p,A,按最终封装核对,sk_x,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CskA,124.7p,B,按最终封装核对,sk_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RskB,499,A,按最终封装核对,sk_x,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RskB,499,B,按最终封装核对,sk_y,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CskB,100p,A,按最终封装核对,sk_y,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CskB,100p,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U7,OPA810,IN+,3,sk_y,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U7,OPA810,IN-,4,sk_out,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U7,OPA810,OUT,1,sk_out,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U7,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U7,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinv_in,1k,A,按最终封装核对,sk_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinv_in,1k,B,按最终封装核对,inv_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cphase,4.7p,A,按最终封装核对,sk_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cphase,4.7p,B,按最终封装核对,inv_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U8,OPA810,IN+,3,AGND,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U8,OPA810,IN-,4,inv_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U8,OPA810,OUT,1,inv_out,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U8,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U8,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinv_fb,1k,A,按最终封装核对,inv_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rinv_fb,1k,B,按最终封装核对,inv_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cout,68µ,A,按最终封装核对,sk_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cout,68µ,B,按最终封装核对,gain_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RreturnP,1Meg,A,按最终封装核对,gain_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RreturnP,1Meg,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cref,68µ,A,按最终封装核对,inv_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cref,68µ,B,按最终封装核对,ref_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RreturnN,1Meg,A,按最终封装核对,ref_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RreturnN,1Meg,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R1P,100,A,按最终封装核对,gain_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R1P,100,B,按最终封装核对,ap,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R2P,316,A,按最终封装核对,ap,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R2P,316,B,按最终封装核对,inp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C1P,1n,A,按最终封装核对,ap,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C1P,1n,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R3P,330,A,按最终封装核对,ap,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R3P,330,B,按最终封装核对,outn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C2P,22p,A,按最终封装核对,inp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C2P,22p,B,按最终封装核对,outn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R1N,100,A,按最终封装核对,ref_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R1N,100,B,按最终封装核对,an,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R2N,316,A,按最终封装核对,an,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R2N,316,B,按最终封装核对,inn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C1N,1n,A,按最终封装核对,an,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C1N,1n,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R3N,330,A,按最终封装核对,an,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R3N,330,B,按最终封装核对,outp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C2N,22p,A,按最终封装核对,inn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C2N,22p,B,按最终封装核对,outp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cdiff,47p,A,按最终封装核对,inp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cdiff,47p,B,按最终封装核对,inn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,IN+,8,inp,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,IN-,1,inn,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,OUT+,4,outp,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,OUT-,5,outn,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,VOCM,2,VOCM_FDA,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,VCC,3,+5VA,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,VEE,6,AGND,DGK / VSSOP-8（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RisoN,20,A,按最终封装核对,outn,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RisoN,20,B,按最终封装核对,adc_n,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RisoP,20,A,按最终封装核对,outp,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RisoP,20,B,按最终封装核对,adc_p,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cfilter,47p,A,按最终封装核对,adc_p,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cfilter,47p,B,按最终封装核对,adc_n,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+ADC,ADS9219,P,3,adc_p,RHA / VQFN-40,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+ADC,ADS9219,N,4,adc_n,RHA / VQFN-40,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+ADC,ADS9219,AVDD,"1,10",+5VA,RHA / VQFN-40,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+ADC,ADS9219,GND,"2,9,12,15,34,38",AGND,RHA / VQFN-40,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CM,OPA810,IN+,3,ADC_VCMOUT,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CM,OPA810,IN-,4,vcm_drv,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CM,OPA810,OUT,1,vcm_drv,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CM,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CM,OPA810,VEE,2,AGND,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RCM,47,A,按最终封装核对,vcm_drv,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+RCM,47,B,按最终封装核对,VOCM_FDA,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CCM,10n,A,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CCM,10n,B,按最终封装核对,VOCM_FDA,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cinv_fb,4.7p,A,按最终封装核对,inv_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cinv_fb,4.7p,B,按最终封装核对,inv_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_1,{4.7n*S_C1},A,按最终封装核对,hpf_feed,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_1,{4.7n*S_C1},B,按最终封装核对,hp10_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_2,{4.7n*S_C2},A,按最终封装核对,hp10_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_2,{4.7n*S_C2},B,按最终封装核对,hp10_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_1,{3128.3*S_R1},A,按最终封装核对,hp10_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_1,{3128.3*S_R1},B,按最终封装核对,hp10_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_2,{3665.4*S_R2},A,按最终封装核对,hp10_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_2,{3665.4*S_R2},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_1,OPA810,IN+,3,hp10_b,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_1,OPA810,IN-,4,hp10_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_1,OPA810,OUT,1,hp10_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_1,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_1,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_3,{4.7n*S_C3},A,按最终封装核对,hp10_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_3,{4.7n*S_C3},B,按最终封装核对,hp10_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_4,{4.7n*S_C4},A,按最终封装核对,hp10_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP10_4,{4.7n*S_C4},B,按最终封装核对,hp10_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_3,{1296.1*S_R3},A,按最终封装核对,hp10_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_3,{1296.1*S_R3},B,按最终封装核对,hpf10,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_4,{8847*S_R4},A,按最终封装核对,hp10_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP10_4,{8847*S_R4},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_2,OPA810,IN+,3,hp10_d,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_2,OPA810,IN-,4,hpf10,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_2,OPA810,OUT,1,hpf10,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_2,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP10_2,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_1,{4.7n*S_C1},A,按最终封装核对,hpf_feed,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_1,{4.7n*S_C1},B,按最终封装核对,hp30_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_2,{4.7n*S_C2},A,按最终封装核对,hp30_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_2,{4.7n*S_C2},B,按最终封装核对,hp30_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_1,{1042.6*S_R1},A,按最终封装核对,hp30_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_1,{1042.6*S_R1},B,按最终封装核对,hp30_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_2,{1221.8*S_R2},A,按最终封装核对,hp30_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_2,{1221.8*S_R2},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_1,OPA810,IN+,3,hp30_b,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_1,OPA810,IN-,4,hp30_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_1,OPA810,OUT,1,hp30_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_1,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_1,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_3,{4.7n*S_C3},A,按最终封装核对,hp30_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_3,{4.7n*S_C3},B,按最终封装核对,hp30_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_4,{4.7n*S_C4},A,按最终封装核对,hp30_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP30_4,{4.7n*S_C4},B,按最终封装核对,hp30_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_3,{432*S_R3},A,按最终封装核对,hp30_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_3,{432*S_R3},B,按最终封装核对,hpf30,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_4,{2949.53*S_R4},A,按最终封装核对,hp30_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP30_4,{2949.53*S_R4},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_2,OPA810,IN+,3,hp30_d,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_2,OPA810,IN-,4,hpf30,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_2,OPA810,OUT,1,hpf30,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_2,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP30_2,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_1,{4.7n*S_C1},A,按最终封装核对,hpf_feed,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_1,{4.7n*S_C1},B,按最终封装核对,hp50_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_2,{4.7n*S_C2},A,按最终封装核对,hp50_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_2,{4.7n*S_C2},B,按最终封装核对,hp50_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_1,{625.65*S_R1},A,按最终封装核对,hp50_a,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_1,{625.65*S_R1},B,按最终封装核对,hp50_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_2,{733.05*S_R2},A,按最终封装核对,hp50_b,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_2,{733.05*S_R2},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_1,OPA810,IN+,3,hp50_b,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_1,OPA810,IN-,4,hp50_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_1,OPA810,OUT,1,hp50_m,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_1,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_1,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_3,{4.7n*S_C3},A,按最终封装核对,hp50_m,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_3,{4.7n*S_C3},B,按最终封装核对,hp50_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_4,{4.7n*S_C4},A,按最终封装核对,hp50_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+C_HP50_4,{4.7n*S_C4},B,按最终封装核对,hp50_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_3,{259.22*S_R3},A,按最终封装核对,hp50_c,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_3,{259.22*S_R3},B,按最终封装核对,hpf50,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_4,{1769.4*S_R4},A,按最终封装核对,hp50_d,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+R_HP50_4,{1769.4*S_R4},B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_2,OPA810,IN+,3,hp50_d,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_2,OPA810,IN-,4,hpf50,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_2,OPA810,OUT,1,hpf50,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_2,OPA810,VCC,5,+5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+HP50_2,OPA810,VEE,2,−5VA,DBV / SOT-23-5（示例封装）,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rpre_fb,300,A,按最终封装核对,pre_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rpre_fb,300,B,按最终封装核对,pre_fb,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rpre_g,100,A,按最终封装核对,pre_fb,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Rpre_g,100,B,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CVCM_ADC,1µ,A,按最终封装核对,AGND,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+CVCM_ADC,1µ,B,按最终封装核对,ADC_VCMOUT,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cpre_vga,33µ,A,按最终封装核对,pre_out,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+Cpre_vga,33µ,B,按最终封装核对,vga_in,未统一指定,连线对应原ASC；阻容值以SVG中的Excel BOM采购值为准；SPICE顺序不等于实物脚号
+U9,THS4551,PD,7,+5VA,DGK / VSSOP-8（示例封装）,正常工作拉高；仿真宏模型没有该端口
+U6,AD8336,EPAD,EP,AGND,LFCSP-16,按手册接地散热；NC 6/7/14/15/16不连接
+ADC,ADS9219,VCMOUT,5,ADC_VCMOUT,RHA / VQFN-40,真实ADC的输出；仿真中以理想Vcm源表示

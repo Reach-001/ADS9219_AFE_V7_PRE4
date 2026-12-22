@@ -1,0 +1,703 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22800" height="8200" viewBox="0 0 22800 8200" role="img"><style>text{font-family:"Arial Unicode MS","PingFang SC","Microsoft YaHei",Arial,sans-serif}line,path,rect,ellipse{stroke-linecap:round;stroke-linejoin:round}svg{background:#fff}</style><rect x="0" y="0" width="22800" height="8200" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="160" y="140" font-size="66" fill="#14243a" text-anchor="start" font-weight="600">ADS9219 AFE V7  PCB原理图绘制参考：连续连线图</text>
+<text x="160" y="250" font-size="36" fill="#14243a" text-anchor="start" font-weight="400">按最新ASC实际连接导出；红色脚号按所选示例封装。阻容采用Excel BOM采购值，精度见各位号。</text>
+<text x="160" y="325" font-size="34" fill="#9a5800" text-anchor="start" font-weight="400">只覆盖当前模拟链路；ADC完整供电/基准/时钟/LVDS/SPI外围仍需按手册补齐。</text>
+<line x1="19296" y1="464" x2="19232" y2="464" stroke="#125d4a" stroke-width="3"/>
+<line x1="18672" y1="560" x2="18288" y2="560" stroke="#125d4a" stroke-width="3"/>
+<line x1="19232" y1="560" x2="19232" y2="464" stroke="#125d4a" stroke-width="3"/>
+<line x1="19232" y1="560" x2="18768" y2="560" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="560" x2="19232" y2="560" stroke="#125d4a" stroke-width="3"/>
+<line x1="14768" y1="768" x2="14656" y2="768" stroke="#125d4a" stroke-width="3"/>
+<line x1="15600" y1="768" x2="14864" y2="768" stroke="#125d4a" stroke-width="3"/>
+<line x1="19168" y1="816" x2="18960" y2="816" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="816" x2="19264" y2="816" stroke="#125d4a" stroke-width="3"/>
+<line x1="640" y1="1008" x2="576" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="992" y1="1008" x2="928" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="1248" y1="1008" x2="1184" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="1696" y1="1008" x2="1632" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="3072" y1="1008" x2="3008" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="3424" y1="1008" x2="3360" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="4384" y1="1008" x2="4320" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="11280" y1="1008" x2="11216" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="11728" y1="1008" x2="11664" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="12400" y1="1008" x2="12336" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="13136" y1="1008" x2="13072" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="14464" y1="1008" x2="14400" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="14768" y1="1008" x2="14704" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="15104" y1="1008" x2="15040" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="16192" y1="1008" x2="16128" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="17504" y1="1008" x2="17440" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="18400" y1="1008" x2="18336" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="18928" y1="1008" x2="18864" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="20848" y1="1008" x2="20784" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="560" y1="1104" x2="400" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="576" y1="1104" x2="576" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="576" y1="1104" x2="560" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="768" y1="1104" x2="576" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="928" y1="1104" x2="928" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="928" y1="1104" x2="864" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="1008" y1="1104" x2="928" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="1184" y1="1104" x2="1184" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="1184" y1="1104" x2="1104" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="1264" y1="1104" x2="1184" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="1632" y1="1104" x2="1632" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="1632" y1="1104" x2="1376" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="1664" y1="1104" x2="1632" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1104" x2="1664" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3008" y1="1104" x2="3008" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="3008" y1="1104" x2="2944" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3072" y1="1104" x2="3008" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3328" y1="1104" x2="3328" y2="848" stroke="#125d4a" stroke-width="3"/>
+<line x1="3328" y1="1104" x2="3184" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3360" y1="1104" x2="3360" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="3360" y1="1104" x2="3328" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3552" y1="1104" x2="3360" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3952" y1="1104" x2="3888" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="4048" y1="1104" x2="3952" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="4320" y1="1104" x2="4320" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="4320" y1="1104" x2="4048" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="10736" y1="1104" x2="4320" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11184" y1="1104" x2="11088" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11216" y1="1104" x2="11216" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="11216" y1="1104" x2="11184" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11344" y1="1104" x2="11216" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11568" y1="1104" x2="11456" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1104" x2="11664" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1104" x2="11568" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11856" y1="1104" x2="11664" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12336" y1="1104" x2="12336" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="12336" y1="1104" x2="12176" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12384" y1="1104" x2="12336" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12480" y1="1104" x2="12384" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12880" y1="1104" x2="12576" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="13072" y1="1104" x2="13072" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="13072" y1="1104" x2="12880" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="13392" y1="1104" x2="13072" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="13552" y1="1104" x2="13488" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="14400" y1="1104" x2="14400" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="14400" y1="1104" x2="14288" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="14512" y1="1104" x2="14400" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="14656" y1="1104" x2="14656" y2="768" stroke="#125d4a" stroke-width="3"/>
+<line x1="14656" y1="1104" x2="14608" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="14704" y1="1104" x2="14704" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="14704" y1="1104" x2="14656" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="14816" y1="1104" x2="14704" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15008" y1="1104" x2="14912" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15040" y1="1104" x2="15040" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="15040" y1="1104" x2="15008" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15168" y1="1104" x2="15040" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15552" y1="1104" x2="15504" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15600" y1="1104" x2="15600" y2="768" stroke="#125d4a" stroke-width="3"/>
+<line x1="15600" y1="1104" x2="15552" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15728" y1="1104" x2="15600" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="16128" y1="1104" x2="16128" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="16128" y1="1104" x2="15728" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="16752" y1="1104" x2="16128" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="1104" x2="16848" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="17440" y1="1104" x2="17440" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="17440" y1="1104" x2="17040" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18032" y1="1104" x2="17440" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1104" x2="18288" y2="560" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1104" x2="18128" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18336" y1="1104" x2="18336" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="18336" y1="1104" x2="18288" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18544" y1="1104" x2="18336" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18864" y1="1104" x2="18864" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="18864" y1="1104" x2="18640" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="1104" x2="18960" y2="816" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="1104" x2="18864" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="19104" y1="1104" x2="18960" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="1104" x2="19616" y2="816" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="1104" x2="19536" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="1104" x2="19696" y2="560" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="1104" x2="19616" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="20096" y1="1104" x2="19696" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="20480" y1="1104" x2="20208" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="20784" y1="1104" x2="20784" y2="1008" stroke="#125d4a" stroke-width="3"/>
+<line x1="20784" y1="1104" x2="20480" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="21344" y1="1104" x2="20784" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1152" x2="2448" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2656" y1="1200" x2="2592" y2="1200" stroke="#125d4a" stroke-width="3"/>
+<line x1="560" y1="1216" x2="560" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11568" y1="1232" x2="11568" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="11568" y1="1232" x2="11504" y2="1232" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1232" x2="11568" y2="1232" stroke="#125d4a" stroke-width="3"/>
+<line x1="3552" y1="1264" x2="3520" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="11856" y1="1264" x2="11776" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="15168" y1="1264" x2="15120" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1280" x2="18288" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1296" x2="2448" y2="1248" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1296" x2="2592" y2="1200" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1296" x2="2448" y2="1296" stroke="#125d4a" stroke-width="3"/>
+<line x1="2736" y1="1296" x2="2592" y2="1296" stroke="#125d4a" stroke-width="3"/>
+<line x1="11504" y1="1296" x2="11504" y2="1232" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1296" x2="11664" y2="1232" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="1312" x2="17040" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1344" x2="2448" y2="1296" stroke="#125d4a" stroke-width="3"/>
+<line x1="3328" y1="1344" x2="3328" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="10736" y1="1344" x2="10000" y2="1344" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="1344" x2="18960" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="20480" y1="1344" x2="20480" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12880" y1="1392" x2="12880" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15008" y1="1392" x2="15008" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="560" y1="1408" x2="560" y2="1328" stroke="#125d4a" stroke-width="3"/>
+<line x1="1664" y1="1408" x2="1664" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="2656" y1="1408" x2="2592" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="5072" y1="1408" x2="4560" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="1408" x2="5168" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="11184" y1="1408" x2="11184" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3520" y1="1424" x2="3520" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="3952" y1="1424" x2="3952" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="3952" y1="1424" x2="3520" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="11504" y1="1424" x2="11504" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="11568" y1="1424" x2="11504" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1424" x2="11664" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="11728" y1="1424" x2="11664" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="15120" y1="1424" x2="15120" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="15552" y1="1424" x2="15552" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15552" y1="1424" x2="15120" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="15728" y1="1424" x2="15728" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="15824" y1="1424" x2="15728" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="16032" y1="1424" x2="15936" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="11504" y1="1440" x2="11504" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1440" x2="11664" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1456" x2="18288" y2="1392" stroke="#125d4a" stroke-width="3"/>
+<line x1="7280" y1="1472" x2="6768" y2="1472" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="1472" x2="7376" y2="1472" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="1472" x2="17040" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1504" x2="2448" y2="1456" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1504" x2="2592" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1504" x2="2448" y2="1504" stroke="#125d4a" stroke-width="3"/>
+<line x1="2736" y1="1504" x2="2592" y2="1504" stroke="#125d4a" stroke-width="3"/>
+<line x1="11776" y1="1520" x2="11776" y2="1264" stroke="#125d4a" stroke-width="3"/>
+<line x1="12384" y1="1520" x2="12384" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="12384" y1="1520" x2="11776" y2="1520" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1552" x2="2448" y2="1504" stroke="#125d4a" stroke-width="3"/>
+<line x1="12880" y1="1568" x2="12880" y2="1504" stroke="#125d4a" stroke-width="3"/>
+<line x1="13392" y1="1568" x2="13392" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="13552" y1="1568" x2="13392" y2="1568" stroke="#125d4a" stroke-width="3"/>
+<line x1="1664" y1="1584" x2="1664" y2="1520" stroke="#125d4a" stroke-width="3"/>
+<line x1="11184" y1="1584" x2="11184" y2="1520" stroke="#125d4a" stroke-width="3"/>
+<line x1="15008" y1="1584" x2="15008" y2="1504" stroke="#125d4a" stroke-width="3"/>
+<line x1="2656" y1="1600" x2="2592" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="10736" y1="1600" x2="10160" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="16032" y1="1600" x2="16032" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="16096" y1="1600" x2="16032" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="16672" y1="1600" x2="16608" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="17504" y1="1600" x2="17440" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="18400" y1="1600" x2="18336" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="18928" y1="1600" x2="18864" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="19920" y1="1600" x2="19856" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="20848" y1="1600" x2="20784" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="11504" y1="1616" x2="11504" y2="1536" stroke="#125d4a" stroke-width="3"/>
+<line x1="11664" y1="1616" x2="11664" y2="1536" stroke="#125d4a" stroke-width="3"/>
+<line x1="14448" y1="1648" x2="14288" y2="1648" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1696" x2="2448" y2="1648" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1696" x2="2592" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1696" x2="2448" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="2736" y1="1696" x2="2592" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="15728" y1="1696" x2="15728" y2="1424" stroke="#125d4a" stroke-width="3"/>
+<line x1="15824" y1="1696" x2="15728" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16032" y1="1696" x2="16032" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="16032" y1="1696" x2="15936" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16128" y1="1696" x2="16032" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16528" y1="1696" x2="16464" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16608" y1="1696" x2="16608" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="16608" y1="1696" x2="16528" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16752" y1="1696" x2="16608" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="1696" x2="16848" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="17440" y1="1696" x2="17440" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="17440" y1="1696" x2="17040" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18032" y1="1696" x2="17440" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1696" x2="18128" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18336" y1="1696" x2="18336" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="18336" y1="1696" x2="18288" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18400" y1="1696" x2="18336" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18544" y1="1696" x2="18400" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18864" y1="1696" x2="18864" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="18864" y1="1696" x2="18640" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="1696" x2="18960" y2="1456" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="1696" x2="18864" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19104" y1="1696" x2="18960" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="1696" x2="19536" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="1696" x2="19616" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19856" y1="1696" x2="19856" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="19856" y1="1696" x2="19696" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="20096" y1="1696" x2="19856" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="20480" y1="1696" x2="20480" y2="1456" stroke="#125d4a" stroke-width="3"/>
+<line x1="20480" y1="1696" x2="20208" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="20784" y1="1696" x2="20784" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="20784" y1="1696" x2="20480" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="21344" y1="1696" x2="20784" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="13552" y1="1728" x2="13360" y2="1728" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1744" x2="2448" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="2656" y1="1808" x2="2592" y2="1808" stroke="#125d4a" stroke-width="3"/>
+<line x1="4048" y1="1856" x2="4048" y2="1104" stroke="#125d4a" stroke-width="3"/>
+<line x1="4208" y1="1856" x2="4048" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="1856" x2="4560" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="1856" x2="4320" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="4784" y1="1856" x2="4560" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="1856" x2="4896" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="1856" x2="5040" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="10736" y1="1856" x2="10320" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="16128" y1="1856" x2="16096" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="1872" x2="17040" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="1872" x2="18288" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="14448" y1="1888" x2="14448" y2="1648" stroke="#125d4a" stroke-width="3"/>
+<line x1="14640" y1="1888" x2="14448" y2="1888" stroke="#125d4a" stroke-width="3"/>
+<line x1="14816" y1="1888" x2="14736" y2="1888" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1904" x2="2448" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1904" x2="2592" y2="1808" stroke="#125d4a" stroke-width="3"/>
+<line x1="2592" y1="1904" x2="2448" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="2736" y1="1904" x2="2592" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="1920" x2="5840" y2="1408" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="1920" x2="5744" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="1920" x2="5840" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="6192" y1="1920" x2="5904" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="6416" y1="1920" x2="6192" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="1920" x2="6768" y2="1472" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="1920" x2="6528" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="6992" y1="1920" x2="6768" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="1920" x2="7104" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="1920" x2="7248" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="1952" x2="2448" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="19216" y1="1952" x2="19216" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="19440" y1="1952" x2="19440" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="21568" y1="1968" x2="21568" y2="1904" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="1984" x2="5264" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="1984" x2="8048" y2="1472" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="1984" x2="7952" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="1984" x2="8048" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="8336" y1="1984" x2="8112" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="10000" y1="1984" x2="10000" y2="1344" stroke="#125d4a" stroke-width="3"/>
+<line x1="10000" y1="1984" x2="8336" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="16096" y1="1984" x2="16096" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="19216" y1="1984" x2="19216" y2="1952" stroke="#125d4a" stroke-width="3"/>
+<line x1="19904" y1="1984" x2="19216" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="18288" y1="2032" x2="18288" y2="1968" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="2048" x2="7472" y2="2048" stroke="#125d4a" stroke-width="3"/>
+<line x1="17040" y1="2048" x2="17040" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="10912" y1="2064" x2="10912" y2="2016" stroke="#125d4a" stroke-width="3"/>
+<line x1="2448" y1="2096" x2="2448" y2="2048" stroke="#125d4a" stroke-width="3"/>
+<line x1="2848" y1="2096" x2="2848" y2="2048" stroke="#125d4a" stroke-width="3"/>
+<line x1="18960" y1="2096" x2="18960" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19168" y1="2096" x2="18960" y2="2096" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="2096" x2="19616" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19616" y1="2096" x2="19264" y2="2096" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="2112" x2="5040" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="16032" y1="2128" x2="16032" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16224" y1="2128" x2="16032" y2="2128" stroke="#125d4a" stroke-width="3"/>
+<line x1="16528" y1="2128" x2="16528" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="16528" y1="2128" x2="16320" y2="2128" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="2176" x2="7248" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="18400" y1="2224" x2="18400" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="18672" y1="2224" x2="18400" y2="2224" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="2224" x2="19696" y2="1696" stroke="#125d4a" stroke-width="3"/>
+<line x1="19696" y1="2224" x2="18768" y2="2224" stroke="#125d4a" stroke-width="3"/>
+<line x1="13616" y1="2256" x2="13616" y2="2208" stroke="#125d4a" stroke-width="3"/>
+<line x1="13744" y1="2256" x2="13744" y2="2208" stroke="#125d4a" stroke-width="3"/>
+<line x1="14000" y1="2256" x2="14000" y2="2208" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="2288" x2="5040" y2="2224" stroke="#125d4a" stroke-width="3"/>
+<line x1="5264" y1="2304" x2="5264" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="2304" x2="5904" y2="1920" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="2304" x2="5264" y2="2304" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="2352" x2="7248" y2="2288" stroke="#125d4a" stroke-width="3"/>
+<line x1="7472" y1="2368" x2="7472" y2="2048" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="2368" x2="8112" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="2368" x2="7472" y2="2368" stroke="#125d4a" stroke-width="3"/>
+<line x1="16224" y1="2384" x2="16160" y2="2384" stroke="#125d4a" stroke-width="3"/>
+<line x1="16384" y1="2384" x2="16336" y2="2384" stroke="#125d4a" stroke-width="3"/>
+<line x1="13360" y1="2656" x2="13360" y2="1728" stroke="#125d4a" stroke-width="3"/>
+<line x1="13840" y1="2656" x2="13360" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="14448" y1="2656" x2="14448" y2="1888" stroke="#125d4a" stroke-width="3"/>
+<line x1="14448" y1="2656" x2="13936" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="18528" y1="2656" x2="18528" y2="2640" stroke="#125d4a" stroke-width="3"/>
+<line x1="18816" y1="2656" x2="18528" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="18912" y1="2656" x2="18816" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="19008" y1="2656" x2="18912" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="19712" y1="2720" x2="19520" y2="2720" stroke="#125d4a" stroke-width="3"/>
+<line x1="19904" y1="2720" x2="19904" y2="1984" stroke="#125d4a" stroke-width="3"/>
+<line x1="19904" y1="2720" x2="19824" y2="2720" stroke="#125d4a" stroke-width="3"/>
+<line x1="19008" y1="2784" x2="18880" y2="2784" stroke="#125d4a" stroke-width="3"/>
+<line x1="13360" y1="2800" x2="13360" y2="2656" stroke="#125d4a" stroke-width="3"/>
+<line x1="5072" y1="2944" x2="4560" y2="2944" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="2944" x2="5168" y2="2944" stroke="#125d4a" stroke-width="3"/>
+<line x1="19264" y1="2944" x2="19264" y2="2912" stroke="#125d4a" stroke-width="3"/>
+<line x1="7280" y1="3008" x2="6768" y2="3008" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="3008" x2="7376" y2="3008" stroke="#125d4a" stroke-width="3"/>
+<line x1="18880" y1="3008" x2="18880" y2="2784" stroke="#125d4a" stroke-width="3"/>
+<line x1="19520" y1="3008" x2="19520" y2="2720" stroke="#125d4a" stroke-width="3"/>
+<line x1="19520" y1="3008" x2="18880" y2="3008" stroke="#125d4a" stroke-width="3"/>
+<line x1="13360" y1="3040" x2="13360" y2="2912" stroke="#125d4a" stroke-width="3"/>
+<line x1="4048" y1="3392" x2="4048" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="4208" y1="3392" x2="4048" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="3392" x2="4560" y2="2944" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="3392" x2="4320" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="4784" y1="3392" x2="4560" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="3392" x2="4896" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="3392" x2="5040" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="3456" x2="5840" y2="2944" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="3456" x2="5744" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="3456" x2="5840" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="6192" y1="3456" x2="5904" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="6416" y1="3456" x2="6192" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="3456" x2="6768" y2="3008" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="3456" x2="6528" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="6992" y1="3456" x2="6768" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="3456" x2="7104" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="3456" x2="7248" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="3520" x2="5264" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="3520" x2="8048" y2="3008" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="3520" x2="7952" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="3520" x2="8048" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="8336" y1="3520" x2="8112" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="10160" y1="3520" x2="10160" y2="1600" stroke="#125d4a" stroke-width="3"/>
+<line x1="10160" y1="3520" x2="8336" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="3584" x2="7472" y2="3584" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="3648" x2="5040" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="3712" x2="7248" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="3824" x2="5040" y2="3760" stroke="#125d4a" stroke-width="3"/>
+<line x1="5264" y1="3840" x2="5264" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="3840" x2="5904" y2="3456" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="3840" x2="5264" y2="3840" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="3888" x2="7248" y2="3824" stroke="#125d4a" stroke-width="3"/>
+<line x1="7472" y1="3904" x2="7472" y2="3584" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="3904" x2="8112" y2="3520" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="3904" x2="7472" y2="3904" stroke="#125d4a" stroke-width="3"/>
+<line x1="5072" y1="4480" x2="4560" y2="4480" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="4480" x2="5168" y2="4480" stroke="#125d4a" stroke-width="3"/>
+<line x1="7280" y1="4544" x2="6768" y2="4544" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="4544" x2="7376" y2="4544" stroke="#125d4a" stroke-width="3"/>
+<line x1="4048" y1="4928" x2="4048" y2="3392" stroke="#125d4a" stroke-width="3"/>
+<line x1="4208" y1="4928" x2="4048" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="4928" x2="4560" y2="4480" stroke="#125d4a" stroke-width="3"/>
+<line x1="4560" y1="4928" x2="4320" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="4784" y1="4928" x2="4560" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="4928" x2="4896" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="4928" x2="5040" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="4992" x2="5840" y2="4480" stroke="#125d4a" stroke-width="3"/>
+<line x1="5840" y1="4992" x2="5744" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="4992" x2="5840" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="6192" y1="4992" x2="5904" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="6416" y1="4992" x2="6192" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="4992" x2="6768" y2="4544" stroke="#125d4a" stroke-width="3"/>
+<line x1="6768" y1="4992" x2="6528" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="6992" y1="4992" x2="6768" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="4992" x2="7104" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="4992" x2="7248" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="5360" y1="5056" x2="5264" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="5056" x2="8048" y2="4544" stroke="#125d4a" stroke-width="3"/>
+<line x1="8048" y1="5056" x2="7952" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="5056" x2="8048" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="8336" y1="5056" x2="8112" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="10320" y1="5056" x2="10320" y2="1856" stroke="#125d4a" stroke-width="3"/>
+<line x1="10320" y1="5056" x2="8336" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="7568" y1="5120" x2="7472" y2="5120" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="5184" x2="5040" y2="4928" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="5248" x2="7248" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="5040" y1="5360" x2="5040" y2="5296" stroke="#125d4a" stroke-width="3"/>
+<line x1="5264" y1="5376" x2="5264" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="5376" x2="5904" y2="4992" stroke="#125d4a" stroke-width="3"/>
+<line x1="5904" y1="5376" x2="5264" y2="5376" stroke="#125d4a" stroke-width="3"/>
+<line x1="7248" y1="5424" x2="7248" y2="5360" stroke="#125d4a" stroke-width="3"/>
+<line x1="7472" y1="5440" x2="7472" y2="5120" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="5440" x2="8112" y2="5056" stroke="#125d4a" stroke-width="3"/>
+<line x1="8112" y1="5440" x2="7472" y2="5440" stroke="#125d4a" stroke-width="3"/>
+<circle cx="19232" cy="560" r="7" fill="#125d4a"/>
+<circle cx="560" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="576" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="928" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="1184" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="1632" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="1664" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="3008" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="3328" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="3360" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="3952" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="4048" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="4320" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="11184" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="11216" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="11568" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="11664" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="12336" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="12384" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="12880" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="13072" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="14400" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="14656" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="14704" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="15008" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="15040" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="15552" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="15600" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="15728" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="16128" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="17040" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="17440" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="18288" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="18336" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="18864" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="18960" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="19616" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="19696" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="20480" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="20784" cy="1104" r="7" fill="#125d4a"/>
+<circle cx="11568" cy="1232" r="7" fill="#125d4a"/>
+<circle cx="2448" cy="1296" r="7" fill="#125d4a"/>
+<circle cx="2592" cy="1296" r="7" fill="#125d4a"/>
+<circle cx="11504" cy="1424" r="7" fill="#125d4a"/>
+<circle cx="11664" cy="1424" r="7" fill="#125d4a"/>
+<circle cx="15728" cy="1424" r="7" fill="#125d4a"/>
+<circle cx="2448" cy="1504" r="7" fill="#125d4a"/>
+<circle cx="2592" cy="1504" r="7" fill="#125d4a"/>
+<circle cx="16032" cy="1600" r="7" fill="#125d4a"/>
+<circle cx="2448" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="2592" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="16032" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="16528" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="16608" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="17040" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="17440" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="18288" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="18336" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="18400" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="18864" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="18960" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="19616" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="19696" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="19856" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="20480" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="20784" cy="1696" r="7" fill="#125d4a"/>
+<circle cx="4048" cy="1856" r="7" fill="#125d4a"/>
+<circle cx="4560" cy="1856" r="7" fill="#125d4a"/>
+<circle cx="5040" cy="1856" r="7" fill="#125d4a"/>
+<circle cx="14448" cy="1888" r="7" fill="#125d4a"/>
+<circle cx="2448" cy="1904" r="7" fill="#125d4a"/>
+<circle cx="2592" cy="1904" r="7" fill="#125d4a"/>
+<circle cx="5840" cy="1920" r="7" fill="#125d4a"/>
+<circle cx="5904" cy="1920" r="7" fill="#125d4a"/>
+<circle cx="6768" cy="1920" r="7" fill="#125d4a"/>
+<circle cx="7248" cy="1920" r="7" fill="#125d4a"/>
+<circle cx="8048" cy="1984" r="7" fill="#125d4a"/>
+<circle cx="8112" cy="1984" r="7" fill="#125d4a"/>
+<circle cx="13360" cy="2656" r="7" fill="#125d4a"/>
+<circle cx="4048" cy="3392" r="7" fill="#125d4a"/>
+<circle cx="4560" cy="3392" r="7" fill="#125d4a"/>
+<circle cx="5040" cy="3392" r="7" fill="#125d4a"/>
+<circle cx="5840" cy="3456" r="7" fill="#125d4a"/>
+<circle cx="5904" cy="3456" r="7" fill="#125d4a"/>
+<circle cx="6768" cy="3456" r="7" fill="#125d4a"/>
+<circle cx="7248" cy="3456" r="7" fill="#125d4a"/>
+<circle cx="8048" cy="3520" r="7" fill="#125d4a"/>
+<circle cx="8112" cy="3520" r="7" fill="#125d4a"/>
+<circle cx="4560" cy="4928" r="7" fill="#125d4a"/>
+<circle cx="5040" cy="4928" r="7" fill="#125d4a"/>
+<circle cx="5840" cy="4992" r="7" fill="#125d4a"/>
+<circle cx="5904" cy="4992" r="7" fill="#125d4a"/>
+<circle cx="6768" cy="4992" r="7" fill="#125d4a"/>
+<circle cx="7248" cy="4992" r="7" fill="#125d4a"/>
+<circle cx="8048" cy="5056" r="7" fill="#125d4a"/>
+<circle cx="8112" cy="5056" r="7" fill="#125d4a"/>
+<g id="part-XTVS" data-ref="XTVS" data-model="PESD24VF1BL_OFF"><title>XTVS / PESD24VF1BL_OFF / K1:AE_IN, K2:AGND</title><line x1="560" y1="1216" x2="560" y2="1232" stroke="#26384c" stroke-width="3"/><line x1="560" y1="1232" x2="536" y2="1264" stroke="#26384c" stroke-width="3"/><line x1="560" y1="1232" x2="584" y2="1264" stroke="#26384c" stroke-width="3"/><line x1="536" y1="1264" x2="584" y2="1264" stroke="#26384c" stroke-width="3"/><line x1="560" y1="1264" x2="560" y2="1280" stroke="#26384c" stroke-width="3"/><line x1="536" y1="1280" x2="584" y2="1280" stroke="#26384c" stroke-width="3"/><line x1="536" y1="1280" x2="560" y2="1312" stroke="#26384c" stroke-width="3"/><line x1="584" y1="1280" x2="560" y2="1312" stroke="#26384c" stroke-width="3"/><line x1="560" y1="1312" x2="560" y2="1328" stroke="#26384c" stroke-width="3"/><text x="512" y="1253.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">XTVS</text><text x="512" y="1285.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">PESD24VF1BL</text><text x="548" y="1204" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><text x="548" y="1316" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">2</text></g>
+<g id="part-Rlim1" data-ref="Rlim1" data-model="49.9"><title>Rlim1 / 49.9 / A:AE_IN, B:rlim_mid</title><rect x="768" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="816" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rlim1</text><text x="816" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">49.9 Ω ±1%</text></g>
+<g id="part-Rlim2" data-ref="Rlim2" data-model="49.9"><title>Rlim2 / 49.9 / A:rlim_mid, B:protected</title><rect x="1008" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="1056" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rlim2</text><text x="1056" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">49.9 Ω ±1%</text></g>
+<g id="part-Ccouple" data-ref="Ccouple" data-model="220n"><title>Ccouple / 220n / A:protected, B:n_ac</title><line x1="1264" y1="1104" x2="1312" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="1328" y1="1104" x2="1376" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="1312" y1="1072" x2="1312" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="1328" y1="1072" x2="1328" y2="1136" stroke="#26384c" stroke-width="3"/><text x="1312" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Ccouple</text><text x="1312" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">220 nF ±10%</text></g>
+<g id="part-Rbias" data-ref="Rbias" data-model="{BIAS_R}"><title>Rbias / {BIAS_R} / A:n_ac, B:AGND</title><rect x="1648" y="1408" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="1616" y="1445.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rbias</text><text x="1616" y="1493.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1 MΩ ±1%</text></g>
+<g id="part-U2" data-ref="U2" data-model="ADG1204"><title>U2 / ADG1204 / GND:AGND, VDD:+15VA, EN:RANGE_EN, A0:RANGE_A0, A1:RANGE_A1, D:mux_out, S1:tap1, S2:tap2, S3:tap3, S4:tap4, VSS:−15VA</title><rect x="2736" y="944" width="208" height="1104" fill="none" stroke="#24364d" stroke-width="3"/><text x="2752" y="1267.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S1</text><text x="2752" y="1475.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S2</text><text x="2752" y="1667.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S3</text><text x="2752" y="1875.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S4</text><text x="2928" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">D</text><text x="2848" y="1923.92" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">RANGE</text><text x="2848" y="989.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U2</text><text x="2848" y="1029.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">ADG1204</text><text x="2860" y="2078" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">13</text><text x="2812" y="2078" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">12</text><line x1="2800" y1="2048" x2="2800" y2="2133" stroke="#125d4a" stroke-width="3"/><text x="2792" y="2163" font-size="22" fill="#1d4ed8" text-anchor="end" font-weight="400">+15VA</text><text x="2908" y="932" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="2896" y1="944" x2="2896" y2="859" stroke="#125d4a" stroke-width="3"/><g transform="translate(2903,839) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">RANGE_EN</text></g><text x="2812" y="932" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><line x1="2800" y1="944" x2="2800" y2="859" stroke="#125d4a" stroke-width="3"/><g transform="translate(2807,839) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">RANGE_A0</text></g><text x="2860" y="932" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">14</text><line x1="2848" y1="944" x2="2848" y2="859" stroke="#125d4a" stroke-width="3"/><g transform="translate(2855,839) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">RANGE_A1</text></g><text x="2956" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">6</text><text x="2724" y="1284" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="2724" y="1492" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">5</text><text x="2724" y="1684" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">11</text><text x="2724" y="1892" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">10</text><text x="2908" y="2078" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">3</text><line x1="2896" y1="2048" x2="2896" y2="2133" stroke="#125d4a" stroke-width="3"/><text x="2904" y="2163" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">−15VA</text><text x="2886" y="2044" font-size="21" fill="#9a5800" text-anchor="middle" font-weight="400">7/8/9 NC</text></g>
+<g id="part-Rlad1" data-ref="Rlad1" data-model="200"><title>Rlad1 / 200 / A:n_ac, B:tap1</title><rect x="2432" y="1152" width="32" height="96" fill="none" stroke="#24364d" stroke-width="3"/><text x="2400" y="1189.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rlad1</text><text x="2400" y="1221.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">200 Ω ±0.1%</text></g>
+<g id="part-Rlad2" data-ref="Rlad2" data-model="9.09k"><title>Rlad2 / 9.09k / A:tap1, B:tap2</title><rect x="2432" y="1344" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="2400" y="1381.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rlad2</text><text x="2400" y="1429.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">9.09 kΩ ±0.1%</text></g>
+<g id="part-Rlad3" data-ref="Rlad3" data-model="499"><title>Rlad3 / 499 / A:tap2, B:tap3</title><rect x="2432" y="1552" width="32" height="96" fill="none" stroke="#24364d" stroke-width="3"/><text x="2400" y="1589.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rlad3</text><text x="2400" y="1621.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">499 Ω ±0.1%</text></g>
+<g id="part-Rlad4" data-ref="Rlad4" data-model="165"><title>Rlad4 / 165 / A:tap3, B:tap4</title><rect x="2432" y="1744" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="2400" y="1781.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rlad4</text><text x="2400" y="1829.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">165 Ω ±0.1%</text></g>
+<g id="part-Rlad5" data-ref="Rlad5" data-model="165"><title>Rlad5 / 165 / A:tap4, B:AGND</title><rect x="2432" y="1952" width="32" height="96" fill="none" stroke="#24364d" stroke-width="3"/><text x="2400" y="1989.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rlad5</text><text x="2400" y="2021.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">165 Ω ±0.1%</text></g>
+<g id="part-Rwire_mux" data-ref="Rwire_mux" data-model="330"><title>Rwire_mux / 330 / A:mux_out, B:opa810_in</title><rect x="3072" y="1088" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="3136" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rwire_mux</text><text x="3136" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">330 Ω ±1%</text></g>
+<g id="part-DguardP" data-ref="DguardP" data-model="BAT54"><title>DguardP / BAT54 / A:opa810_in, K:+5VA</title><line x1="3328" y1="848" x2="3328" y2="816" stroke="#26384c" stroke-width="3"/><line x1="3328" y1="784" x2="3328" y2="752" stroke="#26384c" stroke-width="3"/><line x1="3312" y1="816" x2="3344" y2="816" stroke="#26384c" stroke-width="3"/><line x1="3344" y1="816" x2="3328" y2="784" stroke="#26384c" stroke-width="3"/><line x1="3328" y1="784" x2="3312" y2="816" stroke="#26384c" stroke-width="3"/><line x1="3312" y1="784" x2="3360" y2="784" stroke="#26384c" stroke-width="3"/><text x="3376" y="789.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">DguardP</text><text x="3376" y="821.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">BAT54</text><text x="3316" y="836" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><text x="3316" y="740" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><line x1="3238" y1="752" x2="3328" y2="752" stroke="#125d4a" stroke-width="3"/><text x="3232" y="742" font-size="23" fill="#1d4ed8" text-anchor="end" font-weight="400">+5VA</text></g>
+<g id="part-DguardN" data-ref="DguardN" data-model="BAT54"><title>DguardN / BAT54 / A:−5VA, K:opa810_in</title><line x1="3328" y1="1456" x2="3328" y2="1424" stroke="#26384c" stroke-width="3"/><line x1="3328" y1="1392" x2="3328" y2="1344" stroke="#26384c" stroke-width="3"/><line x1="3312" y1="1424" x2="3344" y2="1424" stroke="#26384c" stroke-width="3"/><line x1="3344" y1="1424" x2="3328" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="3328" y1="1392" x2="3312" y2="1424" stroke="#26384c" stroke-width="3"/><line x1="3312" y1="1392" x2="3360" y2="1392" stroke="#26384c" stroke-width="3"/><text x="3376" y="1397.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">DguardN</text><text x="3376" y="1429.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">BAT54</text><text x="3316" y="1444" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><line x1="3238" y1="1456" x2="3328" y2="1456" stroke="#125d4a" stroke-width="3"/><text x="3232" y="1446" font-size="23" fill="#1d4ed8" text-anchor="end" font-weight="400">−5VA</text><text x="3316" y="1332" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text></g>
+<g id="part-U3" data-ref="U3" data-model="OPA810"><title>U3 / OPA810 / IN+:opa810_in, IN-:hpf_feed, OUT:hpf_feed, VCC:+5VA, VEE:−5VA</title><rect x="3552" y="896" width="336" height="448" fill="none" stroke="#24364d" stroke-width="3"/><line x1="3680" y1="1072" x2="3680" y2="1184" stroke="#26384c" stroke-width="3"/><line x1="3680" y1="1184" x2="3792" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="3792" y1="1136" x2="3680" y2="1072" stroke="#26384c" stroke-width="3"/><text x="3568" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN+</text><text x="3568" y="1235.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN-</text><text x="3872" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT</text><text x="3712" y="941.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U3</text><text x="3712" y="981.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="3540" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="3540" y="1252" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="3900" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="3740" y="884" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="3728" y1="896" x2="3728" y2="811" stroke="#125d4a" stroke-width="3"/><text x="3738" y="808" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="3740" y="1374" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="3728" y1="1344" x2="3728" y2="1429" stroke="#125d4a" stroke-width="3"/><text x="3738" y="1432" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-U4" data-ref="U4" data-model="ADG1204"><title>U4 / ADG1204 / GND:AGND, VDD:+15VA, EN:HPF_EN, A0:HPF_A0, A1:HPF_A1, D:hpf, S1:hpf_feed, S2:hpf10, S3:hpf30, S4:hpf50, VSS:−15VA</title><rect x="10736" y="928" width="352" height="1088" fill="none" stroke="#24364d" stroke-width="3"/><text x="10752" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S1</text><text x="10752" y="1315.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S2</text><text x="10752" y="1571.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S3</text><text x="10752" y="1827.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">S4</text><text x="11072" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">D</text><text x="10912" y="1891.92" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">HPF</text><text x="10912" y="973.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U4</text><text x="10912" y="1013.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">ADG1204</text><text x="10924" y="2046" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">13</text><text x="10828" y="2046" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">12</text><line x1="10816" y1="2016" x2="10816" y2="2101" stroke="#125d4a" stroke-width="3"/><text x="10808" y="2131" font-size="22" fill="#1d4ed8" text-anchor="end" font-weight="400">+15VA</text><text x="11004" y="916" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="10992" y1="928" x2="10992" y2="843" stroke="#125d4a" stroke-width="3"/><g transform="translate(10999,823) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">HPF_EN</text></g><text x="10828" y="916" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><line x1="10816" y1="928" x2="10816" y2="843" stroke="#125d4a" stroke-width="3"/><g transform="translate(10823,823) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">HPF_A0</text></g><text x="10924" y="916" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">14</text><line x1="10912" y1="928" x2="10912" y2="843" stroke="#125d4a" stroke-width="3"/><g transform="translate(10919,823) rotate(-90)"><text x="0" y="0" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">HPF_A1</text></g><text x="11100" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">6</text><text x="10724" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="10724" y="1332" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">5</text><text x="10724" y="1588" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">11</text><text x="10724" y="1844" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">10</text><text x="11004" y="2046" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">3</text><line x1="10992" y1="2016" x2="10992" y2="2101" stroke="#125d4a" stroke-width="3"/><text x="11000" y="2131" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">−15VA</text><text x="10886" y="2028" font-size="21" fill="#9a5800" text-anchor="middle" font-weight="400">7/8/9 NC</text></g>
+<g id="part-Rbleed" data-ref="Rbleed" data-model="1Meg"><title>Rbleed / 1Meg / A:hpf, B:AGND</title><rect x="11168" y="1408" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="11280" y="1429.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rbleed</text><text x="11264" y="1493.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1 MΩ ±1%</text></g>
+<g id="part-Rprotect" data-ref="Rprotect" data-model="100"><title>Rprotect / 100 / A:hpf, B:gbuf_in</title><rect x="11344" y="1088" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="11408" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rprotect</text><text x="11408" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">100 Ω ±1%</text></g>
+<g id="part-Dp1" data-ref="Dp1" data-model="BAV199"><title>Dp1 / BAV199 / A:gbuf_in, K:dpmid</title><line x1="11504" y1="1296" x2="11504" y2="1328" stroke="#26384c" stroke-width="3"/><line x1="11504" y1="1360" x2="11504" y2="1408" stroke="#26384c" stroke-width="3"/><line x1="11488" y1="1328" x2="11520" y2="1328" stroke="#26384c" stroke-width="3"/><line x1="11520" y1="1328" x2="11504" y2="1360" stroke="#26384c" stroke-width="3"/><line x1="11504" y1="1360" x2="11488" y2="1328" stroke="#26384c" stroke-width="3"/><line x1="11472" y1="1360" x2="11520" y2="1360" stroke="#26384c" stroke-width="3"/><text x="11456" y="1333.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Dp1</text><text x="11492" y="1284" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><text x="11492" y="1396" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text></g>
+<g id="part-Dp2" data-ref="Dp2" data-model="BAV199"><title>Dp2 / BAV199 / A:dpmid, K:AGND</title><line x1="11504" y1="1440" x2="11504" y2="1472" stroke="#26384c" stroke-width="3"/><line x1="11504" y1="1504" x2="11504" y2="1536" stroke="#26384c" stroke-width="3"/><line x1="11488" y1="1472" x2="11520" y2="1472" stroke="#26384c" stroke-width="3"/><line x1="11520" y1="1472" x2="11504" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="11504" y1="1504" x2="11488" y2="1472" stroke="#26384c" stroke-width="3"/><line x1="11472" y1="1504" x2="11520" y2="1504" stroke="#26384c" stroke-width="3"/><text x="11456" y="1477.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Dp2</text><text x="11492" y="1428" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="11492" y="1524" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">2</text></g>
+<g id="part-Dn2" data-ref="Dn2" data-model="BAV199"><title>Dn2 / BAV199 / A:dnmid, K:gbuf_in</title><line x1="11664" y1="1408" x2="11664" y2="1376" stroke="#26384c" stroke-width="3"/><line x1="11664" y1="1344" x2="11664" y2="1296" stroke="#26384c" stroke-width="3"/><line x1="11648" y1="1376" x2="11696" y2="1376" stroke="#26384c" stroke-width="3"/><line x1="11696" y1="1376" x2="11664" y2="1344" stroke="#26384c" stroke-width="3"/><line x1="11664" y1="1344" x2="11648" y2="1376" stroke="#26384c" stroke-width="3"/><line x1="11648" y1="1344" x2="11696" y2="1344" stroke="#26384c" stroke-width="3"/><text x="11712" y="1333.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">Dn2</text><text x="11652" y="1396" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="11652" y="1284" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">2</text></g>
+<g id="part-Dn1" data-ref="Dn1" data-model="BAV199"><title>Dn1 / BAV199 / A:AGND, K:dnmid</title><line x1="11664" y1="1536" x2="11664" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="11664" y1="1472" x2="11664" y2="1440" stroke="#26384c" stroke-width="3"/><line x1="11648" y1="1504" x2="11696" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="11696" y1="1504" x2="11664" y2="1472" stroke="#26384c" stroke-width="3"/><line x1="11664" y1="1472" x2="11648" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="11648" y1="1472" x2="11696" y2="1472" stroke="#26384c" stroke-width="3"/><text x="11712" y="1477.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">Dn1</text><text x="11652" y="1524" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><text x="11652" y="1428" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text></g>
+<g id="part-U5" data-ref="U5" data-model="OPA810"><title>U5 / OPA810 / IN+:gbuf_in, IN-:gain_buf_out, OUT:gain_buf_out, VCC:+5VA, VEE:−5VA</title><rect x="11856" y="896" width="320" height="448" fill="none" stroke="#24364d" stroke-width="3"/><line x1="11968" y1="1072" x2="11968" y2="1184" stroke="#26384c" stroke-width="3"/><line x1="11968" y1="1184" x2="12080" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="12080" y1="1136" x2="11968" y2="1072" stroke="#26384c" stroke-width="3"/><text x="11872" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN+</text><text x="11872" y="1235.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN-</text><text x="12160" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT</text><text x="12016" y="941.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U5</text><text x="12016" y="981.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="11844" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="11844" y="1252" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="12188" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="12028" y="884" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="12016" y1="896" x2="12016" y2="811" stroke="#125d4a" stroke-width="3"/><text x="12026" y="808" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="12028" y="1374" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="12016" y1="1344" x2="12016" y2="1429" stroke="#125d4a" stroke-width="3"/><text x="12026" y="1432" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-Cinter" data-ref="Cinter" data-model="33µ"><title>Cinter / 33µ / A:gain_buf_out, B:pre_in</title><line x1="12480" y1="1104" x2="12512" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="12544" y1="1104" x2="12576" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="12512" y1="1072" x2="12512" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="12544" y1="1072" x2="12544" y2="1136" stroke="#26384c" stroke-width="3"/><text x="12528" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cinter</text><text x="12528" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">33 µF ±20%</text></g>
+<g id="part-Rinter_bias" data-ref="Rinter_bias" data-model="10k"><title>Rinter_bias / 10k / A:pre_in, B:AGND</title><rect x="12864" y="1392" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="12848" y="1445.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Rinter_bias</text><text x="12848" y="1477.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">10 kΩ ±1%</text></g>
+<g id="part-U6" data-ref="U6" data-model="AD8336"><title>U6 / AD8336 / VOUT:gain_device_out, PWRA:AGND, VCOM:AGND, INPP:pre_in, INPN:pre_fb, PRAO:pre_out, VGAI:vga_in, VNEG:−5VA, GPOS:VGAIN_GPOS, GNEG:AGND, VPOS:+5VA</title><rect x="13552" y="880" width="736" height="1328" fill="none" stroke="#24364d" stroke-width="3"/><line x1="13664" y1="1104" x2="14144" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="13584" y1="1376" x2="14256" y2="1376" stroke="#26384c" stroke-width="3"/><line x1="13808" y1="1504" x2="13808" y2="1792" stroke="#26384c" stroke-width="3"/><line x1="13808" y1="1792" x2="14000" y2="1648" stroke="#26384c" stroke-width="3"/><line x1="14000" y1="1648" x2="13808" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="13552" y1="1568" x2="13808" y2="1568" stroke="#26384c" stroke-width="3"/><line x1="13552" y1="1728" x2="13808" y2="1728" stroke="#26384c" stroke-width="3"/><line x1="14000" y1="1648" x2="14288" y2="1648" stroke="#26384c" stroke-width="3"/><text x="13568" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">VGAI</text><text x="14272" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">VOUT</text><text x="13792" y="1539.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">PRE+</text><text x="13792" y="1699.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">PRE-</text><text x="14016" y="1619.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">PREOUT</text><text x="13920" y="1251.92" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">PRE4 -&gt; external Cpre_vga -&gt; VGA</text><text x="13920" y="925.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U6</text><text x="13920" y="965.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">AD8336</text><text x="14300" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="13628" y="2238" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><text x="13756" y="2238" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">3</text><text x="13540" y="1556" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="13540" y="1716" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">5</text><text x="14300" y="1636" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">8</text><text x="13540" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">9</text><text x="13884" y="2238" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">10</text><line x1="13872" y1="2208" x2="13872" y2="2293" stroke="#125d4a" stroke-width="3"/><text x="13882" y="2296" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text><text x="14044" y="868" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">11</text><line x1="14032" y1="880" x2="14032" y2="795" stroke="#125d4a" stroke-width="3"/><text x="14042" y="792" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">VGAIN_GPOS</text><text x="14012" y="2238" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">12</text><text x="14140" y="2238" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">13</text><line x1="14128" y1="2208" x2="14128" y2="2293" stroke="#125d4a" stroke-width="3"/><text x="14138" y="2296" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="13920" y="2360" font-size="24" fill="#9a5800" text-anchor="middle" font-weight="400">NC 6/7/14/15/16 悬空；EP接AGND</text></g>
+<g id="part-RskA" data-ref="RskA" data-model="499"><title>RskA / 499 / A:gain_device_out, B:sk_x</title><rect x="14512" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="14560" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">RskA</text><text x="14560" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">499 Ω ±0.1%</text></g>
+<g id="part-CskA" data-ref="CskA" data-model="124.7p"><title>CskA / 124.7p / A:sk_x, B:sk_out</title><line x1="14768" y1="768" x2="14768" y2="668" stroke="#125d4a" stroke-width="3"/><line x1="14768" y1="768" x2="14768" y2="868" stroke="#125d4a" stroke-width="3"/><line x1="14880" y1="768" x2="14880" y2="668" stroke="#125d4a" stroke-width="3"/><line x1="14880" y1="768" x2="14880" y2="868" stroke="#125d4a" stroke-width="3"/><g><line x1="14768" y1="668" x2="14816" y2="668" stroke="#26384c" stroke-width="3"/><line x1="14832" y1="668" x2="14880" y2="668" stroke="#26384c" stroke-width="3"/><line x1="14816" y1="638" x2="14816" y2="698" stroke="#26384c" stroke-width="3"/><line x1="14832" y1="638" x2="14832" y2="698" stroke="#26384c" stroke-width="3"/><text x="14824" y="613" font-size="25" fill="#14243a" text-anchor="middle" font-weight="400">CskA1</text><text x="14824" y="733" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">120 pF ±1%</text></g><g><line x1="14768" y1="868" x2="14816" y2="868" stroke="#26384c" stroke-width="3"/><line x1="14832" y1="868" x2="14880" y2="868" stroke="#26384c" stroke-width="3"/><line x1="14816" y1="838" x2="14816" y2="898" stroke="#26384c" stroke-width="3"/><line x1="14832" y1="838" x2="14832" y2="898" stroke="#26384c" stroke-width="3"/><text x="14824" y="813" font-size="25" fill="#14243a" text-anchor="middle" font-weight="400">CskA2</text><text x="14824" y="933" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">4.7 pF ±0.1 pF</text></g></g>
+<g id="part-RskB" data-ref="RskB" data-model="499"><title>RskB / 499 / A:sk_x, B:sk_y</title><rect x="14816" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="14864" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">RskB</text><text x="14864" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">499 Ω ±0.1%</text></g>
+<g id="part-CskB" data-ref="CskB" data-model="100p"><title>CskB / 100p / A:sk_y, B:AGND</title><line x1="15008" y1="1392" x2="15008" y2="1440" stroke="#26384c" stroke-width="3"/><line x1="15008" y1="1456" x2="15008" y2="1504" stroke="#26384c" stroke-width="3"/><line x1="14976" y1="1440" x2="15040" y2="1440" stroke="#26384c" stroke-width="3"/><line x1="14976" y1="1456" x2="15040" y2="1456" stroke="#26384c" stroke-width="3"/><text x="14960" y="1445.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">CskB</text><text x="14960" y="1477.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">100 pF ±1%</text></g>
+<g id="part-U7" data-ref="U7" data-model="OPA810"><title>U7 / OPA810 / IN+:sk_y, IN-:sk_out, OUT:sk_out, VCC:+5VA, VEE:−5VA</title><rect x="15168" y="896" width="336" height="448" fill="none" stroke="#24364d" stroke-width="3"/><line x1="15296" y1="1072" x2="15296" y2="1184" stroke="#26384c" stroke-width="3"/><line x1="15296" y1="1184" x2="15408" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="15408" y1="1136" x2="15296" y2="1072" stroke="#26384c" stroke-width="3"/><text x="15184" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN+</text><text x="15184" y="1235.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN-</text><text x="15488" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT</text><text x="15344" y="941.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U7</text><text x="15344" y="981.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="15156" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="15156" y="1252" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="15516" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="15356" y="884" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="15344" y1="896" x2="15344" y2="811" stroke="#125d4a" stroke-width="3"/><text x="15354" y="808" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="15356" y="1374" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="15344" y1="1344" x2="15344" y2="1429" stroke="#125d4a" stroke-width="3"/><text x="15354" y="1432" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-Rinv_in" data-ref="Rinv_in" data-model="1k"><title>Rinv_in / 1k / A:sk_out, B:inv_m</title><rect x="15824" y="1680" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="15888" y="1653.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rinv_in</text><text x="15888" y="1765.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">1 kΩ ±0.1%</text></g>
+<g id="part-Cphase" data-ref="Cphase" data-model="4.7p"><title>Cphase / 4.7p / A:sk_out, B:inv_m</title><line x1="15824" y1="1424" x2="15872" y2="1424" stroke="#26384c" stroke-width="3"/><line x1="15888" y1="1424" x2="15936" y2="1424" stroke="#26384c" stroke-width="3"/><line x1="15872" y1="1392" x2="15872" y2="1456" stroke="#26384c" stroke-width="3"/><line x1="15888" y1="1392" x2="15888" y2="1456" stroke="#26384c" stroke-width="3"/><text x="15888" y="1365.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cphase</text><text x="15888" y="1477.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 pF ±0.1 pF</text></g>
+<g id="part-U8" data-ref="U8" data-model="OPA810"><title>U8 / OPA810 / IN+:AGND, IN-:inv_m, OUT:inv_out, VCC:+5VA, VEE:−5VA</title><rect x="16128" y="1488" width="336" height="448" fill="none" stroke="#24364d" stroke-width="3"/><line x1="16256" y1="1680" x2="16256" y2="1776" stroke="#26384c" stroke-width="3"/><line x1="16256" y1="1776" x2="16368" y2="1728" stroke="#26384c" stroke-width="3"/><line x1="16368" y1="1728" x2="16256" y2="1680" stroke="#26384c" stroke-width="3"/><text x="16144" y="1827.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN+</text><text x="16144" y="1667.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN-</text><text x="16448" y="1667.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT</text><text x="16304" y="1533.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U8</text><text x="16304" y="1573.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="16116" y="1844" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="16116" y="1684" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="16476" y="1684" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="16300" y="1476" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="16288" y1="1488" x2="16288" y2="1403" stroke="#125d4a" stroke-width="3"/><text x="16298" y="1400" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="16300" y="1966" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="16288" y1="1936" x2="16288" y2="2021" stroke="#125d4a" stroke-width="3"/><text x="16298" y="2024" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-Rinv_fb" data-ref="Rinv_fb" data-model="1k"><title>Rinv_fb / 1k / A:inv_out, B:inv_m</title><rect x="16224" y="2112" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="16272" y="2085.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rinv_fb</text><text x="16272" y="2197.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">1 kΩ ±0.1%</text></g>
+<g id="part-Cout" data-ref="Cout" data-model="68µ"><title>Cout / 68µ / A:sk_out, B:gain_out</title><line x1="16752" y1="1104" x2="16784" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="16816" y1="1104" x2="16848" y2="1104" stroke="#26384c" stroke-width="3"/><line x1="16784" y1="1072" x2="16784" y2="1136" stroke="#26384c" stroke-width="3"/><line x1="16816" y1="1072" x2="16816" y2="1136" stroke="#26384c" stroke-width="3"/><text x="16800" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cout</text><text x="16800" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">68 µF ±20%</text></g>
+<g id="part-RreturnP" data-ref="RreturnP" data-model="1Meg"><title>RreturnP / 1Meg / A:gain_out, B:AGND</title><rect x="17024" y="1312" width="32" height="96" fill="none" stroke="#24364d" stroke-width="3"/><text x="17088" y="1349.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">RreturnP</text><text x="17088" y="1381.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">1 MΩ ±1%</text></g>
+<g id="part-Cref" data-ref="Cref" data-model="68µ"><title>Cref / 68µ / A:inv_out, B:ref_in</title><line x1="16752" y1="1696" x2="16784" y2="1696" stroke="#26384c" stroke-width="3"/><line x1="16816" y1="1696" x2="16848" y2="1696" stroke="#26384c" stroke-width="3"/><line x1="16784" y1="1664" x2="16784" y2="1728" stroke="#26384c" stroke-width="3"/><line x1="16816" y1="1664" x2="16816" y2="1728" stroke="#26384c" stroke-width="3"/><text x="16800" y="1653.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cref</text><text x="16800" y="1765.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">68 µF ±20%</text></g>
+<g id="part-RreturnN" data-ref="RreturnN" data-model="1Meg"><title>RreturnN / 1Meg / A:ref_in, B:AGND</title><rect x="17024" y="1872" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="17088" y="1925.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">RreturnN</text><text x="17088" y="1957.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">1 MΩ ±1%</text></g>
+<g id="part-R1P" data-ref="R1P" data-model="100"><title>R1P / 100 / A:gain_out, B:ap</title><rect x="18032" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18080" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R1P</text><text x="18080" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">100 Ω ±0.1%</text></g>
+<g id="part-R2P" data-ref="R2P" data-model="316"><title>R2P / 316 / A:ap, B:inp</title><rect x="18544" y="1088" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18592" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R2P</text><text x="18592" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">316 Ω ±0.1%</text></g>
+<g id="part-C1P" data-ref="C1P" data-model="1n"><title>C1P / 1n / A:ap, B:AGND</title><line x1="18288" y1="1280" x2="18288" y2="1328" stroke="#26384c" stroke-width="3"/><line x1="18288" y1="1344" x2="18288" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="18256" y1="1328" x2="18320" y2="1328" stroke="#26384c" stroke-width="3"/><line x1="18256" y1="1344" x2="18320" y2="1344" stroke="#26384c" stroke-width="3"/><text x="18240" y="1333.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">C1P</text><text x="18240" y="1365.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1 nF ±1%</text></g>
+<g id="part-R3P" data-ref="R3P" data-model="330"><title>R3P / 330 / A:ap, B:outn</title><rect x="18672" y="544" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18720" y="517.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R3P</text><text x="18720" y="629.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">330 Ω ±0.1%</text></g>
+<g id="part-C2P" data-ref="C2P" data-model="22p"><title>C2P / 22p / A:inp, B:outn</title><line x1="19168" y1="816" x2="19216" y2="816" stroke="#26384c" stroke-width="3"/><line x1="19232" y1="816" x2="19264" y2="816" stroke="#26384c" stroke-width="3"/><line x1="19216" y1="784" x2="19216" y2="832" stroke="#26384c" stroke-width="3"/><line x1="19232" y1="784" x2="19232" y2="832" stroke="#26384c" stroke-width="3"/><text x="19216" y="757.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C2P</text><text x="19216" y="869.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">22 pF ±1%</text></g>
+<g id="part-R1N" data-ref="R1N" data-model="100"><title>R1N / 100 / A:ref_in, B:an</title><rect x="18032" y="1680" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18080" y="1653.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R1N</text><text x="18080" y="1765.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">100 Ω ±0.1%</text></g>
+<g id="part-R2N" data-ref="R2N" data-model="316"><title>R2N / 316 / A:an, B:inn</title><rect x="18544" y="1680" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18592" y="1653.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R2N</text><text x="18592" y="1765.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">316 Ω ±0.1%</text></g>
+<g id="part-C1N" data-ref="C1N" data-model="1n"><title>C1N / 1n / A:an, B:AGND</title><line x1="18288" y1="1872" x2="18288" y2="1904" stroke="#26384c" stroke-width="3"/><line x1="18288" y1="1936" x2="18288" y2="1968" stroke="#26384c" stroke-width="3"/><line x1="18256" y1="1904" x2="18320" y2="1904" stroke="#26384c" stroke-width="3"/><line x1="18256" y1="1936" x2="18320" y2="1936" stroke="#26384c" stroke-width="3"/><text x="18240" y="1909.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">C1N</text><text x="18240" y="1941.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1 nF ±1%</text></g>
+<g id="part-R3N" data-ref="R3N" data-model="330"><title>R3N / 330 / A:an, B:outp</title><rect x="18672" y="2208" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="18720" y="2165.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R3N</text><text x="18720" y="2277.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">330 Ω ±0.1%</text></g>
+<g id="part-C2N" data-ref="C2N" data-model="22p"><title>C2N / 22p / A:inn, B:outp</title><line x1="19168" y1="2096" x2="19216" y2="2096" stroke="#26384c" stroke-width="3"/><line x1="19232" y1="2096" x2="19264" y2="2096" stroke="#26384c" stroke-width="3"/><line x1="19216" y1="2064" x2="19216" y2="2128" stroke="#26384c" stroke-width="3"/><line x1="19232" y1="2064" x2="19232" y2="2128" stroke="#26384c" stroke-width="3"/><text x="19216" y="2053.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C2N</text><text x="19216" y="2165.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">22 pF ±1%</text></g>
+<g id="part-Cdiff" data-ref="Cdiff" data-model="47p"><title>Cdiff / 47p / A:inp, B:inn</title><line x1="18960" y1="1344" x2="18960" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="18960" y1="1408" x2="18960" y2="1456" stroke="#26384c" stroke-width="3"/><line x1="18928" y1="1392" x2="18992" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="18928" y1="1408" x2="18992" y2="1408" stroke="#26384c" stroke-width="3"/><text x="18912" y="1381.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">Cdiff</text><text x="18912" y="1429.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">47 pF ±1%</text></g>
+<g id="part-U9" data-ref="U9" data-model="THS4551"><title>U9 / THS4551 / IN+:inp, IN-:inn, OUT+:outp, OUT-:outn, VOCM:VOCM_FDA, VCC:+5VA, VEE:AGND</title><rect x="19104" y="896" width="432" height="1008" fill="none" stroke="#24364d" stroke-width="3"/><text x="19120" y="1075.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN+</text><text x="19120" y="1667.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">IN-</text><text x="19520" y="1667.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT+</text><text x="19520" y="1075.92" font-size="24" fill="#14243a" text-anchor="end" font-weight="400">OUT-</text><text x="19312" y="1331.92" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">Differential MFB</text><text x="19312" y="941.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">U9</text><text x="19312" y="981.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">THS4551</text><text x="19092" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">8</text><text x="19092" y="1684" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">1</text><text x="19548" y="1684" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">4</text><text x="19548" y="1092" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><text x="19228" y="1934" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><text x="19340" y="1934" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">3</text><line x1="19328" y1="1904" x2="19328" y2="1989" stroke="#125d4a" stroke-width="3"/><text x="19338" y="1992" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="19452" y="1934" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">6</text><line x1="19536" y1="1434" x2="19636" y2="1434" stroke="#125d4a" stroke-width="3"/><text x="19646" y="1442" font-size="24" fill="#9a5800" text-anchor="start" font-weight="400">7 PD → +5VA</text></g>
+<g id="part-RisoN" data-ref="RisoN" data-model="20"><title>RisoN / 20 / A:outn, B:adc_n</title><rect x="20096" y="1088" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="20144" y="1045.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">RisoN</text><text x="20144" y="1157.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">20 Ω ±1%</text></g>
+<g id="part-RisoP" data-ref="RisoP" data-model="20"><title>RisoP / 20 / A:outp, B:adc_p</title><rect x="20096" y="1680" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="20144" y="1653.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">RisoP</text><text x="20144" y="1765.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">20 Ω ±1%</text></g>
+<g id="part-Cfilter" data-ref="Cfilter" data-model="47p"><title>Cfilter / 47p / A:adc_p, B:adc_n</title><line x1="20480" y1="1344" x2="20480" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="20480" y1="1408" x2="20480" y2="1456" stroke="#26384c" stroke-width="3"/><line x1="20448" y1="1392" x2="20512" y2="1392" stroke="#26384c" stroke-width="3"/><line x1="20448" y1="1408" x2="20512" y2="1408" stroke="#26384c" stroke-width="3"/><text x="20528" y="1381.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">Cfilter</text><text x="20528" y="1429.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">47 pF ±1%</text></g>
+<g id="part-ADC" data-ref="ADC" data-model="ADS9219_INPUT"><title>ADC / ADS9219_INPUT / P:adc_p, N:adc_n, AVDD:+5VA, GND:AGND</title><rect x="21344" y="912" width="704" height="912" fill="none" stroke="#24364d" stroke-width="3"/><line x1="21568" y1="864" x2="21568" y2="912" stroke="#26384c" stroke-width="3"/><line x1="21568" y1="1824" x2="21568" y2="1904" stroke="#26384c" stroke-width="3"/><text x="21696" y="981.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">ADC</text><text x="21696" y="1029.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">ADS9219 / CH-A</text><text x="21362" y="1192" font-size="27" fill="#1d4ed8" text-anchor="start" font-weight="400">AINAM [4]  ← adc_n</text><text x="21362" y="1604" font-size="27" fill="#1d4ed8" text-anchor="start" font-weight="400">AINAP  [3]  ← adc_p</text><text x="21696" y="1314" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">双通道ADC：本图使用A通道</text><text x="21696" y="1374" font-size="24" fill="#14243a" text-anchor="middle" font-weight="400">不展开片内输入等效RC</text><text x="21696" y="1434" font-size="24" fill="#9a5800" text-anchor="middle" font-weight="400">时钟/数据/REF/去耦另行补齐</text><text x="21332" y="1684" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="21332" y="1092" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="21580" y="852" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1,10</text><line x1="21568" y1="864" x2="21658" y2="864" stroke="#125d4a" stroke-width="3"/><text x="21664" y="854" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="21580" y="1892" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2,9,12,15,34,38</text><line x1="22048" y1="1514" x2="22174" y2="1514" stroke="#125d4a" stroke-width="3"/><text x="22174" y="1484" font-size="24" fill="#1d4ed8" text-anchor="end" font-weight="400">5 VCMOUT / ADC_VCMOUT</text></g>
+<g id="part-CM" data-ref="CM" data-model="OPA810"><title>CM / OPA810 / IN+:ADC_VCMOUT, IN-:vcm_drv, OUT:vcm_drv, VCC:+5VA, VEE:AGND</title><line x1="19008" y1="2656" x2="19136" y2="2656" stroke="#26384c" stroke-width="3"/><line x1="19008" y1="2784" x2="19136" y2="2784" stroke="#26384c" stroke-width="3"/><line x1="19136" y1="2592" x2="19136" y2="2848" stroke="#26384c" stroke-width="3"/><line x1="19136" y1="2592" x2="19392" y2="2720" stroke="#26384c" stroke-width="3"/><line x1="19136" y1="2848" x2="19392" y2="2720" stroke="#26384c" stroke-width="3"/><line x1="19392" y1="2720" x2="19520" y2="2720" stroke="#26384c" stroke-width="3"/><line x1="19264" y1="2528" x2="19264" y2="2656" stroke="#26384c" stroke-width="3"/><line x1="19264" y1="2784" x2="19264" y2="2912" stroke="#26384c" stroke-width="3"/><text x="19152" y="2659.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="19152" y="2771.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="19456" y="2517.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">CM</text><text x="19456" y="2581.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="18996" y="2644" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="18996" y="2772" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="19532" y="2708" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="19276" y="2516" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="19264" y1="2528" x2="19264" y2="2443" stroke="#125d4a" stroke-width="3"/><text x="19274" y="2440" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="19276" y="2942" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text></g>
+<g id="part-RCM" data-ref="RCM" data-model="47"><title>RCM / 47 / A:vcm_drv, B:VOCM_FDA</title><rect x="19712" y="2704" width="112" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="19760" y="2677.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">RCM</text><text x="19760" y="2789.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">47 Ω ±1%</text></g>
+<g id="part-CCM" data-ref="CCM" data-model="10n"><title>CCM / 10n / A:AGND, B:VOCM_FDA</title><line x1="19904" y1="2720" x2="19904" y2="2768" stroke="#26384c" stroke-width="3"/><line x1="19904" y1="2784" x2="19904" y2="2832" stroke="#26384c" stroke-width="3"/><line x1="19872" y1="2768" x2="19936" y2="2768" stroke="#26384c" stroke-width="3"/><line x1="19872" y1="2784" x2="19936" y2="2784" stroke="#26384c" stroke-width="3"/><text x="19952" y="2757.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">CCM</text><text x="19952" y="2805.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">10 nF ±10%</text></g>
+<g id="part-Cinv_fb" data-ref="Cinv_fb" data-model="4.7p"><title>Cinv_fb / 4.7p / A:inv_m, B:inv_out</title><line x1="16224" y1="2384" x2="16272" y2="2384" stroke="#26384c" stroke-width="3"/><line x1="16288" y1="2384" x2="16336" y2="2384" stroke="#26384c" stroke-width="3"/><line x1="16272" y1="2352" x2="16272" y2="2416" stroke="#26384c" stroke-width="3"/><line x1="16288" y1="2352" x2="16288" y2="2416" stroke="#26384c" stroke-width="3"/><text x="16288" y="2325.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cinv_fb</text><text x="16288" y="2437.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 pF ±0.1 pF</text></g>
+<g id="part-C_HP10_1" data-ref="C_HP10_1" data-model="{4.7n*S_C1}"><title>C_HP10_1 / {4.7n*S_C1} / A:hpf_feed, B:hp10_a</title><line x1="4208" y1="1856" x2="4256" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="1856" x2="4320" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="4256" y1="1824" x2="4256" y2="1888" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="1824" x2="4272" y2="1888" stroke="#26384c" stroke-width="3"/><text x="4256" y="1813.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP10_1</text><text x="4256" y="1925.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP10_2" data-ref="C_HP10_2" data-model="{4.7n*S_C2}"><title>C_HP10_2 / {4.7n*S_C2} / A:hp10_a, B:hp10_b</title><line x1="4784" y1="1856" x2="4832" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="1856" x2="4896" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="4832" y1="1824" x2="4832" y2="1888" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="1824" x2="4848" y2="1888" stroke="#26384c" stroke-width="3"/><text x="4832" y="1813.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP10_2</text><text x="4832" y="1925.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP10_1" data-ref="R_HP10_1" data-model="{3128.3*S_R1}"><title>R_HP10_1 / {3128.3*S_R1} / A:hp10_a, B:hp10_m</title><rect x="5072" y="1392" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="5120" y="1349.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP10_1</text><text x="5120" y="1461.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">3120 Ω ±0.1%</text></g>
+<g id="part-R_HP10_2" data-ref="R_HP10_2" data-model="{3665.4*S_R2}"><title>R_HP10_2 / {3665.4*S_R2} / A:hp10_b, B:AGND</title><rect x="5024" y="2112" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="4992" y="2149.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP10_2</text><text x="4992" y="2197.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">3650 Ω ±0.1%</text></g>
+<g id="part-HP10_1" data-ref="HP10_1" data-model="OPA810"><title>HP10_1 / OPA810 / IN+:hp10_b, IN-:hp10_m, OUT:hp10_m, VCC:+5VA, VEE:−5VA</title><line x1="5360" y1="1856" x2="5488" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="5360" y1="1984" x2="5488" y2="1984" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="1824" x2="5488" y2="2016" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="1824" x2="5680" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="2016" x2="5680" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="5680" y1="1920" x2="5744" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="1792" x2="5552" y2="1856" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="1984" x2="5552" y2="2048" stroke="#26384c" stroke-width="3"/><text x="5504" y="1859.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="5504" y="1971.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="5552" y="1669.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP10_1</text><text x="5744" y="1749.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="5348" y="1844" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="5348" y="1972" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="5756" y="1908" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="5564" y="1780" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="5552" y1="1792" x2="5552" y2="1707" stroke="#125d4a" stroke-width="3"/><text x="5562" y="1704" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="5564" y="2078" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="5552" y1="2048" x2="5552" y2="2133" stroke="#125d4a" stroke-width="3"/><text x="5562" y="2136" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-C_HP10_3" data-ref="C_HP10_3" data-model="{4.7n*S_C3}"><title>C_HP10_3 / {4.7n*S_C3} / A:hp10_m, B:hp10_c</title><line x1="6416" y1="1920" x2="6464" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="1920" x2="6528" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="6464" y1="1888" x2="6464" y2="1952" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="1888" x2="6480" y2="1952" stroke="#26384c" stroke-width="3"/><text x="6464" y="1877.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP10_3</text><text x="6464" y="1989.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP10_4" data-ref="C_HP10_4" data-model="{4.7n*S_C4}"><title>C_HP10_4 / {4.7n*S_C4} / A:hp10_c, B:hp10_d</title><line x1="6992" y1="1920" x2="7040" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="1920" x2="7104" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="7040" y1="1888" x2="7040" y2="1952" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="1888" x2="7056" y2="1952" stroke="#26384c" stroke-width="3"/><text x="7040" y="1877.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP10_4</text><text x="7040" y="1989.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP10_3" data-ref="R_HP10_3" data-model="{1296.1*S_R3}"><title>R_HP10_3 / {1296.1*S_R3} / A:hp10_c, B:hpf10</title><rect x="7280" y="1456" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="7328" y="1413.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP10_3</text><text x="7328" y="1525.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">1300 Ω ±0.1%</text></g>
+<g id="part-R_HP10_4" data-ref="R_HP10_4" data-model="{8847*S_R4}"><title>R_HP10_4 / {8847*S_R4} / A:hp10_d, B:AGND</title><rect x="7232" y="2176" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="7200" y="2213.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP10_4</text><text x="7200" y="2261.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">8870 Ω ±0.1%</text></g>
+<g id="part-HP10_2" data-ref="HP10_2" data-model="OPA810"><title>HP10_2 / OPA810 / IN+:hp10_d, IN-:hpf10, OUT:hpf10, VCC:+5VA, VEE:−5VA</title><line x1="7568" y1="1920" x2="7696" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="7568" y1="2048" x2="7696" y2="2048" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="1888" x2="7696" y2="2080" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="1888" x2="7888" y2="1984" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="2080" x2="7888" y2="1984" stroke="#26384c" stroke-width="3"/><line x1="7888" y1="1984" x2="7952" y2="1984" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="1856" x2="7760" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="2048" x2="7760" y2="2112" stroke="#26384c" stroke-width="3"/><text x="7712" y="1923.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="7712" y="2035.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="7760" y="1733.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP10_2</text><text x="7952" y="1813.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="7556" y="1908" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="7556" y="2036" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="7964" y="1972" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="7772" y="1844" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="7760" y1="1856" x2="7760" y2="1771" stroke="#125d4a" stroke-width="3"/><text x="7770" y="1768" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="7772" y="2142" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="7760" y1="2112" x2="7760" y2="2197" stroke="#125d4a" stroke-width="3"/><text x="7770" y="2200" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-C_HP30_1" data-ref="C_HP30_1" data-model="{4.7n*S_C1}"><title>C_HP30_1 / {4.7n*S_C1} / A:hpf_feed, B:hp30_a</title><line x1="4208" y1="3392" x2="4256" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="3392" x2="4320" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="4256" y1="3360" x2="4256" y2="3424" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="3360" x2="4272" y2="3424" stroke="#26384c" stroke-width="3"/><text x="4256" y="3349.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP30_1</text><text x="4256" y="3461.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP30_2" data-ref="C_HP30_2" data-model="{4.7n*S_C2}"><title>C_HP30_2 / {4.7n*S_C2} / A:hp30_a, B:hp30_b</title><line x1="4784" y1="3392" x2="4832" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="3392" x2="4896" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="4832" y1="3360" x2="4832" y2="3424" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="3360" x2="4848" y2="3424" stroke="#26384c" stroke-width="3"/><text x="4832" y="3349.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP30_2</text><text x="4832" y="3461.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP30_1" data-ref="R_HP30_1" data-model="{1042.6*S_R1}"><title>R_HP30_1 / {1042.6*S_R1} / A:hp30_a, B:hp30_m</title><rect x="5072" y="2928" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="5120" y="2885.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP30_1</text><text x="5120" y="2997.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">1040 Ω ±0.1%</text></g>
+<g id="part-R_HP30_2" data-ref="R_HP30_2" data-model="{1221.8*S_R2}"><title>R_HP30_2 / {1221.8*S_R2} / A:hp30_b, B:AGND</title><rect x="5024" y="3648" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="4992" y="3685.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP30_2</text><text x="4992" y="3733.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1230 Ω ±0.1%</text></g>
+<g id="part-HP30_1" data-ref="HP30_1" data-model="OPA810"><title>HP30_1 / OPA810 / IN+:hp30_b, IN-:hp30_m, OUT:hp30_m, VCC:+5VA, VEE:−5VA</title><line x1="5360" y1="3392" x2="5488" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="5360" y1="3520" x2="5488" y2="3520" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="3360" x2="5488" y2="3552" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="3360" x2="5680" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="3552" x2="5680" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="5680" y1="3456" x2="5744" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="3328" x2="5552" y2="3392" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="3520" x2="5552" y2="3584" stroke="#26384c" stroke-width="3"/><text x="5504" y="3395.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="5504" y="3507.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="5552" y="3205.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP30_1</text><text x="5744" y="3285.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="5348" y="3380" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="5348" y="3508" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="5756" y="3444" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="5564" y="3316" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="5552" y1="3328" x2="5552" y2="3243" stroke="#125d4a" stroke-width="3"/><text x="5562" y="3240" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="5564" y="3614" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="5552" y1="3584" x2="5552" y2="3669" stroke="#125d4a" stroke-width="3"/><text x="5562" y="3672" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-C_HP30_3" data-ref="C_HP30_3" data-model="{4.7n*S_C3}"><title>C_HP30_3 / {4.7n*S_C3} / A:hp30_m, B:hp30_c</title><line x1="6416" y1="3456" x2="6464" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="3456" x2="6528" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="6464" y1="3424" x2="6464" y2="3488" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="3424" x2="6480" y2="3488" stroke="#26384c" stroke-width="3"/><text x="6464" y="3413.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP30_3</text><text x="6464" y="3525.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP30_4" data-ref="C_HP30_4" data-model="{4.7n*S_C4}"><title>C_HP30_4 / {4.7n*S_C4} / A:hp30_c, B:hp30_d</title><line x1="6992" y1="3456" x2="7040" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="3456" x2="7104" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="7040" y1="3424" x2="7040" y2="3488" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="3424" x2="7056" y2="3488" stroke="#26384c" stroke-width="3"/><text x="7040" y="3413.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP30_4</text><text x="7040" y="3525.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP30_3" data-ref="R_HP30_3" data-model="{432*S_R3}"><title>R_HP30_3 / {432*S_R3} / A:hp30_c, B:hpf30</title><rect x="7280" y="2992" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="7328" y="2949.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP30_3</text><text x="7328" y="3061.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">432 Ω ±0.1%</text></g>
+<g id="part-R_HP30_4" data-ref="R_HP30_4" data-model="{2949.53*S_R4}"><title>R_HP30_4 / {2949.53*S_R4} / A:hp30_d, B:AGND</title><rect x="7232" y="3712" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="7200" y="3749.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP30_4</text><text x="7200" y="3797.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">2940 Ω ±0.1%</text></g>
+<g id="part-HP30_2" data-ref="HP30_2" data-model="OPA810"><title>HP30_2 / OPA810 / IN+:hp30_d, IN-:hpf30, OUT:hpf30, VCC:+5VA, VEE:−5VA</title><line x1="7568" y1="3456" x2="7696" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="7568" y1="3584" x2="7696" y2="3584" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="3424" x2="7696" y2="3616" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="3424" x2="7888" y2="3520" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="3616" x2="7888" y2="3520" stroke="#26384c" stroke-width="3"/><line x1="7888" y1="3520" x2="7952" y2="3520" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="3392" x2="7760" y2="3456" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="3584" x2="7760" y2="3648" stroke="#26384c" stroke-width="3"/><text x="7712" y="3459.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="7712" y="3571.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="7760" y="3269.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP30_2</text><text x="7952" y="3349.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="7556" y="3444" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="7556" y="3572" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="7964" y="3508" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="7772" y="3380" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="7760" y1="3392" x2="7760" y2="3307" stroke="#125d4a" stroke-width="3"/><text x="7770" y="3304" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="7772" y="3678" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="7760" y1="3648" x2="7760" y2="3733" stroke="#125d4a" stroke-width="3"/><text x="7770" y="3736" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-C_HP50_1" data-ref="C_HP50_1" data-model="{4.7n*S_C1}"><title>C_HP50_1 / {4.7n*S_C1} / A:hpf_feed, B:hp50_a</title><line x1="4208" y1="4928" x2="4256" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="4928" x2="4320" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="4256" y1="4896" x2="4256" y2="4960" stroke="#26384c" stroke-width="3"/><line x1="4272" y1="4896" x2="4272" y2="4960" stroke="#26384c" stroke-width="3"/><text x="4256" y="4885.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP50_1</text><text x="4256" y="4997.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP50_2" data-ref="C_HP50_2" data-model="{4.7n*S_C2}"><title>C_HP50_2 / {4.7n*S_C2} / A:hp50_a, B:hp50_b</title><line x1="4784" y1="4928" x2="4832" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="4928" x2="4896" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="4832" y1="4896" x2="4832" y2="4960" stroke="#26384c" stroke-width="3"/><line x1="4848" y1="4896" x2="4848" y2="4960" stroke="#26384c" stroke-width="3"/><text x="4832" y="4885.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP50_2</text><text x="4832" y="4997.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP50_1" data-ref="R_HP50_1" data-model="{625.65*S_R1}"><title>R_HP50_1 / {625.65*S_R1} / A:hp50_a, B:hp50_m</title><rect x="5072" y="4464" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="5120" y="4421.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP50_1</text><text x="5120" y="4533.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">626 Ω ±0.1%</text></g>
+<g id="part-R_HP50_2" data-ref="R_HP50_2" data-model="{733.05*S_R2}"><title>R_HP50_2 / {733.05*S_R2} / A:hp50_b, B:AGND</title><rect x="5024" y="5184" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="4992" y="5221.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP50_2</text><text x="4992" y="5269.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">732 Ω ±0.1%</text></g>
+<g id="part-HP50_1" data-ref="HP50_1" data-model="OPA810"><title>HP50_1 / OPA810 / IN+:hp50_b, IN-:hp50_m, OUT:hp50_m, VCC:+5VA, VEE:−5VA</title><line x1="5360" y1="4928" x2="5488" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="5360" y1="5056" x2="5488" y2="5056" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="4896" x2="5488" y2="5088" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="4896" x2="5680" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="5488" y1="5088" x2="5680" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="5680" y1="4992" x2="5744" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="4864" x2="5552" y2="4928" stroke="#26384c" stroke-width="3"/><line x1="5552" y1="5056" x2="5552" y2="5120" stroke="#26384c" stroke-width="3"/><text x="5504" y="4931.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="5504" y="5043.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="5552" y="4741.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP50_1</text><text x="5744" y="4821.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="5348" y="4916" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="5348" y="5044" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="5756" y="4980" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="5564" y="4852" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="5552" y1="4864" x2="5552" y2="4779" stroke="#125d4a" stroke-width="3"/><text x="5562" y="4776" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="5564" y="5150" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="5552" y1="5120" x2="5552" y2="5205" stroke="#125d4a" stroke-width="3"/><text x="5562" y="5208" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-C_HP50_3" data-ref="C_HP50_3" data-model="{4.7n*S_C3}"><title>C_HP50_3 / {4.7n*S_C3} / A:hp50_m, B:hp50_c</title><line x1="6416" y1="4992" x2="6464" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="4992" x2="6528" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="6464" y1="4960" x2="6464" y2="5024" stroke="#26384c" stroke-width="3"/><line x1="6480" y1="4960" x2="6480" y2="5024" stroke="#26384c" stroke-width="3"/><text x="6464" y="4949.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP50_3</text><text x="6464" y="5061.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-C_HP50_4" data-ref="C_HP50_4" data-model="{4.7n*S_C4}"><title>C_HP50_4 / {4.7n*S_C4} / A:hp50_c, B:hp50_d</title><line x1="6992" y1="4992" x2="7040" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="4992" x2="7104" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="7040" y1="4960" x2="7040" y2="5024" stroke="#26384c" stroke-width="3"/><line x1="7056" y1="4960" x2="7056" y2="5024" stroke="#26384c" stroke-width="3"/><text x="7040" y="4949.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">C_HP50_4</text><text x="7040" y="5061.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">4.7 nF ±1%</text></g>
+<g id="part-R_HP50_3" data-ref="R_HP50_3" data-model="{259.22*S_R3}"><title>R_HP50_3 / {259.22*S_R3} / A:hp50_c, B:hpf50</title><rect x="7280" y="4528" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="7328" y="4485.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">R_HP50_3</text><text x="7328" y="4597.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">258 Ω ±0.1%</text></g>
+<g id="part-R_HP50_4" data-ref="R_HP50_4" data-model="{1769.4*S_R4}"><title>R_HP50_4 / {1769.4*S_R4} / A:hp50_d, B:AGND</title><rect x="7232" y="5248" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="7200" y="5285.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">R_HP50_4</text><text x="7200" y="5333.58" font-size="26" fill="#14243a" text-anchor="end" font-weight="400">1760 Ω ±0.1%</text></g>
+<g id="part-HP50_2" data-ref="HP50_2" data-model="OPA810"><title>HP50_2 / OPA810 / IN+:hp50_d, IN-:hpf50, OUT:hpf50, VCC:+5VA, VEE:−5VA</title><line x1="7568" y1="4992" x2="7696" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="7568" y1="5120" x2="7696" y2="5120" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="4960" x2="7696" y2="5152" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="4960" x2="7888" y2="5056" stroke="#26384c" stroke-width="3"/><line x1="7696" y1="5152" x2="7888" y2="5056" stroke="#26384c" stroke-width="3"/><line x1="7888" y1="5056" x2="7952" y2="5056" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="4928" x2="7760" y2="4992" stroke="#26384c" stroke-width="3"/><line x1="7760" y1="5120" x2="7760" y2="5184" stroke="#26384c" stroke-width="3"/><text x="7712" y="4995.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">+</text><text x="7712" y="5107.92" font-size="24" fill="#14243a" text-anchor="start" font-weight="400">-</text><text x="7760" y="4805.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">HP50_2</text><text x="7952" y="4885.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">OPA810</text><text x="7556" y="4980" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">3</text><text x="7556" y="5108" font-size="23" fill="#aa324d" text-anchor="end" font-weight="400">4</text><text x="7964" y="5044" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">1</text><text x="7772" y="4916" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">5</text><line x1="7760" y1="4928" x2="7760" y2="4843" stroke="#125d4a" stroke-width="3"/><text x="7770" y="4840" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">+5VA</text><text x="7772" y="5214" font-size="23" fill="#aa324d" text-anchor="start" font-weight="400">2</text><line x1="7760" y1="5184" x2="7760" y2="5269" stroke="#125d4a" stroke-width="3"/><text x="7770" y="5272" font-size="23" fill="#1d4ed8" text-anchor="start" font-weight="400">−5VA</text></g>
+<g id="part-Rpre_fb" data-ref="Rpre_fb" data-model="300"><title>Rpre_fb / 300 / A:pre_out, B:pre_fb</title><rect x="13840" y="2640" width="96" height="32" fill="none" stroke="#24364d" stroke-width="3"/><text x="13888" y="2597.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Rpre_fb</text><text x="13888" y="2709.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">300 Ω ±0.1%</text></g>
+<g id="part-Rpre_g" data-ref="Rpre_g" data-model="100"><title>Rpre_g / 100 / A:pre_fb, B:AGND</title><rect x="13344" y="2800" width="32" height="112" fill="none" stroke="#24364d" stroke-width="3"/><text x="13408" y="2837.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">Rpre_g</text><text x="13408" y="2885.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">100 Ω ±0.1%</text></g>
+<g id="part-CVCM_ADC" data-ref="CVCM_ADC" data-model="1µ"><title>CVCM_ADC / 1µ / A:AGND, B:ADC_VCMOUT</title><line x1="18816" y1="2656" x2="18816" y2="2704" stroke="#26384c" stroke-width="3"/><line x1="18816" y1="2720" x2="18816" y2="2768" stroke="#26384c" stroke-width="3"/><line x1="18784" y1="2704" x2="18848" y2="2704" stroke="#26384c" stroke-width="3"/><line x1="18784" y1="2720" x2="18848" y2="2720" stroke="#26384c" stroke-width="3"/><text x="18864" y="2693.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">CVCM_ADC</text><text x="18864" y="2741.58" font-size="26" fill="#14243a" text-anchor="start" font-weight="400">1 µF ±10%</text></g>
+<g id="part-Cpre_vga" data-ref="Cpre_vga" data-model="33µ"><title>Cpre_vga / 33µ / A:pre_out, B:vga_in</title><line x1="14640" y1="1888" x2="14672" y2="1888" stroke="#26384c" stroke-width="3"/><line x1="14704" y1="1888" x2="14736" y2="1888" stroke="#26384c" stroke-width="3"/><line x1="14672" y1="1856" x2="14672" y2="1920" stroke="#26384c" stroke-width="3"/><line x1="14704" y1="1856" x2="14704" y2="1920" stroke="#26384c" stroke-width="3"/><text x="14688" y="1829.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">Cpre_vga</text><text x="14688" y="1941.58" font-size="26" fill="#14243a" text-anchor="middle" font-weight="400">33 µF ±20%</text></g>
+<line x1="2834" y1="2096" x2="2862" y2="2096" stroke="#125d4a" stroke-width="3"/><line x1="2834" y1="2096" x2="2848" y2="2110" stroke="#125d4a" stroke-width="3"/><line x1="2862" y1="2096" x2="2848" y2="2110" stroke="#125d4a" stroke-width="3"/>
+<line x1="10898" y1="2064" x2="10926" y2="2064" stroke="#125d4a" stroke-width="3"/><line x1="10898" y1="2064" x2="10912" y2="2078" stroke="#125d4a" stroke-width="3"/><line x1="10926" y1="2064" x2="10912" y2="2078" stroke="#125d4a" stroke-width="3"/>
+<line x1="13602" y1="2256" x2="13630" y2="2256" stroke="#125d4a" stroke-width="3"/><line x1="13602" y1="2256" x2="13616" y2="2270" stroke="#125d4a" stroke-width="3"/><line x1="13630" y1="2256" x2="13616" y2="2270" stroke="#125d4a" stroke-width="3"/>
+<line x1="13730" y1="2256" x2="13758" y2="2256" stroke="#125d4a" stroke-width="3"/><line x1="13730" y1="2256" x2="13744" y2="2270" stroke="#125d4a" stroke-width="3"/><line x1="13758" y1="2256" x2="13744" y2="2270" stroke="#125d4a" stroke-width="3"/>
+<line x1="13986" y1="2256" x2="14014" y2="2256" stroke="#125d4a" stroke-width="3"/><line x1="13986" y1="2256" x2="14000" y2="2270" stroke="#125d4a" stroke-width="3"/><line x1="14014" y1="2256" x2="14000" y2="2270" stroke="#125d4a" stroke-width="3"/>
+<line x1="19426" y1="1952" x2="19454" y2="1952" stroke="#125d4a" stroke-width="3"/><line x1="19426" y1="1952" x2="19440" y2="1966" stroke="#125d4a" stroke-width="3"/><line x1="19454" y1="1952" x2="19440" y2="1966" stroke="#125d4a" stroke-width="3"/>
+<line x1="11170" y1="1584" x2="11198" y2="1584" stroke="#125d4a" stroke-width="3"/><line x1="11170" y1="1584" x2="11184" y2="1598" stroke="#125d4a" stroke-width="3"/><line x1="11198" y1="1584" x2="11184" y2="1598" stroke="#125d4a" stroke-width="3"/>
+<line x1="17026" y1="1472" x2="17054" y2="1472" stroke="#125d4a" stroke-width="3"/><line x1="17026" y1="1472" x2="17040" y2="1486" stroke="#125d4a" stroke-width="3"/><line x1="17054" y1="1472" x2="17040" y2="1486" stroke="#125d4a" stroke-width="3"/>
+<line x1="16082" y1="1984" x2="16110" y2="1984" stroke="#125d4a" stroke-width="3"/><line x1="16082" y1="1984" x2="16096" y2="1998" stroke="#125d4a" stroke-width="3"/><line x1="16110" y1="1984" x2="16096" y2="1998" stroke="#125d4a" stroke-width="3"/>
+<line x1="18274" y1="1456" x2="18302" y2="1456" stroke="#125d4a" stroke-width="3"/><line x1="18274" y1="1456" x2="18288" y2="1470" stroke="#125d4a" stroke-width="3"/><line x1="18302" y1="1456" x2="18288" y2="1470" stroke="#125d4a" stroke-width="3"/>
+<line x1="17026" y1="2048" x2="17054" y2="2048" stroke="#125d4a" stroke-width="3"/><line x1="17026" y1="2048" x2="17040" y2="2062" stroke="#125d4a" stroke-width="3"/><line x1="17054" y1="2048" x2="17040" y2="2062" stroke="#125d4a" stroke-width="3"/>
+<line x1="11490" y1="1616" x2="11518" y2="1616" stroke="#125d4a" stroke-width="3"/><line x1="11490" y1="1616" x2="11504" y2="1630" stroke="#125d4a" stroke-width="3"/><line x1="11518" y1="1616" x2="11504" y2="1630" stroke="#125d4a" stroke-width="3"/>
+<line x1="2434" y1="2096" x2="2462" y2="2096" stroke="#125d4a" stroke-width="3"/><line x1="2434" y1="2096" x2="2448" y2="2110" stroke="#125d4a" stroke-width="3"/><line x1="2462" y1="2096" x2="2448" y2="2110" stroke="#125d4a" stroke-width="3"/>
+<line x1="11650" y1="1616" x2="11678" y2="1616" stroke="#125d4a" stroke-width="3"/><line x1="11650" y1="1616" x2="11664" y2="1630" stroke="#125d4a" stroke-width="3"/><line x1="11678" y1="1616" x2="11664" y2="1630" stroke="#125d4a" stroke-width="3"/>
+<line x1="1650" y1="1584" x2="1678" y2="1584" stroke="#125d4a" stroke-width="3"/><line x1="1650" y1="1584" x2="1664" y2="1598" stroke="#125d4a" stroke-width="3"/><line x1="1678" y1="1584" x2="1664" y2="1598" stroke="#125d4a" stroke-width="3"/>
+<line x1="18274" y1="2032" x2="18302" y2="2032" stroke="#125d4a" stroke-width="3"/><line x1="18274" y1="2032" x2="18288" y2="2046" stroke="#125d4a" stroke-width="3"/><line x1="18302" y1="2032" x2="18288" y2="2046" stroke="#125d4a" stroke-width="3"/>
+<line x1="14994" y1="1584" x2="15022" y2="1584" stroke="#125d4a" stroke-width="3"/><line x1="14994" y1="1584" x2="15008" y2="1598" stroke="#125d4a" stroke-width="3"/><line x1="15022" y1="1584" x2="15008" y2="1598" stroke="#125d4a" stroke-width="3"/>
+<line x1="546" y1="1408" x2="574" y2="1408" stroke="#125d4a" stroke-width="3"/><line x1="546" y1="1408" x2="560" y2="1422" stroke="#125d4a" stroke-width="3"/><line x1="574" y1="1408" x2="560" y2="1422" stroke="#125d4a" stroke-width="3"/>
+<text x="20858" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">adc_n</text>
+<text x="20858" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">adc_p</text>
+<text x="18410" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">an</text>
+<text x="18410" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">ap</text>
+<text x="11738" y="1408" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">dnmid</text>
+<text x="11578" y="1408" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">dpmid</text>
+<text x="12410" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">gain_buf_out</text>
+<text x="14474" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">gain_device_out</text>
+<text x="17514" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">gain_out</text>
+<text x="11738" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">gbuf_in</text>
+<text x="11290" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">hpf</text>
+<text x="4394" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">hpf_feed</text>
+<text x="18938" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">inn</text>
+<text x="18938" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">inp</text>
+<text x="16106" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">inv_m</text>
+<text x="16682" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">inv_out</text>
+<text x="3082" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">mux_out</text>
+<text x="1706" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">n_ac</text>
+<text x="3434" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">opa810_in</text>
+<text x="19306" y="448" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">outn</text>
+<text x="19930" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">outp</text>
+<text x="1258" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">protected</text>
+<text x="17514" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">ref_in</text>
+<text x="1002" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">rlim_mid</text>
+<text x="650" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">AE_IN</text>
+<text x="16202" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">sk_out</text>
+<text x="14778" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">sk_x</text>
+<text x="15114" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">sk_y</text>
+<text x="2666" y="1184" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">tap1</text>
+<text x="2666" y="1392" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">tap2</text>
+<text x="2666" y="1584" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">tap3</text>
+<text x="2666" y="1792" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">tap4</text>
+<text x="19231" y="1940" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">VOCM_FDA</text>
+<text x="13146" y="992" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">pre_in</text>
+<line x1="21554" y1="1968" x2="21582" y2="1968" stroke="#125d4a" stroke-width="3"/><line x1="21554" y1="1968" x2="21568" y2="1982" stroke="#125d4a" stroke-width="3"/><line x1="21582" y1="1968" x2="21568" y2="1982" stroke="#125d4a" stroke-width="3"/>
+<text x="18902" y="2640" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">ADC_VCMOUT</text>
+<line x1="19250" y1="2944" x2="19278" y2="2944" stroke="#125d4a" stroke-width="3"/><line x1="19250" y1="2944" x2="19264" y2="2958" stroke="#125d4a" stroke-width="3"/><line x1="19278" y1="2944" x2="19264" y2="2958" stroke="#125d4a" stroke-width="3"/>
+<text x="19510" y="2704" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">vcm_drv</text>
+<text x="19914" y="2704" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">VOCM_FDA</text>
+<line x1="19890" y1="2832" x2="19918" y2="2832" stroke="#125d4a" stroke-width="3"/><line x1="19890" y1="2832" x2="19904" y2="2846" stroke="#125d4a" stroke-width="3"/><line x1="19918" y1="2832" x2="19904" y2="2846" stroke="#125d4a" stroke-width="3"/>
+<text x="16150" y="2368" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">inv_m</text>
+<text x="16394" y="2368" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">inv_out</text>
+<text x="4550" y="1392" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp10_a</text>
+<text x="5030" y="1840" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp10_b</text>
+<line x1="5026" y1="2288" x2="5054" y2="2288" stroke="#125d4a" stroke-width="3"/><line x1="5026" y1="2288" x2="5040" y2="2302" stroke="#125d4a" stroke-width="3"/><line x1="5054" y1="2288" x2="5040" y2="2302" stroke="#125d4a" stroke-width="3"/>
+<text x="6182" y="1904" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp10_m</text>
+<text x="6758" y="1456" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp10_c</text>
+<text x="7238" y="1904" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp10_d</text>
+<line x1="7234" y1="2352" x2="7262" y2="2352" stroke="#125d4a" stroke-width="3"/><line x1="7234" y1="2352" x2="7248" y2="2366" stroke="#125d4a" stroke-width="3"/><line x1="7262" y1="2352" x2="7248" y2="2366" stroke="#125d4a" stroke-width="3"/>
+<text x="8326" y="1968" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hpf10</text>
+<text x="4550" y="2928" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp30_a</text>
+<text x="5030" y="3376" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp30_b</text>
+<line x1="5026" y1="3824" x2="5054" y2="3824" stroke="#125d4a" stroke-width="3"/><line x1="5026" y1="3824" x2="5040" y2="3838" stroke="#125d4a" stroke-width="3"/><line x1="5054" y1="3824" x2="5040" y2="3838" stroke="#125d4a" stroke-width="3"/>
+<text x="6182" y="3440" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp30_m</text>
+<text x="6758" y="2992" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp30_c</text>
+<text x="7238" y="3440" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp30_d</text>
+<line x1="7234" y1="3888" x2="7262" y2="3888" stroke="#125d4a" stroke-width="3"/><line x1="7234" y1="3888" x2="7248" y2="3902" stroke="#125d4a" stroke-width="3"/><line x1="7262" y1="3888" x2="7248" y2="3902" stroke="#125d4a" stroke-width="3"/>
+<text x="8326" y="3504" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hpf30</text>
+<text x="4550" y="4464" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp50_a</text>
+<text x="5030" y="4912" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp50_b</text>
+<line x1="5026" y1="5360" x2="5054" y2="5360" stroke="#125d4a" stroke-width="3"/><line x1="5026" y1="5360" x2="5040" y2="5374" stroke="#125d4a" stroke-width="3"/><line x1="5054" y1="5360" x2="5040" y2="5374" stroke="#125d4a" stroke-width="3"/>
+<text x="6182" y="4976" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp50_m</text>
+<text x="6758" y="4528" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp50_c</text>
+<text x="7238" y="4976" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hp50_d</text>
+<line x1="7234" y1="5424" x2="7262" y2="5424" stroke="#125d4a" stroke-width="3"/><line x1="7234" y1="5424" x2="7248" y2="5438" stroke="#125d4a" stroke-width="3"/><line x1="7262" y1="5424" x2="7248" y2="5438" stroke="#125d4a" stroke-width="3"/>
+<text x="8326" y="5040" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">hpf50</text>
+<text x="13350" y="2640" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">pre_fb</text>
+<text x="14458" y="2640" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">pre_out</text>
+<line x1="13346" y1="3040" x2="13374" y2="3040" stroke="#125d4a" stroke-width="3"/><line x1="13346" y1="3040" x2="13360" y2="3054" stroke="#125d4a" stroke-width="3"/><line x1="13374" y1="3040" x2="13360" y2="3054" stroke="#125d4a" stroke-width="3"/>
+<line x1="18802" y1="2768" x2="18830" y2="2768" stroke="#125d4a" stroke-width="3"/><line x1="18802" y1="2768" x2="18816" y2="2782" stroke="#125d4a" stroke-width="3"/><line x1="18830" y1="2768" x2="18816" y2="2782" stroke="#125d4a" stroke-width="3"/>
+<line x1="12866" y1="1568" x2="12894" y2="1568" stroke="#125d4a" stroke-width="3"/><line x1="12866" y1="1568" x2="12880" y2="1582" stroke="#125d4a" stroke-width="3"/><line x1="12894" y1="1568" x2="12880" y2="1582" stroke="#125d4a" stroke-width="3"/>
+<text x="13478" y="1088" font-size="25" fill="#1d4ed8" text-anchor="end" font-weight="400">vga_in</text>
+<text x="14826" y="1872" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="400">vga_in</text>
+<text x="440" y="1050" font-size="30" fill="#1d4ed8" text-anchor="start" font-weight="400">AE_IN：外部传感器输入</text>
+<text x="20500" y="2600" font-size="30" fill="#1d4ed8" text-anchor="start" font-weight="400">ADC pin 5 VCMOUT → ADC_VCMOUT</text>
+<text x="160" y="6120" font-size="34" fill="#526174" text-anchor="start" font-weight="400">封装映射：OPA810按DBV/SOT-23-5；ADG1204按TSSOP-14；AD8336按LFCSP-16；THS4551按DGK/VSSOP-8；ADS9219按RHA/VQFN-40。</text>
+<text x="160" y="6236" font-size="34" fill="#526174" text-anchor="start" font-weight="400">这些封装是本参考图的引脚映射依据，尚未替你锁定采购后缀；更换封装必须重新映射脚号。</text>
+<text x="160" y="6352" font-size="34" fill="#526174" text-anchor="start" font-weight="400">U6：INPP4 / INPN5 / PRAO8 / VGAI9 / VOUT1；Rpre_fb=300Ω、Rpre_g=100Ω形成4倍前置。PWRA2、VCOM3、GNEG12接AGND。</text>
+<text x="160" y="6468" font-size="34" fill="#526174" text-anchor="start" font-weight="400">U9：IN+8 / IN−1 / OUT+4 / OUT−5 / VOCM2 / VS+3 / VS−6 / PD7。PD高电平为正常工作，本图标为+5VA。</text>
+<text x="160" y="6584" font-size="34" fill="#526174" text-anchor="start" font-weight="400">ADC：adc_p接AINAP3，adc_n接AINAM4；原图布局上负下正，绘图保持实际网络；VCMOUT5送CM缓冲。</text>
+<text x="160" y="6700" font-size="34" fill="#526174" text-anchor="start" font-weight="400">电源：U2/U4用±15VA；U3/U5/U7/U8、六个高通OPA810及U6用±5VA；CM用+5VA/AGND；U9用+5VA/AGND。</text>
+<text x="160" y="6816" font-size="34" fill="#526174" text-anchor="start" font-weight="400">控制接口：RANGE_A0/A1/EN与HPF_A0/A1/EN为逻辑控制；VGAIN_GPOS为模拟控制电压，不能直接当SPI寄存器。</text>
+<text x="160" y="6932" font-size="34" fill="#526174" text-anchor="start" font-weight="400">BAV199是双串联二极管：Dp1/Dp2对应一颗，Dn1/Dn2对应另一颗；四个二极管图元只采购两颗双管。</text>
+<text x="160" y="7048" font-size="34" fill="#526174" text-anchor="start" font-weight="400">CskA按120pF与4.7pF并联展开。两者容差的最坏总和为1.3pF，约1.043%；若要求合成≤1%，需要更严格选型或筛选。</text>
+<text x="160" y="7164" font-size="34" fill="#526174" text-anchor="start" font-weight="400">高通R按Excel采购值替换，11项数值变化；标称AC对照最大下截止偏移约0.34%，容差/过载等待复验。</text>
+<text x="160" y="7280" font-size="34" fill="#526174" text-anchor="start" font-weight="400">不作为外接元件：Rsrc、ADC内部0.6Ω/2Ω/22pF、TVS内部结电容/漏电等效、所有IC宏模型内部RC。</text>
+<text x="160" y="7396" font-size="34" fill="#526174" text-anchor="start" font-weight="400">图上Rwire_mux=330Ω、Cphase/Cinv_fb=4.7pF、Cdiff/Cfilter=47pF是外接实体件，不能按寄生参数删除。</text>
+<text x="160" y="7512" font-size="34" fill="#9a5800" text-anchor="start" font-weight="400">尚需补齐：各IC就地电源去耦；ADC 1.8V/5V电源、REFIO外围、时钟输入、LVDS接收终端、SPI/复位/掉电及未使用B通道处理。</text>
+<text x="160" y="7628" font-size="34" fill="#526174" text-anchor="start" font-weight="400">图纸参考，不是已完成ERC的EDA工程；SVG不包含可直接导入PCB的电气网表或封装。原ASC未改动。</text>
+<text x="160" y="7950" font-size="30" fill="#526174" text-anchor="start" font-weight="400">来源：最新V7 ASC连线、V7_BOM_RC.xlsx采购值、本地数据手册；详见同目录说明和引脚网络CSV。</text>
+</svg>

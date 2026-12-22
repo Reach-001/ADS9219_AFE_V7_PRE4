@@ -1,0 +1,30 @@
+[
+  {
+    "option": 0,
+    "description": "current_10k_BOM",
+    "overall_lower_cutoff_hz": 10032.297680828453,
+    "highpass_only_cutoff_hz": 10005.952610052696,
+    "output_vpp_for_20vpp_input": 1.5999998747528263
+  },
+  {
+    "option": 1,
+    "description": "exact_half_R",
+    "overall_lower_cutoff_hz": 20058.83452268575,
+    "highpass_only_cutoff_hz": 20006.30429140852,
+    "output_vpp_for_20vpp_input": 1.599117448069698
+  },
+  {
+    "option": 2,
+    "description": "standard_R1820",
+    "overall_lower_cutoff_hz": 20120.650642627093,
+    "highpass_only_cutoff_hz": 20067.792848636658,
+    "output_vpp_for_20vpp_input": 1.5991139057881436
+  },
+  {
+    "option": 3,
+    "description": "standard_R1840",
+    "overall_lower_cutoff_hz": 20009.390726065354,
+    "highpass_only_cutoff_hz": 19957.86171821473,
+    "output_vpp_for_20vpp_input": 1.5991254506420876
+  }
+]

@@ -1,0 +1,14 @@
+* Generic SPDT feedback relay: pending a real part and coil driver selection.
+* Control 0 V: NC shorts RLF; NO disconnects RLG from ground.
+* Control 3.3 V: NC open; NO grounds RLG. Contact timing/bounce not modeled.
+* Explicit contact resistors include Johnson noise; ideal switches add 1u ohm.
+.subckt LNA_RELAY OUT FB RG CTRL GND
+RKN OUT k_nc {RK}
+RKO RG k_no {RK}
+SKNC k_nc FB ctrl_nc GND KCONTACT
+SKNO k_no GND CTRL GND KCONTACT
+CKNC OUT FB {CK}
+CKNO RG GND {CK}
+BNC ctrl_nc GND V=3.3-V(CTRL,GND)
+.model KCONTACT SW(Ron=1u Roff=1e12 Vt=1.65 Vh=.1)
+.ends LNA_RELAY

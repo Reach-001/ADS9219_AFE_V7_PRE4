@@ -1,0 +1,26 @@
+{
+  "rounded_code_and_1uA": {
+    "min_gain_change_pct_slope49p9": -0.08346556289944296,
+    "max_gain_change_pct_slope49p9": -0.03160662703804995,
+    "max_abs_gain_change_pct_slope52": 0.08697661370365983
+  },
+  "TUE_minus_9mV": {
+    "min_gain_change_pct_slope49p9": -5.118320767822448,
+    "max_gain_change_pct_slope49p9": -5.069075035417459,
+    "max_abs_gain_change_pct_slope52": 5.327880308517319
+  },
+  "TUE_plus_9mV": {
+    "min_gain_change_pct_slope49p9": 5.218562052331643,
+    "max_gain_change_pct_slope49p9": 5.2731728601588035,
+    "max_abs_gain_change_pct_slope52": 5.501087133468552
+  },
+  "known_offset_compensation_demo": {
+    "min_gain_change_pct_slope49p9": -0.02597017499177401,
+    "max_gain_change_pct_slope49p9": 0.025825473418183975,
+    "max_abs_gain_change_pct_slope52": 0.027062960304746753
+  },
+  "existing_AD8336_macro_local_slope_db_per_v": {
+    "min": 23.28655635020828,
+    "max": 97.09943886831671
+  }
+}

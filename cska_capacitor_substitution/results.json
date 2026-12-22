@@ -1,0 +1,68 @@
+[
+  {
+    "option": 0,
+    "c_small_pf": 4.7,
+    "c_total_pf": 124.7,
+    "total_c_change_pct": 0.0,
+    "lp_cutoff_ref100k_hz": 2102879.7472728584,
+    "chain_cutoff_ref300k_hz": 3071437.0867835027,
+    "chain_gain_1p2M_change_pct": 0.0,
+    "max_band_gain_change_pct": 1.1102230246251565e-14,
+    "max_band_phase_change_deg": 2.3667601592750216e-15
+  },
+  {
+    "option": 1,
+    "c_small_pf": 5.1,
+    "c_total_pf": 125.1,
+    "total_c_change_pct": 0.3207698476343168,
+    "lp_cutoff_ref100k_hz": 2104080.0251140334,
+    "chain_cutoff_ref300k_hz": 3071040.856012883,
+    "chain_gain_1p2M_change_pct": 0.039391093186624815,
+    "max_band_gain_change_pct": 0.039349159953383506,
+    "max_band_phase_change_deg": 0.021429708749669756
+  },
+  {
+    "option": 2,
+    "c_small_pf": 4.3,
+    "c_total_pf": 124.3,
+    "total_c_change_pct": -0.3207698476343279,
+    "lp_cutoff_ref100k_hz": 2101672.663380204,
+    "chain_cutoff_ref300k_hz": 3071828.769235409,
+    "chain_gain_1p2M_change_pct": -0.03937411271071056,
+    "max_band_gain_change_pct": 0.03933217455954763,
+    "max_band_phase_change_deg": 0.021412853465655815
+  },
+  {
+    "option": 3,
+    "c_small_pf": 3.9,
+    "c_total_pf": 123.9,
+    "total_c_change_pct": -0.6415396952686447,
+    "lp_cutoff_ref100k_hz": 2100454.4889430916,
+    "chain_cutoff_ref300k_hz": 3072215.8757538646,
+    "chain_gain_1p2M_change_pct": -0.07873123184123365,
+    "max_band_gain_change_pct": 0.07864735082160346,
+    "max_band_phase_change_deg": 0.04280886551278483
+  },
+  {
+    "option": 4,
+    "c_small_pf": 0.01,
+    "c_total_pf": 120.01,
+    "total_c_change_pct": -3.761026463512429,
+    "lp_cutoff_ref100k_hz": 2088207.537172999,
+    "chain_cutoff_ref300k_hz": 3075697.55960662,
+    "chain_gain_1p2M_change_pct": -0.4605903806730205,
+    "max_band_gain_change_pct": 0.4600983965856731,
+    "max_band_phase_change_deg": 0.25000963309027824
+  },
+  {
+    "option": 5,
+    "c_small_pf": 5.6,
+    "c_total_pf": 125.6,
+    "total_c_change_pct": 0.7217321571772128,
+    "lp_cutoff_ref100k_hz": 2105570.759678179,
+    "chain_cutoff_ref300k_hz": 3070539.213582729,
+    "chain_gain_1p2M_change_pct": 0.08865381844886944,
+    "max_band_gain_change_pct": 0.08855947588126689,
+    "max_band_phase_change_deg": 0.0482405686294141
+  }
+]

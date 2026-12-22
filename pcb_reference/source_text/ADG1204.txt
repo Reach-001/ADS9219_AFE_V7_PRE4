@@ -1,0 +1,1012 @@
+                                                                                   Low Capacitance, Low Charge Injection,
+                                                                                       ±15 V/+12 V, 4:1 iCMOS Multiplexer
+Data Sheet                                                                                                     ADG1204
+FEATURES                                                                                                                 FUNCTIONAL BLOCK DIAGRAM
+1.5 pF off source capacitance                                                                                                               ADG1204
+<1 pC charge injection                                                                                                          S1
+
+33 V supply range                                                                                                               S2
+                                                                                                                                                             D
+120 Ω on resistance                                                                                                             S3
+Fully specified at ±15 V, +12 V
+                                                                                                                                S4
+No VL supply required
+3 V logic-compatible inputs                                                                                                                  1 OF 4
+                                                                                                                                            DECODER
+Rail-to-rail operation
+
+                                                                                                                                                             04779-001
+14-lead TSSOP and 12-lead LFCSP
+Typical power consumption < 0.03 μW                                                                                                    A0     A1        EN
+
+                                                                                                                                            Figure 1.
+APPLICATIONS
+Automatic test equipment
+Data acquisition systems
+Battery-powered systems
+Sample-and-hold systems
+Audio signal routing
+Video signal routing
+Communication systems
+
+GENERAL DESCRIPTION
+The ADG1204 is a complementary metal-oxide semiconductor                                                    The ADG1204 switches one of four inputs to a common output, D,
+(CMOS) analog multiplexer, comprising four single channels                                                  as determined by the 3-bit binary address lines: A0, A1, and EN.
+designed on an iCMOS (industrial CMOS) process. iCMOS® is a                                                 Logic 0 on the EN pin disables the device. Each switch conducts
+modular manufacturing process that combines high voltage CMOS                                               equally well in both directions when on and has an input signal
+and bipolar technologies. It enables the development of a wide                                              range that extends to the supplies. In the off condition, signal
+range of high performance analog ICs capable of 33 V operation                                              levels up to the supplies are blocked. All switches exhibit break-
+in a footprint that no previous generation of high voltage devices                                          before-make switching action.
+has been able to achieve. Unlike analog ICs using conventional
+                                                                                                            PRODUCT HIGHLIGHTS
+CMOS processes, iCMOS components can tolerate high supply
+voltages while providing increased performance, dramatically                                                1.   1.5 pF off capacitance (±15 V supply).
+lower power consumption, and reduced package size.                                                          2.   <1 pC charge injection.
+                                                                                                            3.   3 V logic-compatible digital inputs: VIH = 2.0 V, VIL = 0.8
+The ultralow capacitance and charge injection of this multiplexer                                                V.
+makes it an ideal solution for data acquisition and sample-and-                                             4.   No VL logic power supply required.
+hold applications, where low glitch and fast settling are required.                                         5.   Ultralow power dissipation: <0.03 μW.
+Fast switching speed coupled with high signal bandwidth makes                                               6.   14-lead TSSOP and 12-lead, 3 mm × 3 mm LFCSP
+the device suitable for video signal switching. iCMOS construction                                               packages.
+ensures ultralow power dissipation, making the device ideally
+suited for portable and battery-powered instruments.
+
+
+
+
+Rev. C                                                                     Document Feedback
+Information furnished by Analog Devices is believed to be accurate and reliable. However, no
+responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other
+rights of third parties that may result from its use. Specifications subject to change without notice. No   One Technology Way, P.O. Box 9106, Norwood, MA 02062-9106, U.S.A.
+license is granted by implication or otherwise under any patent or patent rights of Analog Devices.         Tel: 781.329.4700 ©2005–2016 Analog Devices, Inc. All rights reserved.
+Trademarks and registered trademarks are the property of their respective owners.                           Technical Support                                  www.analog.com
+ADG1204                                                                                                                                                                                     Data Sheet
+
+TABLE OF CONTENTS
+Features .............................................................................................. 1             ESD Caution...................................................................................7
+Applications ....................................................................................... 1             Pin Configurations and Function Descriptions ............................8
+Functional Block Diagram .............................................................. 1                             Truth Table .....................................................................................8
+General Description ......................................................................... 1                    Typical Performance Characteristics ..............................................9
+Product Highlights ........................................................................... 1                   Test Circuits..................................................................................... 12
+Revision History ............................................................................... 2                 Terminology .................................................................................... 14
+Specifications..................................................................................... 3              Outline Dimensions ....................................................................... 15
+   Dual Supply ................................................................................... 3                  Ordering Guide .......................................................................... 15
+   Single Supply ................................................................................. 5
+Absolute Maximum Ratings ............................................................ 7
+
+
+REVISION HISTORY
+3/16—Rev. B to Rev. C                                                                                              7/06—Rev. 0 to Rev. A
+Changed LFCSP_VQ to LFCSP ................................... Throughout                                           Updated Format .................................................................. Universal
+Changes to Figure 3 .......................................................................... 8                   Changes to Table 1.............................................................................3
+Updated Outline Dimensions ....................................................... 15                              Changes to Table 2.............................................................................5
+Changes to Ordering Guide .......................................................... 15                            Changes to the Terminology Section ........................................... 14
+
+2/09—Rev. A to Rev. B                                                                                              7/05—Revision 0: Initial Version
+Changes to Power Requirements, IDD, Digital Inputs = 5 V
+Parameter, Table 1............................................................................. 4
+Changes to Power Requirements, IDD, Digital Inputs = 5 V
+Parameter, Table 2............................................................................. 6
+Updated Outline Dimensions ....................................................... 15
+
+
+
+
+                                                                                                   Rev. C | Page 2 of 16
+Data Sheet                                                                                                                    ADG1204
+
+SPECIFICATIONS
+DUAL SUPPLY
+VDD = 15 V ± 10%, VSS = −15 V ± 10%, GND = 0 V, unless otherwise noted.
+
+Table 1.
+                                                  Y Version 1
+                                                  −40°C to        −40°C to
+Parameter                              25°C       +85°C           +125°C         Unit      Test Conditions/Comments
+ANALOG SWITCH
+  Analog Signal Range                                             VDD to VSS     V
+  On Resistance (RON)                  120                                       Ω typ     VS = ±10 V, IS = −1 mA; see Figure 21
+                                       190        230             260            Ω max     VDD = +13.5 V, VSS = −13.5 V
+  On Resistance Match Between          3.5                                       Ω typ     VS = ±10 V, IS = −1 mA
+    Channels (ΔRON)                    6          10              12             Ω max
+  On Resistance Flatness (RFLAT(ON))   20                                        Ω typ     VS = −5 V, 0 V, +5 V; IS = −1 mA
+                                       57         72              79             Ω max
+LEAKAGE CURRENTS                                                                           VDD = +16.5 V, VSS = −16.5 V
+  Source Off Leakage, IS (OFF)         ±0.02                                     nA typ    VS = ±10 V, VD = ∓10 V; see Figure 22
+                                       ±0.1       ±0.6            ±1             nA max
+  Drain Off Leakage, ID (OFF)          ±0.02                                     nA typ    VS = ±10 V, VD = ∓10 V; see Figure 22
+                                       ±0.1       ±0.6            ±1             nA max
+  Channel On Leakage, ID, IS (ON)      ±0.02                                     nA typ    VS = VD = ±10 V; see Figure 23
+                                       ±0.2       ±0.6            ±1             nA max
+DIGITAL INPUTS
+  Input High Voltage, VINH                                        2.0            V min
+  Input Low Voltage, VINL                                         0.8            V max
+  Input Current, IINL or INH           0.005                                     µA typ    VIN = VINL or VINH
+                                                                  ±0.1           µA max
+  Digital Input Capacitance, CIN       2.5                                       pF typ
+DYNAMIC CHARACTERISTICS 2
+  Transition Time, tTRANS              120                                       ns typ    RL = 300 Ω, CL = 35 pF
+                                       150        180             200            ns max    VS = 10 V; see Figure 24
+  tON (EN)                             70                                        ns typ    RL = 300 Ω, CL = 35 pF
+                                       85         100             110            ns max    VS = 10 V; see Figure 26
+  tOFF (EN)                            90                                        ns typ    RL = 300 Ω, CL = 35 pF
+                                       110        135             155            ns max    VS = 10 V; see Figure 26
+  Break-Before-Make Time Delay, tD     25                                        ns typ    RL = 300 Ω, CL = 35 pF
+                                                                  10             ns min    VS1 = VS2 = 10 V; see Figure 25
+  Charge Injection                     −0.7                                      pC typ    VS = 0 V, RS = 0 Ω, CL = 1 nF; see Figure 27
+  Off Isolation                        85                                        dB typ    RL = 50 Ω, CL = 5 pF, f = 1 MHz; see Figure 28
+  Channel-to-Channel Crosstalk         80                                        dB typ    RL = 50 Ω, CL = 5 pF, f = 1 MHz; see Figure 30
+  Total Harmonic Distortion + Noise    0.15                                      % typ     RL = 10 kΩ, 5 V rms, f = 20 Hz to 20 kHz;
+                                                                                           see Figure 31
+  Bandwidth −3 dB                      800                                       MHz typ   RL = 50 Ω, CL = 5 pF; see Figure 29
+  CS (OFF)                             1.2                                       pF typ    f = 1 MHz, VS = 0 V
+                                       1.5                                       pF max    f = 1 MHz, VS = 0 V
+  CD (OFF)                             3.6                                       pF typ    f = 1 MHz, VS = 0 V
+                                       4.2                                       pF max    f = 1 MHz, VS = 0 V
+  CD, CS (ON)                          5.5                                       pF typ    f = 1 MHz, VS = 0 V
+                                       6.5                                       pF max    f = 1 MHz, VS = 0 V
+
+
+
+
+                                                         Rev. C | Page 3 of 16
+ADG1204                                                                                                                          Data Sheet
+                                                            Y Version 1
+                                                            −40°C to       −40°C to
+Parameter                                         25°C      +85°C          +125°C         Unit     Test Conditions/Comments
+POWER REQUIREMENTS                                                                                 VDD = +16.5 V, VSS = −16.5 V
+  IDD                                             0.001                                   µA typ   Digital inputs = 0 V or VDD
+                                                                           1.0            µA max
+     IDD                                          170                                     µA typ   Digital inputs = 5 V
+                                                                           285            µA max
+     ISS                                          0.001                                   µA typ   Digital inputs = 0 V or VDD
+                                                                           1.0            µA max
+     ISS                                          0.001                                   µA typ   Digital inputs = 5 V
+                                                                           1.0            µA max
+1
+    Y version temperature range is −40°C to +125°C.
+2
+    Guaranteed by design, not subject to production test.
+
+
+
+
+                                                                  Rev. C | Page 4 of 16
+Data Sheet                                                                                                                 ADG1204
+SINGLE SUPPLY
+VDD = 12 V ± 10%, VSS = 0 V, GND = 0 V, unless otherwise noted.
+
+Table 2.
+                                                        Y Version 1
+                                                      −40°C to      −40°C to
+Parameter                                   25°C      +85°C         +125°C            Unit      Test Conditions/Comments
+ANALOG SWITCH
+  Analog Signal Range                                                    0 V to VDD   V
+  On Resistance (RON)                       300                                       Ω typ     VS = 0 V to 10 V, IS = −1 mA;
+                                                                                                see Figure 21
+                                            475       567                625          Ω max     VDD = 10.8 V, VSS = 0 V
+  On Resistance Match Between Channels      5                                         Ω typ     VS = 0 V to 10 V, IS = −1 mA
+    (ΔRON)                                  16        26                 27           Ω max
+  On Resistance Flatness (RFLAT(ON))        60                                        Ω typ     VS = 3 V, 6 V, 9 V; IS = −1 mA
+LEAKAGE CURRENTS                                                                                VDD = 13.2 V
+  Source Off Leakage, IS (OFF)              ±0.02                                     nA typ    VS = 1 V/10 V, VD = 10 V/1 V;
+                                            ±0.1      ±0.6               ±1           nA max    see Figure 22
+  Drain Off Leakage, ID (OFF)               ±0.02                                     nA typ    VS = 1 V/10 V, VD = 10 V/1 V;
+                                            ±0.1      ±0.6               ±1           nA max    see Figure 22
+  Channel On Leakage, ID, IS (ON)           ±0.02                                     nA typ    VS = VD = 1 V or 10 V; see Figure 23
+                                            ±0.2      ±0.6               ±1           nA max
+DIGITAL INPUTS
+  Input High Voltage, VINH                                               2.0          V min
+  Input Low Voltage, VINL                                                0.8          V max
+  Input Current, IINL or IINH               0.001                                     µA typ    VIN = VINL or VINH
+                                                                         ±0.1         µA max
+  Digital Input Capacitance, CIN            2.5                                       pF typ
+DYNAMIC CHARACTERISTICS 2
+  Transition Time, tTRANS                   150                                       ns typ    RL = 300 Ω, CL = 35 pF
+                                            190       240                265          ns max    VS = 8 V; see Figure 24
+  tON (EN)                                  95                                        ns typ    RL = 300 Ω, CL = 35 pF
+                                            120       150                170          ns max    VS = 8 V; see Figure 26
+  tOFF (EN)                                 100                                       ns typ    RL = 300 Ω, CL = 35 pF
+                                            125       155                170          ns max    VS = 8 V; see Figure 26
+  Break-Before-Make Time Delay, tD          50                                        ns typ    RL = 300 Ω, CL = 35 pF
+                                                                         10           ns min    VS1 = VS2 = 8 V; see Figure 25
+  Charge Injection                          −0.4                                      pC typ    VS = 6 V, RS = 0 Ω, CL = 1 nF;
+                                                                                                see Figure 27
+  Off Isolation                             85                                        dB typ    RL = 50 Ω, CL = 5 pF, f = 1 MHz;
+                                                                                                see Figure 28
+  Channel-to-Channel Crosstalk              80                                        dB typ    RL = 50 Ω, CL = 5 pF, f = 1 MHz;
+                                                                                                see Figure 30
+  Bandwidth −3 db                           550                                       MHz typ   RL = 50 Ω, CL = 5 pF; see Figure 29
+  CS (OFF)                                  1.2                                       pF typ    f = 1 MHz; VS = 6 V
+                                            1.5                                       pF max    f = 1 MHz; VS = 6 V
+  CD (OFF)                                  3.6                                       pF typ    f = 1 MHz; VS = 6 V
+                                            4.2                                       pF max    f = 1 MHz; VS = 6 V
+  CD, CS (ON)                               5.5                                       pF typ    f = 1 MHz; VS = 6 V
+                                            6.5                                       pF max    f = 1 MHz; VS = 6 V
+
+
+
+
+                                                             Rev. C | Page 5 of 16
+ADG1204                                                                                                                         Data Sheet
+                                                                      Y Version 1
+                                                                    −40°C to      −40°C to
+Parameter                                                   25°C    +85°C         +125°C        Unit     Test Conditions/Comments
+POWER REQUIREMENTS                                                                                       VDD = 13.2 V
+  IDD                                                       0.001                               µA typ   Digital inputs = 0 V or VDD
+                                                                                    1.0         µA max
+     IDD                                                    170                                 µA typ   Digital inputs = 5 V
+                                                                                    285         µA max
+1
+    Y version temperature range is −40°C to +125°C.
+2
+    Guaranteed by design, not subject to production test.
+
+
+
+
+                                                                        Rev. C | Page 6 of 16
+Data Sheet                                                                                                                                     ADG1204
+
+ABSOLUTE MAXIMUM RATINGS
+TA = 25°C, unless otherwise noted.                                                          Stresses at or above those listed under Absolute Maximum
+Table 3.                                                                                    Ratings may cause permanent damage to the product. This is a
+                                                                                            stress rating only; functional operation of the product at these
+Parameter                                   Rating
+                                                                                            or any other conditions above those indicated in the operational
+VDD to VSS                                  35 V
+                                                                                            section of this specification is not implied. Operation beyond
+VDD to GND                                  −0.3 V to +25 V
+                                                                                            the maximum operating conditions for extended periods may
+VSS to GND                                  +0.3 V to −25 V
+                                                                                            affect product reliability.
+Analog Inputs 1                             VSS − 0.3 V to VDD + 0.3 V or
+                                            30 mA, whichever occurs first                   Only one absolute maximum rating can be applied at any one time.
+Digital Inputs1                             GND − 0.3 V to VDD + 0.3 V or
+                                            30 mA, whichever occurs first
+                                                                                            ESD CAUTION
+Peak Current, S or D                        100 mA (pulsed at 1 ms,
+                                            10% duty cycle maximum)
+Continuous Current                          45 mA
+Operating Temperature Range
+  Automotive (Y Version)                    −40°C to +125°C
+Storage Temperature Range                   −65°C to +150°C
+Junction Temperature                        150°C
+14-Lead TSSOP, θJA Thermal                  112°C/W
+  Impedance (4-Layer Board)
+12-Lead LFCSP,                              80°C/W
+  θJA Thermal Impedance
+Reflow Soldering Peak                       260°C
+  Temperature, Pb Free
+1
+    Overvoltages at IN, S, or D are clamped by internal diodes. Current must be
+    limited to the maximum ratings given.
+
+
+
+
+                                                                            Rev. C | Page 7 of 16
+ADG1204                                                                                                                                          Data Sheet
+
+PIN CONFIGURATIONS AND FUNCTION DESCRIPTIONS
+                                                                                                                 12 EN   11 A0   10 A1
+
+
+
+                                                                                                      VSS 1                              9 GND
+                 A0   1                      14   A1
+                                                                                                                ADG1204
+                 EN   2                      13   GND                                                  S1 2      TOP VIEW                8 VDD
+                                                                                                               (Not to Scale)
+                VSS   3                      12   VDD                                                  S2 3                              7 S3
+                            ADG1204
+                 S1   4
+                              TOP VIEW       11   S3
+
+                                                                                                                 D 4
+                                                                                                                         NC 5    S4 6
+                 S2   5     (Not to Scale)   10   S4
+                  D   6                      9    NC                                               NOTES
+                                                                                                   1. NC = NO CONNECT. DO NOT CONNECT
+                 NC   7                      8    NC
+
+                                                        04779-002
+                                                                                                      TO THIS PIN.
+
+                                                                                                                                                  04779-003
+                                                                                                   2. THE EXPOSED PAD MUST BE TIED
+                          NC = NO CONNECT                                                             TO SUBSTRATE, VSS.
+
+                 Figure 2. TSSOP Pin Configuration                                                    Figure 3. LFCSP Pin Configuration
+
+
+
+Table 4. Pin Function Descriptions
+    Pin No.
+TSSOP    LFCSP        Mnemonic               Description
+1        11           A0                     Logic Control Input.
+2        12           EN                     Active High Digital Input. When low, the device is disabled and all switches are off.
+                                             When high, Ax logic inputs determine on switches.
+3          1          VSS                    Most Negative Power Supply Potential.
+4          2          S1                     Source Terminal. Can be an input or an output.
+5          3          S2                     Source Terminal. Can be an input or an output.
+6          4          D                      Drain Terminal. Can be an input or an output.
+7 to 9     5          NC                     No Connection.
+10         6          S4                     Source Terminal. Can be an input or an output.
+11         7          S3                     Source Terminal. Can be an input or an output.
+12         8          VDD                    Most Positive Power Supply Potential.
+13         9          GND                    Ground (0 V) Reference.
+14         10         A1                     Logic Control Input.
+
+TRUTH TABLE
+Table 5.
+EN                 A1                             A0                S1                       S2                S3                                S4
+0                  X                              X                 Off                      Off               Off                               Off
+1                  0                              0                 On                       Off               Off                               Off
+1                  0                              1                 Off                      On                Off                               Off
+1                  1                              0                 Off                      Off               On                                Off
+1                  1                              1                 Off                      Off               Off                               On
+
+
+
+
+                                                                     Rev. C | Page 8 of 16
+Data Sheet                                                                                                                                                                                                                    ADG1204
+
+TYPICAL PERFORMANCE CHARACTERISTICS
+                       200                                                                                                                                   250
+                                 TA = +25°C                                                                                                                                                                                  VDD = +15V
+                       180                                                                                                                                                                                                   VSS = –15V
+                                                        VDD = +13.5V
+                       160                              VSS = –13.5V                                                                                         200
+                                                                                                                                                                                               TA = +125°C
+                       140
+
+
+
+
+  ON RESISTANCE (Ω)                                                                                                                     ON RESISTANCE (Ω)
+                       120                                                                                                                                   150
+                                                                                                                                                                                                 TA = +85°C
+                       100
+                                                 VDD = +15V           VDD = +16.5V
+                        80                       VSS = –15V           VSS = –16.5V                                                                           100
+                                                                                                                                                                                       TA = –40°C
+                        60                                                                                                                                                                                      TA = +25°C
+
+                        40                                                                                                                                    50
+
+
+                                                                                                    04779-010                                                                                                                                  04779-006
+                        20
+
+                         0                                                                                                                                     0
+                         –18 –15 –12             –9 –6   –3  0    3  6    9          12    15   18                                                             –15             –10       –5       0        5                  10          15
+                                                 SOURCE OR DRAIN VOLTAGE (V)                                                                                                          SOURCE OR DRAIN VOLTAGE (V)
+
+                      Figure 4. On Resistance as a Function of VD (VS), Dual Supply                                               Figure 7. On Resistance as a Function of VD (VS) for Different Temperatures,
+                                                                                                                                                                 Dual Supply
+                       450                                                                                                                                   600
+                                 TA = +25°C                                                                                                                              VDD = +12V
+                       400                                                                                                                                               VSS = 0V
+                                                                                                                                                             500                                                 TA = +125°C
+                       350
+                                                                                                                                                                        TA = +85°C
+
+
+
+
+  ON RESISTANCE (Ω)                                                                                                                     ON RESISTANCE (Ω)
+                       300                                    VDD = +5.5V                                                                                    400
+                                                              VSS = –5.5V
+                       250
+                                                                                                                                                             300
+                       200
+
+                       150                                                                                                                                   200
+                                                                                                                                                                                     TA = –40°C
+                       100                                                                                                                                                                                      TA = +25°C
+                                                                                                                                                             100
+
+                                                                                                    04779-004                                                                                                                                  04779-007
+                        50
+
+                         0                                                                                                                                     0
+                          –5       –4       –3     –2   –1   0     1   2     3             4    5                                                                   0           2         4       6        8                  10          12
+                                                 SOURCE OR DRAIN VOLTAGE (V)                                                                                                          SOURCE OR DRAIN VOLTAGE (V)
+
+                      Figure 5. On Resistance as a Function of VD (VS), Dual Supply                                               Figure 8. On Resistance as a Function of VD (VS) for Different Temperatures,
+                                                                                                                                                                 Single Supply
+                       450                                                                                                                                   0.30
+                                 TA = 25°C                                                                                                                               VDD = +16.5V
+                       400                                                                                                                                   0.25        VSS = –16.5V
+                                 VDD = 10.8V                       VDD = 12V                                                                                             VBIAS = +10V/–10V
+                       350       VSS = 0V                          VSS = 0V
+                                                                                                                                                             0.20
+
+
+
+
+  ON RESISTANCE (Ω)
+                       300
+
+
+
+
+                                                                                                                                           LEAKAGE (nA)
+                                                                                                                                                             0.15                                                        ID, IS (ON)
+                       250
+                                                   VDD = 13.2V                                                                                               0.10
+                       200                         VSS = 0V                                                                                                                                                   IS (OFF)
+                                                                                                                                                             0.05
+                       150
+
+                       100                                                                                                                                     0                                                          ID (OFF)
+
+                                                                                                                                                            –0.05
+                                                                                                    04779-005                                                                                                                                  04779-008
+                        50
+
+                         0                                                                                                                                  –0.10
+                             0          2          4     6       8     10             12        14                                                                  0          20         40        60       80           100          120
+                                                 SOURCE OR DRAIN VOLTAGE (V)                                                                                                                   TEMPERATURE (°C)
+
+                      Figure 6. On Resistance as a Function of VD (VS), Single Supply                                               Figure 9. Leakage Currents as a Function of Temperature, Dual Supply
+
+
+
+
+                                                                                                                Rev. C | Page 9 of 16
+ADG1204                                                                                                                                                                                                                    Data Sheet
+
+                           0.20                                                                                                                                       250
+                                      VDD = 13.2V
+                           0.15       VSS = 0V
+                                      VBIAS = 10V/1V
+                                                                                                                                                                      200
+                           0.10
+                                                                                 ID, IS (ON)                                                                                            VDD = +12V, VSS = 0V
+
+
+
+
+  LEAKAGE (nA)
+                           0.05
+                                                                                                                                                                      150
+
+
+                                                                                                                                                TIME (ns)
+                                                                                               ID (OFF)
+                             0
+                                                                                                                                                                                                      VDD = +15V, VSS = –15V
+                                                                                                                                                                      100
+                          –0.05
+                                                                                        IS (OFF)
+                          –0.10
+                                                                                                                                                                       50
+                          –0.15
+                                                                                                           04779-009                                                                                                                        04779-015
+                          –0.20                                                                                                                                         0
+                                  0         20           40        60       80          100        120                                                                  –40      –20          0   20   40    60       80       100    120
+                                                              TEMPERATURE (°C)                                                                                                                    TEMPERATURE (°C)
+
+Figure 10. Leakage Currents as a Function of Temperature, Single Supply                                                                                                        Figure 13. Transition Times vs. Temperature
+
+
+
+                            60                                                                                                                                          0
+                                                                                    IDD PER CHANNEL                                                                           VDD = +15V
+                                                                                    TA = +25°C                                                                        –10     VSS = –15V
+                            50                                                                                                                                                TA = +25°C
+                                                                                                                                                                      –20
+
+                                                                                                                                                                      –30
+
+
+
+
+                                                                                                                                                OFF ISOLATION (dB)
+                            40                                              VDD = +15V, VSS = –15V
+                                                                                                                                                                      –40
+
+
+  IDD (µA)
+                                                                                                                                                                      –50
+                            30
+                                                                                                                                                                      –60
+
+                            20                                                                                                                                        –70
+
+                                                                                                                                                                      –80
+
+                            10                 VDD = +12V, VSS = 0V                                                                                                   –90
+
+                                                                                                           04779-011                                                                                                                        04779-016
+                                                                                                                                                                     –100
+                             0                                                                                                                                       –110
+                                  0        2         4          6       8      10        12        14                                                                   10k            100k         1M      10M            100M         1G
+                                                                LOGIC, INX (V)                                                                                                                     FREQUENCY (Hz)
+
+                                                  Figure 11. IDD vs. Logic Level                                                                                                   Figure 14. Off Isolation vs. Frequency
+
+
+
+                             6                                                                                                                                          0
+                                      SOURCE TO DRAIN                                                                                                                         VDD = +15V
+                                      DRAIN TO SOURCE                                                                                                                 –10
+                                                                                                                                                                              VSS = –15V
+                             4        TA = +25°C                                                                                                                      –20     TA = +25°C
+
+
+
+
+  CHARGE INJECTION (pC)
+                                                                                                                                                                      –30
+                             2                                                                                                                                        –40
+
+
+
+
+                                                                                                                                                CROSSTALK (dB)
+                                                                                                                                                                      –50                                  S1 TO S2
+
+                             0         VDD = +5V, VSS = –5V                                                                                                           –60
+
+                                                                             VDD = +12V, VSS = 0V                                                                     –70                                                  S2 TO S4
+                            –2                                                                                                                                        –80
+
+                                                                                                                                                                      –90
+                            –4                    VDD = +15V, VSS = –15V                                                                                             –100
+
+                                                                                                           04779-014                                                                                                                        04779-017
+                                                                                                                                                                     –110
+                            –6                                                                                                                                       –120
+                             –15            –10          –5          0          5         10              15                                                            10k            100k         1M      10M            100M         1G
+                                                                   VS (V)                                                                                                                          FREQUENCY (Hz)
+
+                                      Figure 12. Charge Injection vs. Source Voltage                                                                                                Figure 15. Crosstalk vs. Frequency
+
+
+
+
+                                                                                                                       Rev. C | Page 10 of 16
+Data Sheet                                                                                                                                                                                                                            ADG1204
+
+                        0                                                                                                                                     6.5
+                               VDD = +15V                                                                                                                               VDD = +15V
+                               VSS = –15V                                                                                                                     6.3       VSS = –15V
+                       –5      TA = +25°C                                                                                                                               TA = +25°C
+                                                                                                                                                              6.1
+
+                                                                                                                                                              5.9
+
+
+
+
+  ON RESPONSE (dB)                                                                                                                         CAPACITANCE (pF)
+                      –10                                                                                                                                                                                                    S1
+                                                                                                                                                              5.7
+                                                                                                                                                                                                                             S3
+                      –15                                                                                                                                     5.5
+                                                                                                                                                                                                                    S4
+                                                                                                                                                              5.3
+                      –20                                                                                                                                                                                           S2
+                                                                                                                                                              5.1
+
+                                                                                                                                                              4.9
+                      –25
+
+                                                                                                      04779-018                                                                                                                                     04779-032
+                                                                                                                                                              4.7
+
+                      –30                                                                                                                                     4.5
+                        10k            100k          1M       10M     100M                 1G       10G                                                         –10       –8       –6   –4       –2       0     2        4        6        8   10
+                                                          FREQUENCY (Hz)                                                                                                                              VBIAS (V)
+
+                                    Figure 16. On Response vs. Frequency                                                                                                Figure 19. On Capacitance vs. Source Voltage
+
+
+                                                                                                                                                               9
+                                                                                                                                                                        VDD = 12V
+                     10.00                                                                                                                                              VSS = 0V
+                               LOAD = +10kΩ                                                                                                                    8
+                                                                                                                                                                        TA = 25°C
+                               TA = +25°C
+                                                                                                                                                                                                      SOURCE/DRAIN ON
+                                                                                                                                                               7
+
+
+
+
+                                                                                                                                           CAPACITANCE (pF)
+                                                                                                                                                               6
+                      1.00
+                                                                                                                                                               5
+
+
+
+  THD + N (%)
+                                       VDD = +5V, VSS = –5V, VS = +3.5Vrms
+                                                                                                                                                               4                                 DRAIN OFF
+                                       VDD = +15V, VSS = –15V, VS = +5Vrms
+                                                                                                                                                               3
+                      0.10
+                                                                                                                                                               2
+
+
+
+                                                                                                                                                                                                                                                    04779-033
+                                                                                                                                                               1                                 SOURCE OFF
+
+
+                                                                                                      04779-019
+                                                                                                                                                               0
+                                                                                                                                                                    0          2             4           6           8                10       12
+                      0.01
+                          10                  100              1k                10k                100k                                                                                              VBIAS (V)
+                                                          FREQUENCY (Hz)
+
+                                        Figure 17. THD + N vs. Frequency                                                                                      Figure 20. Capacitance vs. Source Voltage, Single Supply
+
+
+
+                       4.5
+
+                       4.0
+                                                                                 D
+                       3.5     VDD = +15V
+                               VSS = –15V
+
+
+
+
+  CAPACITANCE (pF)
+                       3.0     TA = +25°C
+
+                       2.5
+
+                       2.0
+                                                                    S1
+                       1.5                                                       S3
+
+                       1.0
+                                                                                 S2
+
+                                                                                                      04779-031
+                       0.5
+                                                                   S4
+                        0
+                        –10       –8     –6         –4    –2       0     2   4         6        8   10
+                                                               VBIAS (V)
+
+                                Figure 18. Off Capacitance vs. Source Voltage
+
+
+
+
+                                                                                                                  Rev. C | Page 11 of 16
+ADG1204                                                                                                                                                                                                         Data Sheet
+
+TEST CIRCUITS
+                                                                                           V
+
+
+                                                                              S                       D
+
+                                                                                                                           IDS
+                                                          VS
+                                                                                                                                                     04779-020
+
+
+                                                                          Figure 21. On Resistance
+                                                                    IS (OFF)                                     ID (OFF)
+                                                                                       S                    D
+                                                                          A                                           A
+
+
+
+                                                                                                                                         04779-021
+                                                              VS                                                      VD
+
+
+
+                                                                              Figure 22. Off Leakage
+                                                                                                             ID (ON)
+                                                                                  S                   D
+                                                                   NC                                            A
+
+
+                                                                                                                 VD
+                                                                                                                            04779-022
+                                                                          NC = NO CONNECT
+
+
+                                                                              Figure 23. On Leakage
+                                               VDD VSS
+                                       0.1µF             0.1µF
+                                                                                                                                    3V
+                                                                                                             ADDRESS
+                                               VDD VSS                                                      DRIVE (VIN)                                               50%                 50%
+                                                         S1                           VS1                                           0V
+                                         A1
+               VS                        A0              S2
+                                                         S3
+                                                         S4                           VS4                                                                                                     90%
+                                                                                                                          VOUT                                           90%
+                           2.4V          EN               D                                               VOUT
+                                                GND                       RL                   CL                                                                tTRANSITION
+                                                                                                                                                                                                    04779-023
+                                                                          300Ω                 35pF
+                                                                                                                                                                                      tTRANSITION
+
+                                                           Figure 24. Address to Output Switching Times
+                                       VDD VSS
+                              0.1µF              0.1µF
+
+
+                                       VDD VSS                                                                                                       3V
+                                                                                                                  ADDRESS
+                                  A1              S1                              VS1
+                                                                                                                 DRIVE (VIN)
+          VS                      A0              S2                                                                                                 0V
+                      50Ω                         S3
+                                                  S4
+
+                    2.4V          EN              D                                             VOUT                                                                 80%                80%
+                                                                                                                                    VOUT
+                                         GND                       RL                 CL
+                                                                                                                                                                                                                04779-024
+                                                                   300Ω               35pF
+                                                                                                                                                                               tBBM
+
+                                                               Figure 25. Break-Before-Make Time Delay
+                                       VDD VSS
+                              0.1µF              0.1µF
+                                                                                                                           3V
+                                                                                                            ENABLE
+                                       VDD VSS                                                            DRIVE (VIN)                                              50%                 50%
+                                  A1              S1                      VS                                               0V
+                                  A0              S2
+                                                  S3
+                                                                                                                           VO
+                                                  S4                                                                                                                  0.9VO               0.9VO
+                                                                                                            OUTPUT
+                                  EN              D                                            VOUT                        0V
+          VS                             GND                       RL                 CL
+                                                                                                                                                                                                                04779-025
+                      50Ω                                          300Ω               35pF                                                                        tON (EN)            tOFF (EN)
+
+
+                                                           Figure 26. Enable-to-Output Switching Delay
+
+
+
+
+                                                                              Rev. C | Page 12 of 16
+Data Sheet                                                                                                                                                                                                ADG1204
+                                                     VDD            VSS
+                                                                                                             VOUT
+                                                                                                                                                                  ΔVOUT
+                                                     VDD            VSS                                                                  QINJ = CL × ΔVOUT
+
+                                        RS              S           D
+                                                                                                 VOUT          VIN
+                                                                                                                      SW OFF                                     SW OFF
+                                                                               CL
+                                       VS
+                                                                               1nF
+                                                        DECODER                                                                                  SW ON
+
+                                                     GND
+                                                                                                                                                 SW ON
+
+                                                                                                                VIN   SW OFF                                      SW OFF
+                                                            A1 A2
+
+                                                                                                                                                                                 04779-026
+                                                                    EN
+
+                                                                                    Figure 27. Charge Injection
+           VDD         VSS                                                                                                                                                 VDD                     VSS
+   0.1µF                       0.1µF                                                                                                                                 0.1µF                                0.1µF
+
+
+                                                              NETWORK                                                            NETWORK
+           VDD           VSS                                  ANALYZER                                                           ANALYZER                                    VDD                   VSS
+                                                                                                                            VOUT
+                                                                                                                                             RL                            S1
+                 S                                             50Ω                                                                           50Ω
+                                       50Ω
+                                                                        VS                                                                                                                               D        R
+                                                                                                                                                                           S2                                     50Ω
+                       D
+                                                                    VOUT
+                                                             RL                                                                          VS
+                                                             50Ω                                                                                                                             GND
+                 GND
+
+
+
+                                                                                     04779-027
+                                                                                                                                                                                                                    04779-029
+                                                                             VOUT
+                                             OFF ISOLATION = 20 log                                                                                                                           VOUT
+                                                                              VS                                               CHANNEL-TO-CHANNEL CROSSTALK = 20 log
+                                                                                                                                                                                               VS
+
+
+                                Figure 28. Off Isolation                                                                                     Figure 30. Channel-to-Channel Crosstalk
+       VDD             VSS                                                                                                         VDD             VSS
+   0.1µF                       0.1µF                                                                                           0.1µF                     0.1µF
+
+                                                             NETWORK                                                                                                                         AUDIO PRECISION
+           VDD         VSS                                   ANALYZER                                                                  VDD         VSS
+                                                                                                                                                                                                    RS
+                 S                                            50Ω                                                                            S
+                                                                        VS                                                IN
+                                                                                                                                                                                                            VS
+                     D                                                                                                                                                                                   V p-p
+                                                                                                                                                  D
+                                                                   VOUT                                                                                                                        VOUT
+                                                            RL                                                        VIN                                                 RL
+                                                            50Ω                                                                                                           10kΩ
+                 GND                                                                                                                         GND
+
+                                                                                                                                                                                                                                04779-030
+
+                                                                                         04779-028
+                                                       VOUT WITH SWITCH
+                           INSERTION LOSS = 20 log
+                                                     VOUT WITHOUT SWITCH                                                                                 Figure 31. THD + Noise
+                                 Figure 29. Bandwidth
+
+
+
+
+                                                                                                 Rev. C | Page 13 of 16
+ADG1204                                                                                                                         Data Sheet
+
+TERMINOLOGY
+IDD                                                                          CD, CS (On)
+The positive supply current.                                                 The on switch capacitance, measured with reference to ground.
+ISS                                                                          CIN
+The negative supply current.                                                 The digital input capacitance.
+VD (VS)                                                                      tON (EN)
+The analog voltage on Terminal D and Terminal S.                             The delay between applying the digital control input and the
+RON                                                                          output switching on.
+The ohmic resistance between D and S.                                        tOFF (EN)
+RFLAT(ON)                                                                    The delay between applying the digital control input and the
+Flatness is defined as the difference between the maximum and                output switching off.
+minimum value of on resistance, as measured over the specified               tTRANS
+analog signal range.                                                         The delay time between the 50% and 90% points of the digital
+IS (OFF)                                                                     input and switch on condition when switching from one
+The source leakage current with the switch off.                              address state to another.
+
+ID (OFF)                                                                     Charge Injection
+The drain leakage current with the switch off.                               A measure of the glitch impulse transferred from the digital
+                                                                             input to the analog output during switching.
+ID, IS (ON)
+The channel leakage current with the switch on.                              Off Isolation
+                                                                             A measure of unwanted signal coupling through an off switch.
+VINL
+The maximum input voltage for Logic 0.                                       Crosstalk
+                                                                             A measure of unwanted signal that is coupled through from one
+VINH                                                                         channel to another as a result of parasitic capacitance.
+The minimum input voltage for Logic 1.
+                                                                             Bandwidth
+IINL (IINH)                                                                  The frequency at which the output is attenuated by −3 dB.
+The input current of the digital input.
+                                                                             On Response
+CS (OFF)                                                                     The frequency response of the on switch.
+The off switch source capacitance, which is measured with
+reference to ground.                                                         Insertion Loss
+                                                                             The loss due to the on resistance of the switch.
+CD (OFF)
+The off switch drain capacitance, which is measured with                     Total Harmonic Distortion + Noise (THD + N)
+reference to ground.                                                         The ratio of the harmonic amplitude plus noise of the signal to
+                                                                             the fundamental.
+
+
+
+
+                                                            Rev. C | Page 14 of 16
+Data Sheet                                                                                                                                                        ADG1204
+
+OUTLINE DIMENSIONS
+                                                          5.10
+                                                          5.00
+                                                          4.90
+
+
+                                                   14              8
+
+                                           4.50
+                                           4.40                        6.40
+                                                                       BSC
+                                           4.30
+                                                   1
+                                                                   7
+
+
+                                      PIN 1
+
+                                                   0.65 BSC
+                                     1.05
+                                     1.00                                1.20
+                                                                         MAX           0.20
+                                     0.80                                              0.09                                    0.75
+                                       0.15                                                            8°                      0.60
+                                                                         SEATING                       0°
+                                       0.05             0.30             PLANE                                                 0.45
+                                   COPLANARITY          0.19
+                                       0.10
+
+                                                                                                                                       061908-A
+                                                        COMPLIANT TO JEDEC STANDARDS MO-153-AB-1
+
+                                                  Figure 32. 14-Lead Thin Shrink Small Outline Package [TSSOP]
+                                                                             (RU-14)
+                                                                 Dimensions shown in millimeters
+                                                         3.10                                     0.30
+                                                         3.00 SQ                                  0.23
+                                    PIN 1                2.90                                     0.18
+                               INDICATOR                                                                                  PIN 1
+                                                                                                  10             12       INDICATOR
+                                                                                0.50
+                                                                                BSC           9                       1
+                                                                                                       EXPOSED               1.45
+                                                                                                         PAD
+                                                                                                                             1.30 SQ
+                                                                                                                             1.15
+                                                                                              7                       3
+
+                                                                              0.70                 6             4         0.25 MIN
+                                                        TOP VIEW              0.60                BOTTOM VIEW
+                                                                              0.50
+                                    0.80                                                                    FOR PROPER CONNECTION OF
+                                    0.75                                                                    THE EXPOSED PAD, REFER TO
+                                                                               0.05 MAX                     THE PIN CONFIGURATION AND
+                                    0.70                                                                    FUNCTION DESCRIPTIONS
+                                                                               0.02 NOM
+                                                                                                            SECTION OF THIS DATA SHEET.
+                                                                                  COPLANARITY
+                               SEATING                                                0.08
+                                PLANE                                     0.20 REF
+
+
+                                                                                                                                                  111808-A
+                                                          COMPLIANT TO JEDEC STANDARDS MO-220-WEED.
+
+                                                   Figure 33. 12-Lead Lead Frame Chip Scale Package [LFCSP]
+                                                       3 mm × 3 mm Body and 0.75 mm Package Height
+                                                                           (CP-12-4)
+                                                                Dimensions shown in millimeters
+
+ORDERING GUIDE
+Model 1                           Temperature Range                    Package Description                                                                   Package Option
+ADG1204YRUZ                       −40°C to +125°C                      14-Lead Thin Shrink Small Outline Package [TSSOP]                                     RU-14
+ADG1204YRUZ-REEL                  −40°C to +125°C                      14-Lead Thin Shrink Small Outline Package [TSSOP]                                     RU-14
+ADG1204YRUZ-REEL7                 −40°C to +125°C                      14-Lead Thin Shrink Small Outline Package [TSSOP]                                     RU-14
+ADG1204YCPZ-500RL7                −40°C to +125°C                      12-Lead Lead Frame Chip Scale Package [LFCSP]                                         CP-12-4
+ADG1204YCPZ-REEL7                 −40°C to +125°C                      12-Lead Lead Frame Chip Scale Package [LFCSP]                                         CP-12-4
+1
+    Z = RoHS Compliant Part.
+
+
+
+
+                                                                       Rev. C | Page 15 of 16
+ADG1204                                                                                        Data Sheet
+
+NOTES
+
+
+
+
+©2005–2016 Analog Devices, Inc. All rights reserved. Trademarks and
+registered trademarks are the property of their respective owners.
+                                                   D04779-0-3/16(C)
+
+
+                                                                      Rev. C | Page 16 of 16
+

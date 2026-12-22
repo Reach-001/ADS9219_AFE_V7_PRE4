@@ -1,0 +1,155 @@
+{
+  "bom_source": "V7_BOM_RC.xlsx",
+  "bom_sha256": "e96c39b3c8c5afbe02a260dc6b969739c9150bbaf6e1ea1f7fec83dfbccb2f27",
+  "changes": [
+    {
+      "ref": "R_HP10_1",
+      "design_ohm": 3128.3,
+      "purchase_ohm": 3120.0,
+      "nominal_change_pct": -0.26531982226769557,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_2",
+      "design_ohm": 3665.4,
+      "purchase_ohm": 3650.0,
+      "nominal_change_pct": -0.42014514104873335,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_3",
+      "design_ohm": 1296.1,
+      "purchase_ohm": 1300.0,
+      "nominal_change_pct": 0.30090270812437314,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP10_4",
+      "design_ohm": 8847.0,
+      "purchase_ohm": 8870.0,
+      "nominal_change_pct": 0.2599751328133726,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_1",
+      "design_ohm": 1042.6,
+      "purchase_ohm": 1040.0,
+      "nominal_change_pct": -0.24937655860348684,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_2",
+      "design_ohm": 1221.8,
+      "purchase_ohm": 1230.0,
+      "nominal_change_pct": 0.6711409395973256,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP30_4",
+      "design_ohm": 2949.53,
+      "purchase_ohm": 2940.0,
+      "nominal_change_pct": -0.32310232477716916,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_1",
+      "design_ohm": 625.65,
+      "purchase_ohm": 626.0,
+      "nominal_change_pct": 0.05594182050667751,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_2",
+      "design_ohm": 733.05,
+      "purchase_ohm": 732.0,
+      "nominal_change_pct": -0.14323715981173768,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_3",
+      "design_ohm": 259.22,
+      "purchase_ohm": 258.0,
+      "nominal_change_pct": -0.4706426973227429,
+      "tolerance": "±0.1%"
+    },
+    {
+      "ref": "R_HP50_4",
+      "design_ohm": 1769.4,
+      "purchase_ohm": 1760.0,
+      "nominal_change_pct": -0.5312535322708367,
+      "tolerance": "±0.1%"
+    }
+  ],
+  "stages": [
+    {
+      "hpf_khz": 10,
+      "stage": 1,
+      "design_f0_hz": 10000.170130503428,
+      "purchase_f0_hz": 10034.5648607319,
+      "f0_shift_pct": 0.3439414507915073,
+      "design_q": 0.541223312188803,
+      "purchase_q": 0.5408030590870846,
+      "q_shift_pct": -0.07764874355076223
+    },
+    {
+      "hpf_khz": 10,
+      "stage": 2,
+      "design_f0_hz": 10000.115239549126,
+      "purchase_f0_hz": 9972.149658914372,
+      "f0_shift_pct": -0.27965258364378576,
+      "design_q": 1.3063175534676272,
+      "purchase_q": 1.3060510061897395,
+      "q_shift_pct": -0.02040447800615297
+    },
+    {
+      "hpf_khz": 30,
+      "stage": 1,
+      "design_f0_hz": 30002.908188007914,
+      "purchase_f0_hz": 29940.08633500347,
+      "f0_shift_pct": -0.2093858788980718,
+      "design_q": 0.5412665695649433,
+      "purchase_q": 0.5437582890614882,
+      "q_shift_pct": 0.4603497863441941
+    },
+    {
+      "hpf_khz": 30,
+      "stage": 2,
+      "design_f0_hz": 29998.80751623912,
+      "purchase_f0_hz": 30047.38869542288,
+      "f0_shift_pct": 0.1619437011203262,
+      "design_q": 1.3064853367662361,
+      "purchase_q": 1.3043729868748772,
+      "q_shift_pct": -0.1616818675200249
+    },
+    {
+      "hpf_khz": 50,
+      "stage": 1,
+      "design_f0_hz": 50002.27337983604,
+      "purchase_f0_hz": 50024.13256593739,
+      "f0_shift_pct": 0.04371638452376203,
+      "design_q": 0.5412165629554052,
+      "purchase_q": 0.5406776011363954,
+      "q_shift_pct": -0.09958339339556366
+    },
+    {
+      "hpf_khz": 50,
+      "stage": 2,
+      "design_f0_hz": 50000.57619774563,
+      "purchase_f0_hz": 50252.31654939226,
+      "f0_shift_pct": 0.5034749012712059,
+      "design_q": 1.306317553467627,
+      "purchase_q": 1.3059197358908192,
+      "q_shift_pct": -0.03045335919675818
+    }
+  ],
+  "unchanged_sources": {
+    "core.inc": "43fdf5981c206e6fee1d26218bf24c50c028d230fc36061b5524d9df8027a596",
+    "gain_control.inc": "23bf7edf2aecaa4e3a3a30adf8e85c1e70796cea2e1d2de0699134fa64268741",
+    "ADS9219_AFE_V7_前置4倍_完整连线版.asc": "f9c8b8dcb904e60373ce7bc2e527a9c3d01f7e47651536e1c0324131bb4c55fc"
+  },
+  "included_in_decks": {
+    "design_core_sha256": "43fdf5981c206e6fee1d26218bf24c50c028d230fc36061b5524d9df8027a596",
+    "purchase_core_sha256": "001499ad287e35907bad44edd05d32f312681011bcf8cfcd2678e0e781522e4f"
+  },
+  "statement": "Purchase-value nominal comparison. Same original GPOS controls; no recalibration. No random tolerances, ESR/leakage/dielectric absorption, new PCB parasitics, noise or overload requalification."
+}

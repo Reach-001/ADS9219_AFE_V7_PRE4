@@ -1,0 +1,12 @@
+{
+  "case": 0,
+  "hpf": 0,
+  "coarse_deck": "06_OVERLOAD_EXT_H0",
+  "coarse_peak_v": 2.703561006897857,
+  "fine_max_step_ns": 50,
+  "fine_peak_v": 2.6984912273140598,
+  "fine_cm_error_v": 0.0017239358833531782,
+  "fine_preamp_peak_v": 0.036663133639261554,
+  "peak_change_pct": -0.18752229266741915,
+  "passed": true
+}
